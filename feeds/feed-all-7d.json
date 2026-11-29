@@ -1,161 +1,13 @@
 {
-  "generated_at": "2026-11-28T13:00:00Z",
+  "generated_at": "2026-11-29T01:00:00Z",
   "ttl_days": 7,
   "scope": "all",
   "counts": {
-    "total": 168,
-    "v4": 160,
+    "total": 170,
+    "v4": 162,
     "v6": 8
   },
   "items": [
-    {
-      "ip": "168.144.246.50",
-      "family": "v4",
-      "first_seen": "2026-11-22T00:00:00Z",
-      "last_seen": "2026-11-22T00:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "168.144.240.0/20",
-      "payloads": [
-        "GET /images/images/cache.php",
-        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php"
-      ]
-    },
-    {
-      "ip": "66.132.195.109",
-      "family": "v4",
-      "first_seen": "2026-11-21T20:00:00Z",
-      "last_seen": "2026-11-21T20:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.195.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "34.17.4.202",
-      "family": "v4",
-      "first_seen": "2026-11-21T19:00:00Z",
-      "last_seen": "2026-11-21T19:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "34.17.0.0/16",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /info.php",
-        "GET /admin/.env",
-        "GET /admin-panel/.env",
-        "GET /administrator/.env",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "18.145.1.199",
-      "family": "v4",
-      "first_seen": "2026-11-21T15:00:00Z",
-      "last_seen": "2026-11-21T15:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "16509",
-      "asn_name": "AMAZON-02 - Amazon.com, Inc.",
-      "asn_prefix": "18.144.0.0/15",
-      "tags": [
-        "mwl:cloud=\"aws\""
-      ],
-      "payloads": [
-        "GET /administrator/.env",
-        "GET /phpinfo.php",
-        "GET /phpinfo",
-        "GET /info.php",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "68.69.177.111",
-      "family": "v4",
-      "first_seen": "2026-11-21T14:00:00Z",
-      "last_seen": "2026-11-21T14:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "402226",
-      "asn_name": "ONLYSCANS - OnlyScans LLC",
-      "asn_prefix": "68.69.177.0/24",
-      "payloads": [
-        "GET /ab2g",
-        "GET /ab2h"
-      ]
-    },
-    {
-      "ip": "78.128.112.74",
-      "family": "v4",
-      "first_seen": "2026-11-21T21:00:00Z",
-      "last_seen": "2026-11-21T21:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA SSH invalid banner"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "208637",
-      "asn_name": "Vendeta4-LTD 4 Vendeta Ltd",
-      "asn_prefix": "78.128.112.0/24"
-    },
     {
       "ip": "66.132.172.177",
       "family": "v4",
@@ -3526,6 +3378,179 @@
       "asn_prefix": "20.150.0.0/15",
       "tags": [
         "mwl:cloud=\"azure\""
+      ]
+    },
+    {
+      "ip": "167.94.146.54",
+      "family": "v4",
+      "first_seen": "2026-11-28T23:00:00Z",
+      "last_seen": "2026-11-28T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398705",
+      "asn_name": "CENSYS-ARIN-02 - Censys, Inc.",
+      "asn_prefix": "167.94.146.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "43.165.61.15",
+      "family": "v4",
+      "first_seen": "2026-11-28T17:00:00Z",
+      "last_seen": "2026-11-28T17:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing",
+        "suricata/ET WEB_SERVER Script tag in URI Possible Cross Site Scripting Attempt"
+      ],
+      "sources": [
+        "crowdsec",
+        "suricata"
+      ],
+      "asn": "132203",
+      "asn_name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
+      "asn_prefix": "43.165.0.0/18",
+      "payloads": [
+        "GET /lowercheck1795888600",
+        "GET /",
+        "POST /sdk",
+        "GET /asofKlj",
+        "GET /?parameter=../../../etc/passwd",
+        "GET /?parameter=<hellot>hello",
+        "GET /?parameter=%3Chellot%3Ehello",
+        "GET /?parameter=<script>alert(1)</script>",
+        "GET /?parameter=%3Cscript%3Ealert%281%29%3C%2Fscript%3E",
+        "GET /?parameter=cmd.exe",
+        "GET /evox/about"
+      ]
+    },
+    {
+      "ip": "62.210.142.165",
+      "family": "v4",
+      "first_seen": "2026-11-28T14:00:00Z",
+      "last_seen": "2026-11-28T14:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "12876",
+      "asn_name": "AS12876 Scaleway SAS",
+      "asn_prefix": "62.210.0.0/16",
+      "payloads": [
+        "GET /admin/index.html",
+        "GET /+CSCOE+/logon.html",
+        "GET /remote/login",
+        "GET /",
+        "GET /login",
+        "GET /manage/account/login",
+        "GET /index.html",
+        "GET /cgi-bin/login.cgi",
+        "GET /login.htm",
+        "GET /login.html",
+        "GET /login.jsp",
+        "GET /doc/index.html"
+      ]
+    },
+    {
+      "ip": "38.186.223.45",
+      "family": "v4",
+      "first_seen": "2026-11-28T19:00:00Z",
+      "last_seen": "2026-11-28T19:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "393442",
+      "asn_name": "UNITED-FIBER - United Electric Cooperative",
+      "asn_prefix": "38.186.220.0/22",
+      "payloads": [
+        "GET /identity"
+      ]
+    },
+    {
+      "ip": "157.245.172.240",
+      "family": "v4",
+      "first_seen": "2026-11-28T15:00:00Z",
+      "last_seen": "2026-11-28T15:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "157.245.160.0/20",
+      "payloads": [
+        "GET /identity"
+      ]
+    },
+    {
+      "ip": "76.149.24.143",
+      "family": "v4",
+      "first_seen": "2026-11-28T15:00:00Z",
+      "last_seen": "2026-11-28T15:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "7922",
+      "asn_name": "COMCAST-7922 - Comcast Cable Communications, LLC",
+      "asn_prefix": "76.128.0.0/11",
+      "payloads": [
+        "GET /identity"
+      ]
+    },
+    {
+      "ip": "153.117.34.153",
+      "family": "v4",
+      "first_seen": "2026-11-28T13:00:00Z",
+      "last_seen": "2026-11-28T13:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT HackingTrio UA (Hello, World)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "9541",
+      "asn_name": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
+      "asn_prefix": "153.117.34.0/24",
+      "payloads": [
+        "POST /GponForm/diag_Form?images/"
+      ]
+    },
+    {
+      "ip": "5.100.16.36",
+      "family": "v4",
+      "first_seen": "2026-11-28T20:00:00Z",
+      "last_seen": "2026-11-28T20:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "28876",
+      "asn_name": "SUEC-DACOR-AS suec // dacor GmbH",
+      "asn_prefix": "5.100.0.0/19",
+      "payloads": [
+        "GET /identity"
       ]
     }
   ]
