@@ -1,174 +1,13 @@
 {
-  "generated_at": "2026-11-29T13:00:00Z",
+  "generated_at": "2026-11-30T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 53,
-    "v4": 53,
+    "total": 60,
+    "v4": 60,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "43.204.97.10",
-      "family": "v4",
-      "first_seen": "2026-11-22T17:00:00Z",
-      "last_seen": "2026-11-22T17:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "16509",
-      "asn_name": "AMAZON-02 - Amazon.com, Inc.",
-      "asn_prefix": "43.204.0.0/15",
-      "tags": [
-        "mwl:cloud=\"aws\""
-      ],
-      "payloads": [
-        "GET /administrator/.env",
-        "GET /phpinfo.php",
-        "GET /phpinfo",
-        "GET /info.php",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "13.233.104.218",
-      "family": "v4",
-      "first_seen": "2026-11-22T15:00:00Z",
-      "last_seen": "2026-11-22T15:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "16509",
-      "asn_name": "AMAZON-02 - Amazon.com, Inc.",
-      "asn_prefix": "13.232.0.0/14",
-      "tags": [
-        "mwl:cloud=\"aws\""
-      ],
-      "payloads": [
-        "GET /administrator/.env",
-        "GET /phpinfo.php",
-        "GET /phpinfo",
-        "GET /info.php",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "172.196.48.135",
-      "family": "v4",
-      "first_seen": "2026-11-22T15:00:00Z",
-      "last_seen": "2026-11-22T15:00:00Z",
-      "scenarios": [
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "172.192.0.0/13",
-      "payloads": [
-        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
-        "GET /this_is_a_new_hello_world.php",
-        "GET /aw.php",
-        "GET /images.php",
-        "GET /wp-optimizer.php",
-        "GET /joomla-templates.php",
-        "GET /md5.php3",
-        "GET /rich.php",
-        "GET /swm.php",
-        "GET /wp-avac.php",
-        "GET /ndthtedw.php"
-      ]
-    },
-    {
-      "ip": "3.144.210.88",
-      "family": "v4",
-      "first_seen": "2026-11-22T15:00:00Z",
-      "last_seen": "2026-11-22T15:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "16509",
-      "asn_name": "AMAZON-02 - Amazon.com, Inc.",
-      "asn_prefix": "3.144.0.0/13",
-      "tags": [
-        "mwl:cloud=\"aws\""
-      ],
-      "payloads": [
-        "GET /administrator/.env",
-        "GET /phpinfo.php",
-        "GET /phpinfo",
-        "GET /info.php",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "66.132.186.177",
-      "family": "v4",
-      "first_seen": "2026-11-22T13:00:00Z",
-      "last_seen": "2026-11-22T13:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.186.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
     {
       "ip": "159.65.134.160",
       "family": "v4",
@@ -1393,6 +1232,275 @@
         "GET /login.html",
         "GET /login.jsp",
         "GET /doc/index.html"
+      ]
+    },
+    {
+      "ip": "66.132.159.132",
+      "family": "v4",
+      "first_seen": "2026-11-29T23:00:00Z",
+      "last_seen": "2026-11-29T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.159.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "20.80.76.6",
+      "family": "v4",
+      "first_seen": "2026-11-29T23:00:00Z",
+      "last_seen": "2026-11-29T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "172.182.246.91",
+      "family": "v4",
+      "first_seen": "2026-11-29T23:00:00Z",
+      "last_seen": "2026-11-29T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-backdoors-attempts",
+        "crowdsec/http-crawl-non_statics",
+        "crowdsec/http-probing",
+        "crowdsec/http-wordpress-scan"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.160.0.0/11",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /albin.php",
+        "GET /atkno.php",
+        "GET /bthil.php",
+        "GET /cilus.php",
+        "GET /gptsh.php",
+        "GET /ws.php",
+        "GET /css.php",
+        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+        "GET /wp-xserver.php?p=",
+        "GET /wp-optimizer.php",
+        "GET /wp-admin/css/colors/midnight/media-new.php",
+        "GET /this_is_a_new_hello_world.php",
+        "GET /radio.php",
+        "GET /ccc.php",
+        "GET /file5.php",
+        "GET /adminfuns.php",
+        "GET /xwpg.php",
+        "GET /wsd.php",
+        "GET /gjbyv.php?p=",
+        "GET /tinyfilemanager.php?p="
+      ]
+    },
+    {
+      "ip": "40.124.82.37",
+      "family": "v4",
+      "first_seen": "2026-11-29T22:00:00Z",
+      "last_seen": "2026-11-29T22:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.124.0.0/16",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /actuator/health"
+      ]
+    },
+    {
+      "ip": "152.42.234.44",
+      "family": "v4",
+      "first_seen": "2026-11-29T19:00:00Z",
+      "last_seen": "2026-11-29T19:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "152.42.224.0/20",
+      "payloads": [
+        "GET /wp-content/plugins/plugins/cache.php",
+        "GET /assets/images/images/cache.php",
+        "GET /images/images/cache.php",
+        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php"
+      ]
+    },
+    {
+      "ip": "104.168.101.23",
+      "family": "v4",
+      "first_seen": "2026-11-29T16:00:00Z",
+      "last_seen": "2026-11-29T16:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing",
+        "crowdsec/http-sensitive-files",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "36352",
+      "asn_name": "AS-COLOCROSSING - HostPapa",
+      "asn_prefix": "104.168.100.0/23",
+      "payloads": [
+        "GET /.config",
+        "GET /.claude/settings.json",
+        "GET /.env.local",
+        "GET /.git/config",
+        "GET /.env.backup",
+        "GET /info.php",
+        "GET /",
+        "GET /etc/hosts",
+        "GET /.DS_Store",
+        "GET /telescope/requests",
+        "GET /api/geojson?url=file:///etc/hosts",
+        "GET /.json",
+        "GET /docker-compose.override.yml",
+        "GET /docker-compose.yml",
+        "GET /claude.md",
+        "GET /.env.production",
+        "GET /.s3.env"
+      ]
+    },
+    {
+      "ip": "134.33.66.210",
+      "family": "v4",
+      "first_seen": "2026-11-29T15:00:00Z",
+      "last_seen": "2026-11-29T15:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "134.33.0.0/16",
+      "payloads": [
+        "GET /owa/auth/x.js"
+      ]
+    },
+    {
+      "ip": "52.48.131.217",
+      "family": "v4",
+      "first_seen": "2026-11-29T14:00:00Z",
+      "last_seen": "2026-11-29T14:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "16509",
+      "asn_name": "AMAZON-02 - Amazon.com, Inc.",
+      "asn_prefix": "52.48.0.0/14",
+      "tags": [
+        "mwl:cloud=\"aws\""
+      ],
+      "payloads": [
+        "GET /robots.txt",
+        "GET /"
+      ]
+    },
+    {
+      "ip": "185.213.174.141",
+      "family": "v4",
+      "first_seen": "2026-11-29T14:00:00Z",
+      "last_seen": "2026-11-29T14:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "41608",
+      "asn_name": "NextGenWebs-NL NextGenWebs, S.L.",
+      "asn_prefix": "185.213.174.0/24",
+      "payloads": [
+        "GET /cgi-bin/luci/"
+      ]
+    },
+    {
+      "ip": "37.187.132.82",
+      "family": "v4",
+      "first_seen": "2026-11-29T13:00:00Z",
+      "last_seen": "2026-11-29T13:00:00Z",
+      "scenarios": [
+        "crowdsec/anomaly score out-of-band: rce: 5, anomaly: 5, "
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "16276",
+      "asn_name": "OVH OVH SAS",
+      "asn_prefix": "37.187.0.0/16"
+    },
+    {
+      "ip": "185.230.125.24",
+      "family": "v4",
+      "first_seen": "2026-11-29T12:00:00Z",
+      "last_seen": "2026-11-29T12:00:00Z",
+      "scenarios": [
+        "crowdsec/anomaly score out-of-band: rce: 5, anomaly: 5, "
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "9009",
+      "asn_name": "M247 M247 Europe SRL",
+      "asn_prefix": "185.230.125.0/24"
+    },
+    {
+      "ip": "171.244.25.37",
+      "family": "v4",
+      "first_seen": "2026-11-29T12:00:00Z",
+      "last_seen": "2026-11-29T12:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "7552",
+      "asn_name": "VIETEL-AS-AP - Viettel Group",
+      "asn_prefix": "171.244.0.0/16",
+      "payloads": [
+        "GET /dana-na/auth/url_default/welcome.cgi"
       ]
     }
   ]
