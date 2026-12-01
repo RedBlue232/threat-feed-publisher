@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T13:00:00Z",
+  "generated_at": "2026-12-01T01:00:00Z",
   "ttl_days": 7,
   "scope": "all",
   "counts": {
-    "total": 179,
-    "v4": 169,
-    "v6": 10
+    "total": 182,
+    "v4": 171,
+    "v6": 11
   },
   "items": [
     {
@@ -40,135 +40,6 @@
         "GET /p/assets/Li4vLi4vLi4vLmVudg",
         "GET /app/.env"
       ]
-    },
-    {
-      "ip": "72.61.4.233",
-      "family": "v4",
-      "first_seen": "2026-11-23T16:00:00Z",
-      "last_seen": "2026-11-23T16:00:00Z",
-      "scenarios": [
-        "crowdsec/http-cve-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "47583",
-      "asn_name": "AS-HOSTINGER Hostinger Operations UAB",
-      "asn_prefix": "72.61.0.0/20",
-      "payloads": [
-        "POST /wp-json/batch/v1"
-      ]
-    },
-    {
-      "ip": "34.175.145.59",
-      "family": "v4",
-      "first_seen": "2026-11-23T16:00:00Z",
-      "last_seen": "2026-11-23T16:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-crawl-non_statics",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "34.175.128.0/17",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /gcp-key.json",
-        "GET /gcp-credentials.json",
-        "GET /gcp-sa.json",
-        "GET /credentials.json",
-        "GET /google-credentials.json",
-        "GET /info.php",
-        "GET /admin/.env",
-        "GET /admin-panel/.env",
-        "GET /administrator/.env",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "62.210.142.162",
-      "family": "v4",
-      "first_seen": "2026-11-23T13:00:00Z",
-      "last_seen": "2026-11-23T13:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "12876",
-      "asn_name": "AS12876 Scaleway SAS",
-      "asn_prefix": "62.210.0.0/16",
-      "payloads": [
-        "GET /admin/index.html",
-        "GET /+CSCOE+/logon.html",
-        "GET /remote/login",
-        "GET /",
-        "GET /login",
-        "GET /manage/account/login",
-        "GET /index.html",
-        "GET /cgi-bin/login.cgi",
-        "GET /login.htm",
-        "GET /login.html",
-        "GET /login.jsp",
-        "GET /doc/index.html"
-      ]
-    },
-    {
-      "ip": "20.106.51.120",
-      "family": "v4",
-      "first_seen": "2026-11-23T15:00:00Z",
-      "last_seen": "2026-11-23T15:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "104.219.250.152",
-      "family": "v4",
-      "first_seen": "2026-11-23T22:00:00Z",
-      "last_seen": "2026-11-23T22:00:00Z",
-      "scenarios": [
-        "suricata/ET TOR Known Tor Relay/Router (Not Exit) Node Traffic group 138"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "22612",
-      "asn_name": "NAMECHEAP-NET - Namecheap, Inc.",
-      "asn_prefix": "104.219.250.0/24"
     },
     {
       "ip": "65.20.97.33",
@@ -3691,6 +3562,175 @@
       "payloads": [
         "POST /"
       ]
+    },
+    {
+      "ip": "34.78.189.223",
+      "family": "v4",
+      "first_seen": "2026-11-30T23:00:00Z",
+      "last_seen": "2026-11-30T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-sensitive-files",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "396982",
+      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "asn_prefix": "34.78.176.0/20",
+      "tags": [
+        "mwl:cloud=\"gcp\""
+      ],
+      "payloads": [
+        "GET /info.php",
+        "GET /admin/.env",
+        "GET /admin-panel/.env",
+        "GET /administrator/.env",
+        "GET /",
+        "GET /.git/config",
+        "GET /.env",
+        "GET /.env.local",
+        "GET /.env.production",
+        "GET /.env.staging",
+        "GET /.env.development",
+        "GET /.env.test",
+        "GET /.env.remote",
+        "GET /.env.bak",
+        "GET /.env.backup"
+      ]
+    },
+    {
+      "ip": "66.132.159.158",
+      "family": "v4",
+      "first_seen": "2026-11-30T20:00:00Z",
+      "last_seen": "2026-11-30T20:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.159.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "20.169.83.208",
+      "family": "v4",
+      "first_seen": "2026-11-30T20:00:00Z",
+      "last_seen": "2026-11-30T20:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.160.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "93.152.215.205",
+      "family": "v4",
+      "first_seen": "2026-11-30T19:00:00Z",
+      "last_seen": "2026-11-30T19:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "207043",
+      "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
+      "asn_prefix": "93.152.215.0/24",
+      "payloads": [
+        "POST /global-protect/prelogin.esp?tmp=tmp&clientVer=4100&clientos=Windows"
+      ]
+    },
+    {
+      "ip": "66.132.159.149",
+      "family": "v4",
+      "first_seen": "2026-11-30T14:00:00Z",
+      "last_seen": "2026-11-30T14:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.159.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:000e",
+      "family": "v6",
+      "first_seen": "2026-11-30T13:00:00Z",
+      "last_seen": "2026-11-30T13:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Suspicious inbound to Oracle SQL port 1521"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "173.249.41.129",
+      "family": "v4",
+      "first_seen": "2026-11-30T13:00:00Z",
+      "last_seen": "2026-11-30T13:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "51167",
+      "asn_name": "CONTABO Contabo GmbH",
+      "asn_prefix": "173.249.40.0/23",
+      "payloads": [
+        "POST /"
+      ]
+    },
+    {
+      "ip": "152.32.130.191",
+      "family": "v4",
+      "first_seen": "2026-11-30T13:00:00Z",
+      "last_seen": "2026-11-30T13:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA TLS invalid SNI length"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "135377",
+      "asn_name": "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      "asn_prefix": "152.32.130.0/24"
     }
   ]
 }

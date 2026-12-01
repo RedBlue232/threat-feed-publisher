@@ -1,7 +1,7 @@
 {
   "schema_version": "2",
   "ttl_days": 7,
-  "updated_at": "2026-11-30T13:00:06.932096Z",
+  "updated_at": "2026-12-01T01:00:11.199858Z",
   "items": {
     "94.26.41.42": {
       "ip": "94.26.41.42",
@@ -47,185 +47,6 @@
       },
       "asn": "207043",
       "asn_prefix": "94.26.41.0/24"
-    },
-    "72.61.4.233": {
-      "ip": "72.61.4.233",
-      "family": "v4",
-      "first_seen": "2026-11-23T16:42:32Z",
-      "last_seen": "2026-11-23T16:42:32Z",
-      "scenarios": {
-        "crowdsec/http-cve-probing": {
-          "count": 1,
-          "last_seen": "2026-11-23T16:42:32Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 1,
-          "first_seen": "2026-11-23T16:42:32Z",
-          "last_seen": "2026-11-23T16:42:32Z",
-          "payloads": [
-            "POST /wp-json/batch/v1"
-          ]
-        }
-      },
-      "asn": "47583",
-      "asn_prefix": "72.61.0.0/20"
-    },
-    "34.175.145.59": {
-      "ip": "34.175.145.59",
-      "family": "v4",
-      "first_seen": "2026-11-23T16:20:52Z",
-      "last_seen": "2026-11-23T16:21:04Z",
-      "scenarios": {
-        "crowdsec/http-crawl-non_statics": {
-          "count": 1,
-          "last_seen": "2026-11-23T16:21:04Z"
-        },
-        "crowdsec/http-technology-probing": {
-          "count": 1,
-          "last_seen": "2026-11-23T16:21:01Z"
-        },
-        "crowdsec/http-admin-interface-probing": {
-          "count": 1,
-          "last_seen": "2026-11-23T16:20:58Z"
-        },
-        "crowdsec/http-probing": {
-          "count": 1,
-          "last_seen": "2026-11-23T16:20:52Z"
-        },
-        "crowdsec/http-sensitive-files": {
-          "count": 1,
-          "last_seen": "2026-11-23T16:20:52Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 5,
-          "first_seen": "2026-11-23T16:20:52Z",
-          "last_seen": "2026-11-23T16:21:04Z",
-          "payloads": [
-            "GET /gcp-key.json",
-            "GET /gcp-credentials.json",
-            "GET /gcp-sa.json",
-            "GET /credentials.json",
-            "GET /google-credentials.json",
-            "GET /info.php",
-            "GET /admin/.env",
-            "GET /admin-panel/.env",
-            "GET /administrator/.env",
-            "GET /",
-            "GET /.git/config",
-            "GET /.env",
-            "GET /.env.local",
-            "GET /.env.production",
-            "GET /.env.staging",
-            "GET /.env.development",
-            "GET /.env.test",
-            "GET /.env.remote",
-            "GET /.env.bak",
-            "GET /.env.backup"
-          ]
-        }
-      },
-      "asn": "396982",
-      "asn_prefix": "34.175.128.0/17"
-    },
-    "62.210.142.162": {
-      "ip": "62.210.142.162",
-      "family": "v4",
-      "first_seen": "2026-11-23T13:06:37Z",
-      "last_seen": "2026-11-23T13:06:37Z",
-      "scenarios": {
-        "crowdsec/http-admin-interface-probing": {
-          "count": 1,
-          "last_seen": "2026-11-23T13:06:37Z"
-        },
-        "crowdsec/http-technology-probing": {
-          "count": 1,
-          "last_seen": "2026-11-23T13:06:37Z"
-        },
-        "crowdsec/http-probing": {
-          "count": 1,
-          "last_seen": "2026-11-23T13:06:37Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 3,
-          "first_seen": "2026-11-23T13:06:37Z",
-          "last_seen": "2026-11-23T13:06:37Z",
-          "payloads": [
-            "GET /admin/index.html",
-            "GET /+CSCOE+/logon.html",
-            "GET /remote/login",
-            "GET /",
-            "GET /login",
-            "GET /manage/account/login",
-            "GET /index.html",
-            "GET /cgi-bin/login.cgi",
-            "GET /login.htm",
-            "GET /login.html",
-            "GET /login.jsp",
-            "GET /doc/index.html"
-          ]
-        }
-      },
-      "asn": "12876",
-      "asn_prefix": "62.210.0.0/16"
-    },
-    "20.106.51.120": {
-      "ip": "20.106.51.120",
-      "family": "v4",
-      "first_seen": "2026-11-23T15:38:47Z",
-      "last_seen": "2026-11-23T15:38:47Z",
-      "scenarios": {
-        "suricata/ET SCAN Zmap User-Agent (Inbound)": {
-          "count": 1,
-          "last_seen": "2026-11-23T15:38:47Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-11-23T15:38:47Z",
-          "last_seen": "2026-11-23T15:38:47Z",
-          "sids": [
-            2029054
-          ],
-          "max_priority": 3,
-          "payloads": [
-            "GET /"
-          ]
-        }
-      },
-      "asn": "8075",
-      "asn_prefix": "20.64.0.0/10"
-    },
-    "104.219.250.152": {
-      "ip": "104.219.250.152",
-      "family": "v4",
-      "first_seen": "2026-11-23T22:34:26Z",
-      "last_seen": "2026-11-23T22:34:26Z",
-      "scenarios": {
-        "suricata/ET TOR Known Tor Relay/Router (Not Exit) Node Traffic group 138": {
-          "count": 1,
-          "last_seen": "2026-11-23T22:34:26Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-11-23T22:34:26Z",
-          "last_seen": "2026-11-23T22:34:26Z",
-          "sids": [
-            2522137
-          ],
-          "max_priority": 2
-        }
-      },
-      "asn": "22612",
-      "asn_prefix": "104.219.250.0/24"
     },
     "65.20.97.33": {
       "ip": "65.20.97.33",
@@ -5245,6 +5066,232 @@
       },
       "asn": "24940",
       "asn_prefix": "2.28.0.0/16"
+    },
+    "34.78.189.223": {
+      "ip": "34.78.189.223",
+      "family": "v4",
+      "first_seen": "2026-11-30T23:34:08Z",
+      "last_seen": "2026-11-30T23:34:32Z",
+      "scenarios": {
+        "crowdsec/http-technology-probing": {
+          "count": 1,
+          "last_seen": "2026-11-30T23:34:32Z"
+        },
+        "crowdsec/http-admin-interface-probing": {
+          "count": 1,
+          "last_seen": "2026-11-30T23:34:23Z"
+        },
+        "crowdsec/http-probing": {
+          "count": 1,
+          "last_seen": "2026-11-30T23:34:09Z"
+        },
+        "crowdsec/http-sensitive-files": {
+          "count": 1,
+          "last_seen": "2026-11-30T23:34:08Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 4,
+          "first_seen": "2026-11-30T23:34:08Z",
+          "last_seen": "2026-11-30T23:34:32Z",
+          "payloads": [
+            "GET /info.php",
+            "GET /admin/.env",
+            "GET /admin-panel/.env",
+            "GET /administrator/.env",
+            "GET /",
+            "GET /.git/config",
+            "GET /.env",
+            "GET /.env.local",
+            "GET /.env.production",
+            "GET /.env.staging",
+            "GET /.env.development",
+            "GET /.env.test",
+            "GET /.env.remote",
+            "GET /.env.bak",
+            "GET /.env.backup"
+          ]
+        }
+      },
+      "asn": "396982",
+      "asn_prefix": "34.78.176.0/20"
+    },
+    "66.132.159.158": {
+      "ip": "66.132.159.158",
+      "family": "v4",
+      "first_seen": "2026-11-30T20:19:39Z",
+      "last_seen": "2026-11-30T20:19:39Z",
+      "scenarios": {
+        "crowdsec/http-bad-user-agent": {
+          "count": 1,
+          "last_seen": "2026-11-30T20:19:39Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-11-30T20:19:39Z",
+          "last_seen": "2026-11-30T20:19:39Z",
+          "payloads": [
+            "GET /",
+            "GET /debug/pprof/"
+          ]
+        }
+      },
+      "asn": "398324",
+      "asn_prefix": "66.132.159.0/24"
+    },
+    "20.169.83.208": {
+      "ip": "20.169.83.208",
+      "family": "v4",
+      "first_seen": "2026-11-30T20:19:38Z",
+      "last_seen": "2026-11-30T20:19:38Z",
+      "scenarios": {
+        "crowdsec/http-cve-probing": {
+          "count": 1,
+          "last_seen": "2026-11-30T20:19:38Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-11-30T20:19:38Z",
+          "last_seen": "2026-11-30T20:19:38Z",
+          "payloads": [
+            "GET /developmentserver/metadatauploader"
+          ]
+        }
+      },
+      "asn": "8075",
+      "asn_prefix": "20.160.0.0/12"
+    },
+    "93.152.215.205": {
+      "ip": "93.152.215.205",
+      "family": "v4",
+      "first_seen": "2026-11-30T19:44:56Z",
+      "last_seen": "2026-11-30T19:44:56Z",
+      "scenarios": {
+        "crowdsec/http-technology-probing": {
+          "count": 1,
+          "last_seen": "2026-11-30T19:44:56Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-11-30T19:44:56Z",
+          "last_seen": "2026-11-30T19:44:56Z",
+          "payloads": [
+            "POST /global-protect/prelogin.esp?tmp=tmp&clientVer=4100&clientos=Windows"
+          ]
+        }
+      },
+      "asn": "207043",
+      "asn_prefix": "93.152.215.0/24"
+    },
+    "66.132.159.149": {
+      "ip": "66.132.159.149",
+      "family": "v4",
+      "first_seen": "2026-11-30T14:36:23Z",
+      "last_seen": "2026-11-30T14:36:23Z",
+      "scenarios": {
+        "crowdsec/http-bad-user-agent": {
+          "count": 1,
+          "last_seen": "2026-11-30T14:36:23Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-11-30T14:36:23Z",
+          "last_seen": "2026-11-30T14:36:23Z",
+          "payloads": [
+            "GET /",
+            "GET /debug/pprof/"
+          ]
+        }
+      },
+      "asn": "398324",
+      "asn_prefix": "66.132.159.0/24"
+    },
+    "2a06:4880:0000:0000:0000:0000:0000:000e": {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:000e",
+      "family": "v6",
+      "first_seen": "2026-11-30T13:10:34Z",
+      "last_seen": "2026-11-30T13:10:34Z",
+      "scenarios": {
+        "suricata/ET SCAN Suspicious inbound to Oracle SQL port 1521": {
+          "count": 1,
+          "last_seen": "2026-11-30T13:10:34Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-11-30T13:10:34Z",
+          "last_seen": "2026-11-30T13:10:34Z",
+          "sids": [
+            2010936
+          ],
+          "max_priority": 2
+        }
+      },
+      "asn": "211298",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    "173.249.41.129": {
+      "ip": "173.249.41.129",
+      "family": "v4",
+      "first_seen": "2026-11-30T13:08:49Z",
+      "last_seen": "2026-11-30T13:08:49Z",
+      "scenarios": {
+        "suricata/ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound": {
+          "count": 1,
+          "last_seen": "2026-11-30T13:08:49Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-11-30T13:08:49Z",
+          "last_seen": "2026-11-30T13:08:49Z",
+          "sids": [
+            2034508
+          ],
+          "max_priority": 2,
+          "payloads": [
+            "POST /"
+          ]
+        }
+      },
+      "asn": "51167",
+      "asn_prefix": "173.249.40.0/23"
+    },
+    "152.32.130.191": {
+      "ip": "152.32.130.191",
+      "family": "v4",
+      "first_seen": "2026-11-30T13:30:41Z",
+      "last_seen": "2026-11-30T13:30:41Z",
+      "scenarios": {
+        "suricata/SURICATA TLS invalid SNI length": {
+          "count": 1,
+          "last_seen": "2026-11-30T13:30:41Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-11-30T13:30:41Z",
+          "last_seen": "2026-11-30T13:30:41Z",
+          "sids": [
+            2230018
+          ],
+          "max_priority": 3
+        }
+      },
+      "asn": "135377",
+      "asn_prefix": "152.32.130.0/24"
     }
   },
   "asn_names": {
@@ -5267,10 +5314,8 @@
     "852": "ASN852 - TELUS Communications Inc.",
     "215125": "Cyberology-AS Church of Cyberology",
     "207043": "DEDIK-IO DEDIK SERVICES LIMITED",
-    "47583": "AS-HOSTINGER Hostinger Operations UAB",
     "197170": "TECHTIES-AS TechTies Inc.",
     "22168": "SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc.",
-    "22612": "NAMECHEAP-NET - Namecheap, Inc.",
     "3320": "DTAG Deutsche Telekom AG",
     "9541": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
     "154383": "ZWS-AS-AP - ZORNTECH WEB SOLUTIONS",
