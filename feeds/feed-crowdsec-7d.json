@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:00:00Z",
+  "generated_at": "2026-12-02T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
@@ -8,45 +8,6 @@
     "v6": 0
   },
   "items": [
-    {
-      "ip": "146.190.41.214",
-      "family": "v4",
-      "first_seen": "2026-11-25T09:00:00Z",
-      "last_seen": "2026-11-25T09:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent",
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "crowdsec",
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "146.190.32.0/19",
-      "payloads": [
-        "GET /aaa9",
-        "GET /aab8"
-      ]
-    },
-    {
-      "ip": "216.128.178.44",
-      "family": "v4",
-      "first_seen": "2026-11-25T08:00:00Z",
-      "last_seen": "2026-11-25T08:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "20473",
-      "asn_name": "AS-VULTR - The Constant Company, LLC",
-      "asn_prefix": "216.128.176.0/20",
-      "payloads": [
-        "GET /remote/login?lang=en"
-      ]
-    },
     {
       "ip": "216.218.206.69",
       "family": "v4",
@@ -1569,6 +1530,45 @@
       ],
       "payloads": [
         "GET /owa/auth/x.js"
+      ]
+    },
+    {
+      "ip": "172.180.64.72",
+      "family": "v4",
+      "first_seen": "2026-12-02T11:00:00Z",
+      "last_seen": "2026-12-02T11:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.160.0.0/11",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "184.105.139.68",
+      "family": "v4",
+      "first_seen": "2026-12-02T05:00:00Z",
+      "last_seen": "2026-12-02T05:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "6939",
+      "asn_name": "HURRICANE - Hurricane Electric LLC",
+      "asn_prefix": "184.104.0.0/15",
+      "payloads": [
+        "GET /remote/logincheck"
       ]
     }
   ]
