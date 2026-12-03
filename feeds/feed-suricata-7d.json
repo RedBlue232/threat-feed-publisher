@@ -1,85 +1,13 @@
 {
-  "generated_at": "2026-12-02T13:00:00Z",
+  "generated_at": "2026-12-03T01:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
-    "total": 126,
+    "total": 127,
     "v4": 112,
-    "v6": 14
+    "v6": 15
   },
   "items": [
-    {
-      "ip": "170.64.166.144",
-      "family": "v4",
-      "first_seen": "2026-11-25T21:00:00Z",
-      "last_seen": "2026-11-25T21:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "170.64.128.0/18",
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "79.127.254.133",
-      "family": "v4",
-      "first_seen": "2026-11-25T15:00:00Z",
-      "last_seen": "2026-11-25T15:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA TLS invalid record version"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "60068",
-      "asn_name": "CDN77 Datacamp Limited",
-      "asn_prefix": "79.127.254.0/24"
-    },
-    {
-      "ip": "195.26.248.120",
-      "family": "v4",
-      "first_seen": "2026-11-25T14:00:00Z",
-      "last_seen": "2026-11-25T14:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "40021",
-      "asn_name": "CONTABO-40021 - Contabo Inc.",
-      "asn_prefix": "195.26.248.0/21",
-      "payloads": [
-        "POST /"
-      ]
-    },
-    {
-      "ip": "20.65.170.227",
-      "family": "v4",
-      "first_seen": "2026-11-25T22:00:00Z",
-      "last_seen": "2026-11-25T22:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
     {
       "ip": "104.23.227.93",
       "family": "v4",
@@ -568,10 +496,7 @@
       ],
       "asn": "215125",
       "asn_name": "Cyberology-AS Church of Cyberology",
-      "asn_prefix": "192.42.116.0/24",
-      "tags": [
-        "tor:exit-node"
-      ]
+      "asn_prefix": "192.42.116.0/24"
     },
     {
       "ip": "2600:9000:5300:1600:0000:0000:0000:0001",
@@ -2262,6 +2187,93 @@
       ],
       "payloads": [
         "GET /"
+      ]
+    },
+    {
+      "ip": "45.79.115.134",
+      "family": "v4",
+      "first_seen": "2026-12-02T19:00:00Z",
+      "last_seen": "2026-12-02T19:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA SMB malformed response data"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "63949",
+      "asn_name": "AKAMAI-LINODE-AP - Akamai Connected Cloud",
+      "asn_prefix": "45.79.112.0/22"
+    },
+    {
+      "ip": "40.119.45.41",
+      "family": "v4",
+      "first_seen": "2026-12-02T16:00:00Z",
+      "last_seen": "2026-12-02T16:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.112.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /portal/redlion"
+      ]
+    },
+    {
+      "ip": "150.237.35.137",
+      "family": "v4",
+      "first_seen": "2026-12-02T13:00:00Z",
+      "last_seen": "2026-12-02T13:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "213671",
+      "asn_name": "FOURTHUTILITY-AS Vision Fibre Media Ltd.",
+      "asn_prefix": "150.237.35.0/24",
+      "payloads": [
+        "GET /identity"
+      ]
+    },
+    {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:0014",
+      "family": "v6",
+      "first_seen": "2026-12-02T13:00:00Z",
+      "last_seen": "2026-12-02T13:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Suspicious inbound to PostgreSQL port 5432"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "123.58.200.147",
+      "family": "v4",
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN MS Terminal Server Traffic on Non-standard Port"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "135377",
+      "asn_name": "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      "asn_prefix": "123.58.200.0/24",
+      "payloads": [
+        "\u00033.\\xe0Cookie: mstshash=Administrator"
       ]
     }
   ]
