@@ -1,203 +1,13 @@
 {
-  "generated_at": "2026-12-03T01:00:00Z",
+  "generated_at": "2026-12-03T13:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
-    "total": 127,
-    "v4": 112,
+    "total": 123,
+    "v4": 108,
     "v6": 15
   },
   "items": [
-    {
-      "ip": "104.23.227.93",
-      "family": "v4",
-      "first_seen": "2026-11-26T12:00:00Z",
-      "last_seen": "2026-11-26T12:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "13335",
-      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
-      "asn_prefix": "104.23.227.0/24",
-      "tags": [
-        "mwl:cdn=\"cloudflare\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "172.69.222.233",
-      "family": "v4",
-      "first_seen": "2026-11-26T12:00:00Z",
-      "last_seen": "2026-11-26T12:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "13335",
-      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
-      "asn_prefix": "172.69.222.0/24",
-      "tags": [
-        "mwl:cdn=\"cloudflare\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "172.71.232.42",
-      "family": "v4",
-      "first_seen": "2026-11-26T12:00:00Z",
-      "last_seen": "2026-11-26T12:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "13335",
-      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
-      "asn_prefix": "172.71.232.0/24",
-      "tags": [
-        "mwl:cdn=\"cloudflare\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "94.110.167.223",
-      "family": "v4",
-      "first_seen": "2026-11-26T12:00:00Z",
-      "last_seen": "2026-11-26T12:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "47377",
-      "asn_name": "Orange_Belgium_SA Orange Belgium SA",
-      "asn_prefix": "94.110.160.0/19",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "20.121.64.198",
-      "family": "v4",
-      "first_seen": "2026-11-26T11:00:00Z",
-      "last_seen": "2026-11-26T11:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "66.132.224.226",
-      "family": "v4",
-      "first_seen": "2026-11-26T08:00:00Z",
-      "last_seen": "2026-11-26T08:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP2 too long frame data"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.224.0/24"
-    },
-    {
-      "ip": "147.182.221.31",
-      "family": "v4",
-      "first_seen": "2026-11-26T07:00:00Z",
-      "last_seen": "2026-11-26T07:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP unable to match response to request"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "147.182.208.0/20"
-    },
-    {
-      "ip": "35.210.228.188",
-      "family": "v4",
-      "first_seen": "2026-11-26T04:00:00Z",
-      "last_seen": "2026-11-26T04:00:00Z",
-      "scenarios": [
-        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 14"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "15169",
-      "asn_name": "GOOGLE - Google LLC",
-      "asn_prefix": "35.210.0.0/16",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ]
-    },
-    {
-      "ip": "170.64.154.131",
-      "family": "v4",
-      "first_seen": "2026-11-26T01:00:00Z",
-      "last_seen": "2026-11-26T01:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "170.64.128.0/18",
-      "payloads": [
-        "GET /aab8",
-        "GET /aaa9"
-      ]
-    },
-    {
-      "ip": "104.23.229.126",
-      "family": "v4",
-      "first_seen": "2026-11-26T12:00:00Z",
-      "last_seen": "2026-11-26T12:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "13335",
-      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
-      "asn_prefix": "104.23.229.0/24",
-      "tags": [
-        "mwl:cdn=\"cloudflare\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
     {
       "ip": "91.230.225.166",
       "family": "v4",
@@ -496,7 +306,10 @@
       ],
       "asn": "215125",
       "asn_name": "Cyberology-AS Church of Cyberology",
-      "asn_prefix": "192.42.116.0/24"
+      "asn_prefix": "192.42.116.0/24",
+      "tags": [
+        "tor:exit-node"
+      ]
     },
     {
       "ip": "2600:9000:5300:1600:0000:0000:0000:0001",
@@ -2274,6 +2087,108 @@
       "asn_prefix": "123.58.200.0/24",
       "payloads": [
         "\u00033.\\xe0Cookie: mstshash=Administrator"
+      ]
+    },
+    {
+      "ip": "147.182.154.58",
+      "family": "v4",
+      "first_seen": "2026-12-03T06:00:00Z",
+      "last_seen": "2026-12-03T06:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent",
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "crowdsec",
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "147.182.144.0/20",
+      "payloads": [
+        "GET /aaa9",
+        "GET /aab8"
+      ]
+    },
+    {
+      "ip": "147.182.172.232",
+      "family": "v4",
+      "first_seen": "2026-12-03T05:00:00Z",
+      "last_seen": "2026-12-03T05:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA HTTP unable to match response to request"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "147.182.160.0/20"
+    },
+    {
+      "ip": "45.79.207.110",
+      "family": "v4",
+      "first_seen": "2026-12-03T03:00:00Z",
+      "last_seen": "2026-12-03T03:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA SMB malformed response data"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "63949",
+      "asn_name": "AKAMAI-LINODE-AP - Akamai Connected Cloud",
+      "asn_prefix": "45.79.192.0/19"
+    },
+    {
+      "ip": "89.222.97.30",
+      "family": "v4",
+      "first_seen": "2026-12-03T03:00:00Z",
+      "last_seen": "2026-12-03T03:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible Apache log4j RCE Attempt - 2021/12/12 Obfuscation Observed M2 (udp) (Outbound) (CVE-2021-44228)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "212238",
+      "asn_name": "CDNEXT Datacamp Limited",
+      "asn_prefix": "89.222.96.0/23"
+    },
+    {
+      "ip": "35.210.233.15",
+      "family": "v4",
+      "first_seen": "2026-12-03T02:00:00Z",
+      "last_seen": "2026-12-03T02:00:00Z",
+      "scenarios": [
+        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 15"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "15169",
+      "asn_name": "GOOGLE - Google LLC",
+      "asn_prefix": "35.210.0.0/16",
+      "tags": [
+        "mwl:cloud=\"gcp\""
+      ]
+    },
+    {
+      "ip": "35.210.184.225",
+      "family": "v4",
+      "first_seen": "2026-12-03T02:00:00Z",
+      "last_seen": "2026-12-03T02:00:00Z",
+      "scenarios": [
+        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 14"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "15169",
+      "asn_name": "GOOGLE - Google LLC",
+      "asn_prefix": "35.210.0.0/16",
+      "tags": [
+        "mwl:cloud=\"gcp\""
       ]
     }
   ]
