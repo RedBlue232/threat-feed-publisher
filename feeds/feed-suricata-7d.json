@@ -1,118 +1,13 @@
 {
-  "generated_at": "2026-12-03T13:00:00Z",
+  "generated_at": "2026-12-04T01:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
-    "total": 123,
-    "v4": 108,
+    "total": 121,
+    "v4": 106,
     "v6": 15
   },
   "items": [
-    {
-      "ip": "91.230.225.166",
-      "family": "v4",
-      "first_seen": "2026-11-26T20:00:00Z",
-      "last_seen": "2026-11-26T20:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING Request for Webshell in .well-known directory"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "206092",
-      "asn_name": "SECFIREWALLAS F.N.S. HOLDINGS LIMITED",
-      "asn_prefix": "91.230.225.0/24",
-      "payloads": [
-        "GET /.well-known/pki-validation/moon.php"
-      ]
-    },
-    {
-      "ip": "172.232.133.233",
-      "family": "v4",
-      "first_seen": "2026-11-26T20:00:00Z",
-      "last_seen": "2026-11-26T20:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP unable to match response to request"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "63949",
-      "asn_name": "AKAMAI-LINODE-AP - Akamai Connected Cloud",
-      "asn_prefix": "172.232.128.0/19",
-      "tags": [
-        "mwl:cdn=\"akamai\""
-      ]
-    },
-    {
-      "ip": "31.184.195.244",
-      "family": "v4",
-      "first_seen": "2026-11-26T18:00:00Z",
-      "last_seen": "2026-11-26T18:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Bing Webcrawler User-Agent (BingBot)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "34665",
-      "asn_name": "PINDC-AS Petersburg Internet Network ltd.",
-      "asn_prefix": "31.184.195.0/24",
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "4.148.17.104",
-      "family": "v4",
-      "first_seen": "2026-11-26T16:00:00Z",
-      "last_seen": "2026-11-26T16:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP unable to match response to request"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "4.144.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ]
-    },
-    {
-      "ip": "152.32.207.234",
-      "family": "v4",
-      "first_seen": "2026-11-26T16:00:00Z",
-      "last_seen": "2026-11-26T16:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN MS Terminal Server Traffic on Non-standard Port"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "135377",
-      "asn_name": "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-      "asn_prefix": "152.32.207.0/24",
-      "payloads": [
-        "\u00033.\\xe0Cookie: mstshash=Administrator"
-      ]
-    },
-    {
-      "ip": "38.25.218.245",
-      "family": "v4",
-      "first_seen": "2026-11-27T00:00:00Z",
-      "last_seen": "2026-11-27T00:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP unable to match response to request"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "61461",
-      "asn_name": "AS61461 - Airtek Solutions C.A.",
-      "asn_prefix": "38.25.192.0/19"
-    },
     {
       "ip": "205.251.197.218",
       "family": "v4",
@@ -2189,6 +2084,87 @@
       "asn_prefix": "35.210.0.0/16",
       "tags": [
         "mwl:cloud=\"gcp\""
+      ]
+    },
+    {
+      "ip": "20.84.153.187",
+      "family": "v4",
+      "first_seen": "2026-12-03T19:00:00Z",
+      "last_seen": "2026-12-03T19:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /druid/index.html"
+      ]
+    },
+    {
+      "ip": "20.65.202.158",
+      "family": "v4",
+      "first_seen": "2026-12-03T16:00:00Z",
+      "last_seen": "2026-12-03T16:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "20.98.155.81",
+      "family": "v4",
+      "first_seen": "2026-12-03T14:00:00Z",
+      "last_seen": "2026-12-03T14:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "152.32.252.94",
+      "family": "v4",
+      "first_seen": "2026-12-03T22:00:00Z",
+      "last_seen": "2026-12-03T22:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN MS Terminal Server Traffic on Non-standard Port"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "135377",
+      "asn_name": "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      "asn_prefix": "152.32.252.0/24",
+      "payloads": [
+        "\u00033.\\xe0Cookie: mstshash=Administrator"
       ]
     }
   ]
