@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T01:00:00Z",
+  "generated_at": "2026-12-06T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 58,
-    "v4": 58,
+    "total": 60,
+    "v4": 60,
     "v6": 0
   },
   "items": [
@@ -243,39 +243,6 @@
       "asn": "16276",
       "asn_name": "OVH OVH SAS",
       "asn_prefix": "37.187.0.0/16"
-    },
-    {
-      "ip": "185.230.125.24",
-      "family": "v4",
-      "first_seen": "2026-11-29T12:00:00Z",
-      "last_seen": "2026-11-29T12:00:00Z",
-      "scenarios": [
-        "crowdsec/anomaly score out-of-band: rce: 5, anomaly: 5, "
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "9009",
-      "asn_name": "M247 M247 Europe SRL",
-      "asn_prefix": "185.230.125.0/24"
-    },
-    {
-      "ip": "171.244.25.37",
-      "family": "v4",
-      "first_seen": "2026-11-29T12:00:00Z",
-      "last_seen": "2026-11-29T12:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "7552",
-      "asn_name": "VIETEL-AS-AP - Viettel Group",
-      "asn_prefix": "171.244.0.0/16",
-      "payloads": [
-        "GET /dana-na/auth/url_default/welcome.cgi"
-      ]
     },
     {
       "ip": "20.169.23.2",
@@ -1410,6 +1377,116 @@
       ],
       "payloads": [
         "GET /autodiscover/autodiscover.json?@zdi/Powershell"
+      ]
+    },
+    {
+      "ip": "175.169.202.55",
+      "family": "v4",
+      "first_seen": "2026-12-06T11:00:00Z",
+      "last_seen": "2026-12-06T11:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "payloads": [
+        "GET /app/login",
+        "GET /",
+        "GET /System/Ping",
+        "GET /v1",
+        "GET /api/health",
+        "GET /v1/models",
+        "GET /redfish/v1/",
+        "GET /redfish/v1",
+        "GET /ocpp/",
+        "GET /ocpp",
+        "GET /ekp/login.jsp",
+        "GET /tplus/"
+      ]
+    },
+    {
+      "ip": "216.180.246.202",
+      "family": "v4",
+      "first_seen": "2026-12-06T05:00:00Z",
+      "last_seen": "2026-12-06T05:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "payloads": [
+        "GET /admin/index.html",
+        "GET /+CSCOE+/logon.html",
+        "GET /remote/login",
+        "GET /",
+        "GET /login",
+        "GET /manage/account/login",
+        "GET /index.html",
+        "GET /cgi-bin/login.cgi",
+        "GET /login.htm",
+        "GET /login.html",
+        "GET /login.jsp",
+        "GET /doc/index.html"
+      ]
+    },
+    {
+      "ip": "13.68.242.244",
+      "family": "v4",
+      "first_seen": "2026-12-06T01:00:00Z",
+      "last_seen": "2026-12-06T01:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-crawl-non_statics",
+        "crowdsec/http-probing",
+        "crowdsec/http-wordpress-scan"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /flamini.php",
+        "GET /alfa.php",
+        "GET /wp-content/index.php",
+        "GET /wp-includes/ID3/about.php",
+        "GET /wp-content/admin.php",
+        "GET /wp-manager.php",
+        "GET /adminfuns.php",
+        "GET /wp-admin/includes/class-wp-site-list.php",
+        "GET /wp-admin/js/index.php",
+        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+        "GET /this_is_a_new_hello_world.php",
+        "GET /boots.php",
+        "GET /cost.php",
+        "GET /ultradybbuks.php?p=",
+        "GET /invisit.php?p=",
+        "GET /zan.php",
+        "GET /alfa-bypass.php",
+        "GET /dsas.php",
+        "GET /xa63.php",
+        "GET /pikuu.php"
+      ]
+    },
+    {
+      "ip": "199.165.159.145",
+      "family": "v4",
+      "first_seen": "2026-12-06T01:00:00Z",
+      "last_seen": "2026-12-06T01:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "payloads": [
+        "GET /remote/logincheck"
       ]
     }
   ]
