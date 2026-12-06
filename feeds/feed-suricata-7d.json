@@ -1,133 +1,13 @@
 {
-  "generated_at": "2026-12-05T13:00:00Z",
+  "generated_at": "2026-12-06T01:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
     "total": 90,
-    "v4": 79,
-    "v6": 11
+    "v4": 78,
+    "v6": 12
   },
   "items": [
-    {
-      "ip": "43.165.61.15",
-      "family": "v4",
-      "first_seen": "2026-11-28T17:00:00Z",
-      "last_seen": "2026-11-28T17:00:00Z",
-      "scenarios": [
-        "crowdsec/http-probing",
-        "suricata/ET WEB_SERVER Script tag in URI Possible Cross Site Scripting Attempt"
-      ],
-      "sources": [
-        "crowdsec",
-        "suricata"
-      ],
-      "asn": "132203",
-      "asn_name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
-      "asn_prefix": "43.165.0.0/18",
-      "payloads": [
-        "GET /lowercheck1795888600",
-        "GET /",
-        "POST /sdk",
-        "GET /asofKlj",
-        "GET /?parameter=../../../etc/passwd",
-        "GET /?parameter=<hellot>hello",
-        "GET /?parameter=%3Chellot%3Ehello",
-        "GET /?parameter=<script>alert(1)</script>",
-        "GET /?parameter=%3Cscript%3Ealert%281%29%3C%2Fscript%3E",
-        "GET /?parameter=cmd.exe",
-        "GET /evox/about"
-      ]
-    },
-    {
-      "ip": "38.186.223.45",
-      "family": "v4",
-      "first_seen": "2026-11-28T19:00:00Z",
-      "last_seen": "2026-11-28T19:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "393442",
-      "asn_name": "UNITED-FIBER - United Electric Cooperative",
-      "asn_prefix": "38.186.220.0/22",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "157.245.172.240",
-      "family": "v4",
-      "first_seen": "2026-11-28T15:00:00Z",
-      "last_seen": "2026-11-28T15:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "157.245.160.0/20",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "76.149.24.143",
-      "family": "v4",
-      "first_seen": "2026-11-28T15:00:00Z",
-      "last_seen": "2026-11-28T15:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "7922",
-      "asn_name": "COMCAST-7922 - Comcast Cable Communications, LLC",
-      "asn_prefix": "76.128.0.0/11",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "153.117.34.153",
-      "family": "v4",
-      "first_seen": "2026-11-28T13:00:00Z",
-      "last_seen": "2026-11-28T13:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT HackingTrio UA (Hello, World)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "9541",
-      "asn_name": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
-      "asn_prefix": "153.117.34.0/24",
-      "payloads": [
-        "POST /GponForm/diag_Form?images/"
-      ]
-    },
-    {
-      "ip": "5.100.16.36",
-      "family": "v4",
-      "first_seen": "2026-11-28T20:00:00Z",
-      "last_seen": "2026-11-28T20:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "28876",
-      "asn_name": "SUEC-DACOR-AS suec // dacor GmbH",
-      "asn_prefix": "5.100.0.0/19",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
     {
       "ip": "20.199.187.7",
       "family": "v4",
@@ -1621,6 +1501,117 @@
       "asn_prefix": "104.64.192.0/19",
       "tags": [
         "mwl:cdn=\"akamai\""
+      ]
+    },
+    {
+      "ip": "64.227.17.51",
+      "family": "v4",
+      "first_seen": "2026-12-05T21:00:00Z",
+      "last_seen": "2026-12-05T21:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "64.227.16.0/20",
+      "payloads": [
+        "GET /identity"
+      ]
+    },
+    {
+      "ip": "98.238.133.207",
+      "family": "v4",
+      "first_seen": "2026-12-05T21:00:00Z",
+      "last_seen": "2026-12-05T21:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "7922",
+      "asn_name": "COMCAST-7922 - Comcast Cable Communications, LLC",
+      "asn_prefix": "98.192.0.0/10",
+      "payloads": [
+        "GET /identity"
+      ]
+    },
+    {
+      "ip": "20.171.10.118",
+      "family": "v4",
+      "first_seen": "2026-12-05T18:00:00Z",
+      "last_seen": "2026-12-05T18:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.160.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:001d",
+      "family": "v6",
+      "first_seen": "2026-12-05T14:00:00Z",
+      "last_seen": "2026-12-05T14:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Suspicious inbound to PostgreSQL port 5432"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "20.118.224.98",
+      "family": "v4",
+      "first_seen": "2026-12-05T13:00:00Z",
+      "last_seen": "2026-12-05T13:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "20.84.153.123",
+      "family": "v4",
+      "first_seen": "2026-12-05T23:00:00Z",
+      "last_seen": "2026-12-05T23:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA SSH invalid banner"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
       ]
     }
   ]
