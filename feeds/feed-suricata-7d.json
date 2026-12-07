@@ -1,133 +1,13 @@
 {
-  "generated_at": "2026-12-06T13:00:00Z",
+  "generated_at": "2026-12-07T01:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
-    "total": 81,
-    "v4": 69,
+    "total": 89,
+    "v4": 77,
     "v6": 12
   },
   "items": [
-    {
-      "ip": "80.66.83.43",
-      "family": "v4",
-      "first_seen": "2026-11-29T22:00:00Z",
-      "last_seen": "2026-11-29T22:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN MS Terminal Server Traffic on Non-standard Port"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "216473",
-      "asn_name": "net-host Bashinskii Vadim Ruslanovich",
-      "asn_prefix": "80.66.83.0/24",
-      "payloads": [
-        "\u0003/*\\xe0Cookie: mstshash=Administr"
-      ]
-    },
-    {
-      "ip": "159.89.85.150",
-      "family": "v4",
-      "first_seen": "2026-11-29T17:00:00Z",
-      "last_seen": "2026-11-29T17:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "159.89.80.0/20",
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "175.195.238.137",
-      "family": "v4",
-      "first_seen": "2026-11-29T15:00:00Z",
-      "last_seen": "2026-11-29T15:00:00Z",
-      "scenarios": [
-        "suricata/ET WEB_SERVER WebShell Generic - wget http - POST"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "4766",
-      "asn_name": "KIXS-AS-KR-KR - Korea Telecom",
-      "asn_prefix": "175.192.0.0/13",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
-    {
-      "ip": "62.169.136.3",
-      "family": "v4",
-      "first_seen": "2026-11-29T14:00:00Z",
-      "last_seen": "2026-11-29T14:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible Apache log4j RCE Attempt - 2021/12/12 Obfuscation Observed M2 (udp) (Outbound) (CVE-2021-44228)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "209103",
-      "asn_name": "ProtonVPN Proton AG",
-      "asn_prefix": "62.169.136.0/24"
-    },
-    {
-      "ip": "14.137.11.18",
-      "family": "v4",
-      "first_seen": "2026-11-29T13:00:00Z",
-      "last_seen": "2026-11-29T13:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "55850",
-      "asn_name": "MERCURYNZ-AS-AP - Mercury NZ Limited",
-      "asn_prefix": "14.137.0.0/19",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "2a06:4880:0000:0000:0000:0000:0000:000b",
-      "family": "v6",
-      "first_seen": "2026-11-29T13:00:00Z",
-      "last_seen": "2026-11-29T13:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious inbound to PostgreSQL port 5432"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "138.197.15.3",
-      "family": "v4",
-      "first_seen": "2026-11-30T00:00:00Z",
-      "last_seen": "2026-11-30T00:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "138.197.0.0/20",
-      "payloads": [
-        "GET /"
-      ]
-    },
     {
       "ip": "18.97.19.210",
       "family": "v4",
@@ -1455,6 +1335,297 @@
       "asn_prefix": "20.64.0.0/10",
       "tags": [
         "mwl:cloud=\"azure\""
+      ]
+    },
+    {
+      "ip": "144.217.66.162",
+      "family": "v4",
+      "first_seen": "2026-12-06T19:00:00Z",
+      "last_seen": "2026-12-06T19:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Potential SSH Scan OUTBOUND"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "16276",
+      "asn_name": "OVH OVH SAS",
+      "asn_prefix": "144.217.0.0/16"
+    },
+    {
+      "ip": "206.189.231.86",
+      "family": "v4",
+      "first_seen": "2026-12-06T18:00:00Z",
+      "last_seen": "2026-12-06T18:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "206.189.224.0/20",
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "104.23.225.179",
+      "family": "v4",
+      "first_seen": "2026-12-06T17:00:00Z",
+      "last_seen": "2026-12-06T17:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "104.23.225.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "104.23.229.126",
+      "family": "v4",
+      "first_seen": "2026-12-06T17:00:00Z",
+      "last_seen": "2026-12-06T17:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "104.23.229.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "172.71.122.187",
+      "family": "v4",
+      "first_seen": "2026-12-06T17:00:00Z",
+      "last_seen": "2026-12-06T17:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "172.71.122.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "172.71.127.58",
+      "family": "v4",
+      "first_seen": "2026-12-06T17:00:00Z",
+      "last_seen": "2026-12-06T17:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "172.71.127.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "172.71.232.42",
+      "family": "v4",
+      "first_seen": "2026-12-06T17:00:00Z",
+      "last_seen": "2026-12-06T17:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "172.71.232.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "172.71.119.104",
+      "family": "v4",
+      "first_seen": "2026-12-06T17:00:00Z",
+      "last_seen": "2026-12-06T17:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "172.71.119.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "104.23.227.69",
+      "family": "v4",
+      "first_seen": "2026-12-06T17:00:00Z",
+      "last_seen": "2026-12-06T17:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "104.23.227.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "20.106.60.19",
+      "family": "v4",
+      "first_seen": "2026-12-06T15:00:00Z",
+      "last_seen": "2026-12-06T15:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "172.104.94.242",
+      "family": "v4",
+      "first_seen": "2026-12-07T00:00:00Z",
+      "last_seen": "2026-12-07T00:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "63949",
+      "asn_name": "AKAMAI-LINODE-AP - Akamai Connected Cloud",
+      "asn_prefix": "172.104.64.0/19",
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:001b",
+      "family": "v6",
+      "first_seen": "2026-12-06T14:00:00Z",
+      "last_seen": "2026-12-06T14:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Suspicious inbound to Oracle SQL port 1521"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "192.42.116.29",
+      "family": "v4",
+      "first_seen": "2026-12-06T14:00:00Z",
+      "last_seen": "2026-12-06T14:00:00Z",
+      "scenarios": [
+        "suricata/ET TOR Known Tor Relay/Router (Not Exit) Node Traffic group 327"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "215125",
+      "asn_name": "Cyberology-AS Church of Cyberology",
+      "asn_prefix": "192.42.116.0/24"
+    },
+    {
+      "ip": "40.124.186.170",
+      "family": "v4",
+      "first_seen": "2026-12-06T14:00:00Z",
+      "last_seen": "2026-12-06T14:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.124.0.0/16",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "141.101.97.73",
+      "family": "v4",
+      "first_seen": "2026-12-06T13:00:00Z",
+      "last_seen": "2026-12-06T13:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "141.101.97.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /robots.txt"
       ]
     }
   ]
