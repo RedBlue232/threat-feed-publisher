@@ -1,168 +1,13 @@
 {
-  "generated_at": "2026-12-07T01:00:00Z",
+  "generated_at": "2026-12-07T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 53,
-    "v4": 53,
+    "total": 51,
+    "v4": 51,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "20.169.23.2",
-      "family": "v4",
-      "first_seen": "2026-11-30T10:00:00Z",
-      "last_seen": "2026-11-30T10:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-crawl-non_statics",
-        "crowdsec/http-probing",
-        "crowdsec/http-wordpress-scan"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.160.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /zv.php",
-        "GET /cache.php",
-        "GET /goods.php",
-        "GET /wp-file-lock.php",
-        "GET /wp-fgban13jx3.php",
-        "GET /wp-admin/includes/class-wp-site-list.php",
-        "GET /wp-X1s2e6h3p7.php",
-        "GET /admin.php",
-        "GET /adminfuns.php",
-        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
-        "GET /this_is_a_new_hello_world.php",
-        "GET /ass.php",
-        "GET /da.php",
-        "GET /uu.php",
-        "GET /pikuu.php",
-        "GET /ch.php",
-        "GET /admiin.php",
-        "GET /reno.php",
-        "GET /x_.php",
-        "GET /file-admin120(1).php"
-      ]
-    },
-    {
-      "ip": "20.219.131.233",
-      "family": "v4",
-      "first_seen": "2026-11-30T10:00:00Z",
-      "last_seen": "2026-11-30T10:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-backdoors-attempts",
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.192.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /wp-login.php",
-        "GET /wp-admin/",
-        "GET /wp-admin/index.php",
-        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
-        "GET /this_is_a_new_hello_world.php",
-        "GET /llw.php",
-        "GET /pu9.php",
-        "GET /s.php",
-        "GET /ass.php",
-        "GET /dd.php",
-        "GET /ws.php",
-        "GET /wp_blog_foo.php",
-        "GET /css.php"
-      ]
-    },
-    {
-      "ip": "20.28.216.53",
-      "family": "v4",
-      "first_seen": "2026-11-30T05:00:00Z",
-      "last_seen": "2026-11-30T05:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-backdoors-attempts",
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.0.0.0/11",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /admin.php/pu9.php",
-        "GET /admin.php/admin.php",
-        "GET /wp-admin/index.php",
-        "GET /css.php",
-        "GET /ws.php",
-        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
-        "GET /this_is_a_new_hello_world.php",
-        "GET /x_.php",
-        "GET /2P.php",
-        "GET /wpefix.php",
-        "GET /done-1.php",
-        "GET /ebkid.php",
-        "GET /lann.php",
-        "GET /term.php",
-        "GET /king.php",
-        "GET /wp-admizh.php"
-      ]
-    },
-    {
-      "ip": "20.191.226.110",
-      "family": "v4",
-      "first_seen": "2026-11-30T03:00:00Z",
-      "last_seen": "2026-11-30T03:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-wordpress-scan"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.184.0.0/13",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /wp-admin/includes/class-wp-site-list.php",
-        "GET /wp-X1s2e6h3p7.php",
-        "GET /wp-content/index.php",
-        "GET /wp-includes/ID3/about.php",
-        "GET /adminfuns.php",
-        "GET /admine.php",
-        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
-        "GET /this_is_a_new_hello_world.php",
-        "GET /pikuu.php",
-        "GET /shellzaz.php",
-        "GET /filemanager.php",
-        "GET /mmrp.php",
-        "GET /m.php",
-        "GET /cc13.php?p=",
-        "GET /sag.php",
-        "GET /HAvr34.php",
-        "GET /yukle.php"
-      ]
-    },
     {
       "ip": "34.78.189.223",
       "family": "v4",
@@ -1259,6 +1104,7 @@
         "crowdsec"
       ],
       "asn": "22168",
+      "asn_name": "SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc.",
       "asn_prefix": "199.165.159.0/24",
       "payloads": [
         "GET /remote/logincheck"
@@ -1343,6 +1189,47 @@
       "asn_prefix": "135.119.0.0/16",
       "payloads": [
         "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "66.132.195.125",
+      "family": "v4",
+      "first_seen": "2026-12-07T05:00:00Z",
+      "last_seen": "2026-12-07T05:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "66.132.159.164",
+      "family": "v4",
+      "first_seen": "2026-12-07T04:00:00Z",
+      "last_seen": "2026-12-07T04:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.159.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
       ]
     }
   ]
