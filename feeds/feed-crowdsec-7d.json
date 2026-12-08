@@ -1,111 +1,13 @@
 {
-  "generated_at": "2026-12-08T01:00:00Z",
+  "generated_at": "2026-12-08T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 52,
-    "v4": 52,
+    "total": 51,
+    "v4": 51,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "184.105.139.67",
-      "family": "v4",
-      "first_seen": "2026-12-01T05:00:00Z",
-      "last_seen": "2026-12-01T05:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "6939",
-      "asn_name": "HURRICANE - Hurricane Electric LLC",
-      "asn_prefix": "184.104.0.0/15",
-      "payloads": [
-        "GET /remote/logincheck"
-      ]
-    },
-    {
-      "ip": "34.77.48.212",
-      "family": "v4",
-      "first_seen": "2026-12-01T05:00:00Z",
-      "last_seen": "2026-12-01T05:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "34.77.48.0/20",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /info.php",
-        "GET /admin-panel/.env",
-        "GET /administrator/.env",
-        "GET /phpinfo.php",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "20.55.38.37",
-      "family": "v4",
-      "first_seen": "2026-12-01T02:00:00Z",
-      "last_seen": "2026-12-01T02:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.48.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /owa/auth/logon.aspx"
-      ]
-    },
-    {
-      "ip": "16.147.6.53",
-      "family": "v4",
-      "first_seen": "2026-12-01T01:00:00Z",
-      "last_seen": "2026-12-01T01:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "16509",
-      "asn_name": "AMAZON-02 - Amazon.com, Inc.",
-      "asn_prefix": "16.147.0.0/17",
-      "tags": [
-        "mwl:cloud=\"aws\""
-      ],
-      "payloads": [
-        "GET /owa/auth/logon.aspx"
-      ]
-    },
     {
       "ip": "77.204.106.112",
       "family": "v4",
@@ -1156,7 +1058,7 @@
       "ip": "64.225.23.101",
       "family": "v4",
       "first_seen": "2026-12-07T21:00:00Z",
-      "last_seen": "2026-12-07T21:00:00Z",
+      "last_seen": "2026-12-08T04:00:00Z",
       "scenarios": [
         "crowdsec/http-cve-probing"
       ],
@@ -1237,6 +1139,67 @@
         "GET /OIE2NkDWdnM.php",
         "GET /gtc.php",
         "GET /ac.php"
+      ]
+    },
+    {
+      "ip": "20.118.235.123",
+      "family": "v4",
+      "first_seen": "2026-12-08T09:00:00Z",
+      "last_seen": "2026-12-08T09:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /actuator/health"
+      ]
+    },
+    {
+      "ip": "167.172.181.218",
+      "family": "v4",
+      "first_seen": "2026-12-08T05:00:00Z",
+      "last_seen": "2026-12-08T05:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "167.172.176.0/20",
+      "payloads": [
+        "GET /solr/admin/info/system"
+      ]
+    },
+    {
+      "ip": "167.94.146.50",
+      "family": "v4",
+      "first_seen": "2026-12-08T02:00:00Z",
+      "last_seen": "2026-12-08T02:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398705",
+      "asn_name": "CENSYS-ARIN-02 - Censys, Inc.",
+      "asn_prefix": "167.94.146.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
       ]
     }
   ]
