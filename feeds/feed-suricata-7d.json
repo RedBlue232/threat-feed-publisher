@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:00:00Z",
+  "generated_at": "2026-12-08T01:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
@@ -8,54 +8,6 @@
     "v6": 13
   },
   "items": [
-    {
-      "ip": "2a06:4880:0000:0000:0000:0000:0000:000e",
-      "family": "v6",
-      "first_seen": "2026-11-30T13:00:00Z",
-      "last_seen": "2026-11-30T13:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious inbound to Oracle SQL port 1521"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "173.249.41.129",
-      "family": "v4",
-      "first_seen": "2026-11-30T13:00:00Z",
-      "last_seen": "2026-11-30T13:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "51167",
-      "asn_name": "CONTABO Contabo GmbH",
-      "asn_prefix": "173.249.40.0/23",
-      "payloads": [
-        "POST /"
-      ]
-    },
-    {
-      "ip": "152.32.130.191",
-      "family": "v4",
-      "first_seen": "2026-11-30T13:00:00Z",
-      "last_seen": "2026-11-30T13:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA TLS invalid SNI length"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "135377",
-      "asn_name": "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-      "asn_prefix": "152.32.130.0/24"
-    },
     {
       "ip": "159.65.168.103",
       "family": "v4",
@@ -1553,6 +1505,60 @@
       "asn": "211298",
       "asn_name": "DRIFTNET Driftnet Ltd",
       "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "40.76.114.161",
+      "family": "v4",
+      "first_seen": "2026-12-07T20:00:00Z",
+      "last_seen": "2026-12-07T20:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.76.0.0/14",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "2a06:4880:c000:0000:0000:0000:0000:00f1",
+      "family": "v6",
+      "first_seen": "2026-12-07T15:00:00Z",
+      "last_seen": "2026-12-07T15:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA IKE invalid proposal"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "54.169.1.139",
+      "family": "v4",
+      "first_seen": "2026-12-07T23:00:00Z",
+      "last_seen": "2026-12-07T23:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA HTTP unable to match response to request"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "16509",
+      "asn_name": "AMAZON-02 - Amazon.com, Inc.",
+      "asn_prefix": "54.169.0.0/17",
+      "tags": [
+        "mwl:cloud=\"aws\""
+      ]
     }
   ]
 }

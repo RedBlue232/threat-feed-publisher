@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-07T13:00:00Z",
+  "updated_at": "2026-12-08T01:00:00Z",
   "ttl_days": 7,
   "counts": {
-    "total": 133,
-    "v4": 120,
+    "total": 134,
+    "v4": 121,
     "v6": 13
   },
   "feeds": {
     "all": {
-      "total": 133,
-      "v4": 120,
+      "total": 134,
+      "v4": 121,
       "v6": 13
     },
     "crowdsec": {
-      "total": 51,
-      "v4": 51,
+      "total": 52,
+      "v4": 52,
       "v6": 0
     },
     "suricata": {
@@ -24,7 +24,7 @@
     }
   },
   "sources": {
-    "crowdsec": 51,
+    "crowdsec": 52,
     "suricata": 85
   }
 }

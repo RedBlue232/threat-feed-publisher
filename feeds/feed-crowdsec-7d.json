@@ -1,134 +1,13 @@
 {
-  "generated_at": "2026-12-07T13:00:00Z",
+  "generated_at": "2026-12-08T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 51,
-    "v4": 51,
+    "total": 52,
+    "v4": 52,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "34.78.189.223",
-      "family": "v4",
-      "first_seen": "2026-11-30T23:00:00Z",
-      "last_seen": "2026-11-30T23:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "34.78.176.0/20",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /info.php",
-        "GET /admin/.env",
-        "GET /admin-panel/.env",
-        "GET /administrator/.env",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "66.132.159.158",
-      "family": "v4",
-      "first_seen": "2026-11-30T20:00:00Z",
-      "last_seen": "2026-11-30T20:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.159.0/24",
-      "tags": [
-        "mwl:scanner=\"censys\""
-      ],
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "20.169.83.208",
-      "family": "v4",
-      "first_seen": "2026-11-30T20:00:00Z",
-      "last_seen": "2026-11-30T20:00:00Z",
-      "scenarios": [
-        "crowdsec/http-cve-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.160.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /developmentserver/metadatauploader"
-      ]
-    },
-    {
-      "ip": "93.152.215.205",
-      "family": "v4",
-      "first_seen": "2026-11-30T19:00:00Z",
-      "last_seen": "2026-11-30T19:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "207043",
-      "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-      "asn_prefix": "93.152.215.0/24",
-      "payloads": [
-        "POST /global-protect/prelogin.esp?tmp=tmp&clientVer=4100&clientos=Windows"
-      ]
-    },
-    {
-      "ip": "66.132.159.149",
-      "family": "v4",
-      "first_seen": "2026-11-30T14:00:00Z",
-      "last_seen": "2026-11-30T14:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.159.0/24",
-      "tags": [
-        "mwl:scanner=\"censys\""
-      ],
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
     {
       "ip": "184.105.139.67",
       "family": "v4",
@@ -1230,6 +1109,134 @@
       "payloads": [
         "GET /",
         "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "167.94.146.49",
+      "family": "v4",
+      "first_seen": "2026-12-08T00:00:00Z",
+      "last_seen": "2026-12-08T00:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398705",
+      "asn_name": "CENSYS-ARIN-02 - Censys, Inc.",
+      "asn_prefix": "167.94.146.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "66.132.195.240",
+      "family": "v4",
+      "first_seen": "2026-12-08T00:00:00Z",
+      "last_seen": "2026-12-08T00:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "64.225.23.101",
+      "family": "v4",
+      "first_seen": "2026-12-07T21:00:00Z",
+      "last_seen": "2026-12-07T21:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "64.225.16.0/20",
+      "payloads": [
+        "POST /wp-json/batch/v1"
+      ]
+    },
+    {
+      "ip": "66.132.195.92",
+      "family": "v4",
+      "first_seen": "2026-12-07T20:00:00Z",
+      "last_seen": "2026-12-07T20:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "66.132.195.115",
+      "family": "v4",
+      "first_seen": "2026-12-07T18:00:00Z",
+      "last_seen": "2026-12-07T18:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "20.12.203.190",
+      "family": "v4",
+      "first_seen": "2026-12-07T16:00:00Z",
+      "last_seen": "2026-12-07T16:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.0.0.0/11",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+        "GET /this_is_a_new_hello_world.php",
+        "GET /connects.php",
+        "GET /oexfb.php",
+        "GET /pzfqg.php",
+        "GET /um7icLT1BPC.php",
+        "GET /system_log.php",
+        "GET /RlFAc3MGgQf.php",
+        "GET /OIE2NkDWdnM.php",
+        "GET /gtc.php",
+        "GET /ac.php"
       ]
     }
   ]
