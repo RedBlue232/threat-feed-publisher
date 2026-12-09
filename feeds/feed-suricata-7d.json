@@ -1,103 +1,13 @@
 {
-  "generated_at": "2026-12-08T13:00:00Z",
+  "generated_at": "2026-12-09T01:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
-    "total": 82,
-    "v4": 70,
+    "total": 80,
+    "v4": 68,
     "v6": 12
   },
   "items": [
-    {
-      "ip": "20.163.59.183",
-      "family": "v4",
-      "first_seen": "2026-12-01T22:00:00Z",
-      "last_seen": "2026-12-01T22:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP unable to match response to request"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.160.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ]
-    },
-    {
-      "ip": "35.209.250.149",
-      "family": "v4",
-      "first_seen": "2026-12-01T21:00:00Z",
-      "last_seen": "2026-12-01T21:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP unable to match response to request"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "15169",
-      "asn_name": "GOOGLE - Google LLC",
-      "asn_prefix": "35.208.0.0/15",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ]
-    },
-    {
-      "ip": "31.14.32.8",
-      "family": "v4",
-      "first_seen": "2026-12-01T19:00:00Z",
-      "last_seen": "2026-12-01T19:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious User-Agent Containing Web Scan/er Likely Web Scanner"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "201401",
-      "asn_name": "NewVM-AS NewVM B.V.",
-      "asn_prefix": "31.14.32.0/24",
-      "tags": [
-        "mwl:scanner=\"modat\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "2a06:4880:c000:0000:0000:0000:0000:00fc",
-      "family": "v6",
-      "first_seen": "2026-12-01T13:00:00Z",
-      "last_seen": "2026-12-01T13:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA IKE invalid proposal"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "195.182.16.183",
-      "family": "v4",
-      "first_seen": "2026-12-01T22:00:00Z",
-      "last_seen": "2026-12-01T22:00:00Z",
-      "scenarios": [
-        "suricata/ET WEB_SERVER /etc/passwd Detected in URI"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "206264",
-      "asn_name": "AMARUTU-TECHNOLOGY Amarutu Technology Ltd",
-      "asn_prefix": "195.182.16.0/24",
-      "payloads": [
-        "GET /..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd"
-      ]
-    },
     {
       "ip": "35.210.31.160",
       "family": "v4",
@@ -1510,6 +1420,60 @@
       "asn_prefix": "152.32.207.0/24",
       "payloads": [
         "\u00033.\\xe0Cookie: mstshash=Administrator"
+      ]
+    },
+    {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:0022",
+      "family": "v6",
+      "first_seen": "2026-12-08T14:00:00Z",
+      "last_seen": "2026-12-08T14:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Suspicious inbound to PostgreSQL port 5432"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "121.224.78.106",
+      "family": "v4",
+      "first_seen": "2026-12-08T13:00:00Z",
+      "last_seen": "2026-12-08T13:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "140292",
+      "asn_name": "CHINATELECOM-JIANGSU-SUZHOU-5G-NETWORK - CHINATELECOM Jiangsu province Suzhou 5G network",
+      "asn_prefix": "121.224.0.0/16",
+      "payloads": [
+        "GET /identity"
+      ]
+    },
+    {
+      "ip": "40.80.204.134",
+      "family": "v4",
+      "first_seen": "2026-12-08T17:00:00Z",
+      "last_seen": "2026-12-08T17:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.80.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
       ]
     }
   ]
