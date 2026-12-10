@@ -1,91 +1,13 @@
 {
-  "generated_at": "2026-12-10T01:00:00Z",
+  "generated_at": "2026-12-10T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 47,
-    "v4": 47,
+    "total": 46,
+    "v4": 46,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "46.151.178.14",
-      "family": "v4",
-      "first_seen": "2026-12-03T12:00:00Z",
-      "last_seen": "2026-12-03T12:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "211443",
-      "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-      "asn_prefix": "46.151.178.0/24",
-      "payloads": [
-        "GET /ews/exchange.asmx"
-      ]
-    },
-    {
-      "ip": "20.29.43.164",
-      "family": "v4",
-      "first_seen": "2026-12-03T10:00:00Z",
-      "last_seen": "2026-12-03T10:00:00Z",
-      "scenarios": [
-        "crowdsec/CVE-2022-41082"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.0.0.0/11",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /autodiscover/autodiscover.json?@zdi/Powershell"
-      ]
-    },
-    {
-      "ip": "147.182.154.58",
-      "family": "v4",
-      "first_seen": "2026-12-03T06:00:00Z",
-      "last_seen": "2026-12-03T06:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent",
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "crowdsec",
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "147.182.144.0/20",
-      "payloads": [
-        "GET /aaa9",
-        "GET /aab8"
-      ]
-    },
-    {
-      "ip": "184.105.139.69",
-      "family": "v4",
-      "first_seen": "2026-12-03T01:00:00Z",
-      "last_seen": "2026-12-03T01:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "6939",
-      "asn_name": "HURRICANE - Hurricane Electric LLC",
-      "asn_prefix": "184.104.0.0/15",
-      "payloads": [
-        "GET /remote/logincheck"
-      ]
-    },
     {
       "ip": "66.132.195.93",
       "family": "v4",
@@ -1165,6 +1087,73 @@
         "GET /lanbai.php",
         "GET /add.php",
         "GET /radio.php"
+      ]
+    },
+    {
+      "ip": "199.165.159.193",
+      "family": "v4",
+      "first_seen": "2026-12-10T09:00:00Z",
+      "last_seen": "2026-12-10T09:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "22168",
+      "asn_name": "SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc.",
+      "asn_prefix": "199.165.159.0/24",
+      "payloads": [
+        "GET /remote/logincheck"
+      ]
+    },
+    {
+      "ip": "65.49.1.172",
+      "family": "v4",
+      "first_seen": "2026-12-10T05:00:00Z",
+      "last_seen": "2026-12-10T05:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "6939",
+      "asn_name": "HURRICANE - Hurricane Electric LLC",
+      "asn_prefix": "65.49.0.0/17",
+      "payloads": [
+        "GET /remote/logincheck"
+      ]
+    },
+    {
+      "ip": "216.180.246.88",
+      "family": "v4",
+      "first_seen": "2026-12-10T05:00:00Z",
+      "last_seen": "2026-12-10T05:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "396982",
+      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "asn_prefix": "216.180.246.0/24",
+      "payloads": [
+        "GET /admin/index.html",
+        "GET /+CSCOE+/logon.html",
+        "GET /remote/login",
+        "GET /",
+        "GET /login",
+        "GET /manage/account/login",
+        "GET /index.html",
+        "GET /cgi-bin/login.cgi",
+        "GET /login.htm",
+        "GET /login.html",
+        "GET /login.jsp",
+        "GET /doc/index.html"
       ]
     }
   ]
