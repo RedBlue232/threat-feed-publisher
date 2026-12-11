@@ -1,109 +1,13 @@
 {
-  "generated_at": "2026-12-10T13:00:00Z",
+  "generated_at": "2026-12-11T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 46,
-    "v4": 46,
+    "total": 45,
+    "v4": 45,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "66.132.195.93",
-      "family": "v4",
-      "first_seen": "2026-12-03T22:00:00Z",
-      "last_seen": "2026-12-03T22:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.195.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "66.132.195.116",
-      "family": "v4",
-      "first_seen": "2026-12-03T21:00:00Z",
-      "last_seen": "2026-12-03T21:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.195.0/24",
-      "payloads": [
-        "GET /info.php",
-        "GET /"
-      ]
-    },
-    {
-      "ip": "106.15.236.209",
-      "family": "v4",
-      "first_seen": "2026-12-03T18:00:00Z",
-      "last_seen": "2026-12-03T18:00:00Z",
-      "scenarios": [
-        "crowdsec/CVE-2017-9841",
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "37963",
-      "asn_name": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
-      "asn_prefix": "106.15.0.0/16",
-      "payloads": [
-        "POST /bin/sh",
-        "POST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input",
-        "POST /?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input",
-        "POST /index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input",
-        "POST /test.hello?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input",
-        "POST /index.php?-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input",
-        "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php",
-        "GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php",
-        "GET /vendor/phpunit/src/Util/PHP/eval-stdin.php",
-        "GET /vendor/phpunit/Util/PHP/eval-stdin.php",
-        "GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php"
-      ]
-    },
-    {
-      "ip": "179.43.171.130",
-      "family": "v4",
-      "first_seen": "2026-12-03T16:00:00Z",
-      "last_seen": "2026-12-03T16:00:00Z",
-      "scenarios": [
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "51852",
-      "asn_name": "PLI-AS Private Layer INC",
-      "asn_prefix": "179.43.171.0/24",
-      "payloads": [
-        "GET /out.php?url=http://testdomain.com",
-        "GET /redirect-to?url=http://testdomain.com",
-        "GET /redirect/?url=http://testdomain.com",
-        "GET /go?url=http://testdomain.com",
-        "GET /?url=http://testdomain.com",
-        "GET /next?next=http://testdomain.com",
-        "GET /redirect.php?goto=http://testdomain.com",
-        "GET /auth?url=http://testdomain.com",
-        "GET /redirect.php?url=http://testdomain.com",
-        "GET /redirect/testdomain.com",
-        "GET /redirect?url=http://testdomain.com"
-      ]
-    },
     {
       "ip": "95.111.216.250",
       "family": "v4",
@@ -1154,6 +1058,79 @@
         "GET /login.html",
         "GET /login.jsp",
         "GET /doc/index.html"
+      ]
+    },
+    {
+      "ip": "191.237.254.198",
+      "family": "v4",
+      "first_seen": "2026-12-10T23:00:00Z",
+      "last_seen": "2026-12-10T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-backdoors-attempts",
+        "crowdsec/http-probing",
+        "crowdsec/http-wordpress-scan"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "191.232.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /adminner.php",
+        "GET /blog/wp-login.php",
+        "GET /admin.php",
+        "GET /ws.php",
+        "GET /1.php",
+        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+        "GET /this_is_a_new_hello_world.php",
+        "GET /wp-includes/kir.php",
+        "GET /wp-content/plugins/pnqonpe/index.php",
+        "GET /congeree.php",
+        "GET /multirole.php?p=",
+        "GET /wpas.php",
+        "GET /tinyfilemanager.php?p=",
+        "GET /king.php",
+        "GET /wp-Iogin.php",
+        "GET /mifta.php"
+      ]
+    },
+    {
+      "ip": "78.242.13.122",
+      "family": "v4",
+      "first_seen": "2026-12-10T23:00:00Z",
+      "last_seen": "2026-12-10T23:00:00Z",
+      "scenarios": [
+        "crowdsec/anomaly score out-of-band: anomaly: 5, "
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "51207",
+      "asn_name": "FREEM Free Mobile SAS",
+      "asn_prefix": "78.240.0.0/13"
+    },
+    {
+      "ip": "66.132.195.64",
+      "family": "v4",
+      "first_seen": "2026-12-10T21:00:00Z",
+      "last_seen": "2026-12-10T21:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /debug/pprof/",
+        "GET /metrics"
       ]
     }
   ]
