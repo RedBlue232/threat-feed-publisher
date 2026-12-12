@@ -1,121 +1,13 @@
 {
-  "generated_at": "2026-12-12T01:00:00Z",
+  "generated_at": "2026-12-12T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 44,
-    "v4": 44,
+    "total": 47,
+    "v4": 47,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "66.132.172.34",
-      "family": "v4",
-      "first_seen": "2026-12-05T11:00:00Z",
-      "last_seen": "2026-12-05T11:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.172.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "20.14.88.130",
-      "family": "v4",
-      "first_seen": "2026-12-05T08:00:00Z",
-      "last_seen": "2026-12-05T08:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.0.0.0/11",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /owa/auth/logon.aspx"
-      ]
-    },
-    {
-      "ip": "35.226.21.244",
-      "family": "v4",
-      "first_seen": "2026-12-05T08:00:00Z",
-      "last_seen": "2026-12-05T08:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-crawl-non_statics",
-        "crowdsec/http-path-traversal-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "35.226.16.0/20",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /.git/config.bak",
-        "GET /.claude/.credentials.json",
-        "GET /.dev.vars",
-        "GET /env.json",
-        "GET /.aws/credentials",
-        "GET /sa.json",
-        "GET /actuator/loggers",
-        "GET /actuator/auditevents",
-        "GET /actuator/threaddump",
-        "GET /id_dsa",
-        "GET /",
-        "GET /nx-4e0b957a",
-        "GET /api/key",
-        "GET /secret.json",
-        "GET /.gitconfig",
-        "GET /.git/packed-refs",
-        "GET /.github/workflows/test.yml",
-        "GET /.gitlab-ci-%2A.yml",
-        "GET /.gitlab/ci/%2A.yml",
-        "GET /.github/workflows/publish.yml"
-      ]
-    },
-    {
-      "ip": "20.118.36.197",
-      "family": "v4",
-      "first_seen": "2026-12-05T08:00:00Z",
-      "last_seen": "2026-12-05T08:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing",
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "crowdsec",
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /manager/html"
-      ]
-    },
     {
       "ip": "20.226.37.13",
       "family": "v4",
@@ -1124,6 +1016,192 @@
       "family": "v4",
       "first_seen": "2026-12-11T23:00:00Z",
       "last_seen": "2026-12-11T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.159.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /debug/pprof/",
+        "GET /metrics"
+      ]
+    },
+    {
+      "ip": "20.46.121.149",
+      "family": "v4",
+      "first_seen": "2026-12-12T09:00:00Z",
+      "last_seen": "2026-12-12T09:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.40.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+        "GET /this_is_a_new_hello_world.php",
+        "GET /opomo.php",
+        "GET /sqaoi.php",
+        "GET /ee.php",
+        "GET /all.php",
+        "GET /tnigo.php",
+        "GET /vgfmb.php",
+        "GET /iindv.php",
+        "GET /xnlet.php",
+        "GET /an.php"
+      ]
+    },
+    {
+      "ip": "62.210.142.169",
+      "family": "v4",
+      "first_seen": "2026-12-12T08:00:00Z",
+      "last_seen": "2026-12-12T08:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "12876",
+      "asn_prefix": "62.210.0.0/16",
+      "payloads": [
+        "GET /remote/login",
+        "GET /admin/index.html",
+        "GET /+CSCOE+/logon.html",
+        "GET /",
+        "GET /login",
+        "GET /manage/account/login",
+        "GET /index.html",
+        "GET /cgi-bin/login.cgi",
+        "GET /login.htm",
+        "GET /login.html",
+        "GET /login.jsp",
+        "GET /doc/index.html"
+      ]
+    },
+    {
+      "ip": "172.172.162.167",
+      "family": "v4",
+      "first_seen": "2026-12-12T07:00:00Z",
+      "last_seen": "2026-12-12T07:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.160.0.0/11",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "179.43.171.130",
+      "family": "v4",
+      "first_seen": "2026-12-12T05:00:00Z",
+      "last_seen": "2026-12-12T05:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "51852",
+      "asn_name": "PLI-AS Private Layer INC",
+      "asn_prefix": "179.43.171.0/24",
+      "payloads": [
+        "GET /redirect/testdomain.com",
+        "GET /redirect?url=http://testdomain.com",
+        "GET /redirect-to?url=http://testdomain.com",
+        "GET /auth?url=http://testdomain.com",
+        "GET /r?url=http://testdomain.com",
+        "GET /?redirect=http://testdomain.com",
+        "GET /redirect.php?u=http://testdomain.com",
+        "GET /url?url=//testdomain.com",
+        "GET /?url=http://testdomain.com",
+        "GET /redirect.php?goto=http://testdomain.com",
+        "GET /redirect/?url=http://testdomain.com"
+      ]
+    },
+    {
+      "ip": "66.132.172.46",
+      "family": "v4",
+      "first_seen": "2026-12-12T04:00:00Z",
+      "last_seen": "2026-12-12T04:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.172.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "43.157.188.77",
+      "family": "v4",
+      "first_seen": "2026-12-12T04:00:00Z",
+      "last_seen": "2026-12-12T04:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-sensitive-files",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "132203",
+      "asn_name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
+      "asn_prefix": "43.157.128.0/18",
+      "payloads": [
+        "GET /phpinfo.php",
+        "GET /phpinfo",
+        "GET /admin/phpinfo.php",
+        "GET /info.php",
+        "GET /.git/config",
+        "GET /.env",
+        "GET /.env.local",
+        "GET /.env.production",
+        "GET /.env.staging",
+        "GET /.env.development",
+        "GET /.env.test",
+        "GET /.env.remote",
+        "GET /.env.bak",
+        "GET /.env.backup",
+        "GET /.env.save"
+      ]
+    },
+    {
+      "ip": "66.132.159.166",
+      "family": "v4",
+      "first_seen": "2026-12-12T03:00:00Z",
+      "last_seen": "2026-12-12T03:00:00Z",
       "scenarios": [
         "crowdsec/http-bad-user-agent"
       ],
