@@ -1,217 +1,13 @@
 {
-  "generated_at": "2026-12-12T13:00:00Z",
+  "generated_at": "2026-12-13T01:00:00Z",
   "ttl_days": 7,
   "scope": "all",
   "counts": {
-    "total": 139,
-    "v4": 129,
+    "total": 141,
+    "v4": 131,
     "v6": 10
   },
   "items": [
-    {
-      "ip": "20.226.37.13",
-      "family": "v4",
-      "first_seen": "2026-12-05T23:00:00Z",
-      "last_seen": "2026-12-05T23:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-backdoors-attempts",
-        "crowdsec/http-probing",
-        "crowdsec/http-wordpress-scan"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.192.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /wp-devirus.php",
-        "GET /wp-ver.php",
-        "GET /wp-admin/index.php",
-        "GET /wp-ainefgskk.php",
-        "GET /ws.php",
-        "GET /css.php",
-        "GET /admin.php/testc.php",
-        "GET /admin.php/admin.php",
-        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
-        "GET /this_is_a_new_hello_world.php",
-        "GET /kgb.php",
-        "GET /wp-c.php",
-        "GET /frr.php",
-        "GET /0.kb-v3.php",
-        "GET /zkk.php",
-        "GET /myglu20.php?p=",
-        "GET /loli.php",
-        "GET /king.php",
-        "GET /x_.php"
-      ]
-    },
-    {
-      "ip": "8.138.120.64",
-      "family": "v4",
-      "first_seen": "2026-12-05T15:00:00Z",
-      "last_seen": "2026-12-05T15:00:00Z",
-      "scenarios": [
-        "crowdsec/http-probing",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "37963",
-      "asn_name": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
-      "asn_prefix": "8.138.0.0/17",
-      "payloads": [
-        "GET /app/login",
-        "GET /",
-        "GET /System/Ping",
-        "GET /v1",
-        "GET /api/health",
-        "GET /v1/models",
-        "GET /redfish/v1/",
-        "GET /redfish/v1",
-        "GET /ocpp/",
-        "GET /ocpp",
-        "GET /ekp/login.jsp",
-        "GET /yunsuo_session_verify/"
-      ]
-    },
-    {
-      "ip": "20.65.170.227",
-      "family": "v4",
-      "first_seen": "2026-12-05T14:00:00Z",
-      "last_seen": "2026-12-05T14:00:00Z",
-      "scenarios": [
-        "crowdsec/CVE-2022-41082"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /autodiscover/autodiscover.json?@zdi/Powershell"
-      ]
-    },
-    {
-      "ip": "64.227.17.51",
-      "family": "v4",
-      "first_seen": "2026-12-05T21:00:00Z",
-      "last_seen": "2026-12-05T21:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "64.227.16.0/20",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "98.238.133.207",
-      "family": "v4",
-      "first_seen": "2026-12-05T21:00:00Z",
-      "last_seen": "2026-12-05T21:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "7922",
-      "asn_name": "COMCAST-7922 - Comcast Cable Communications, LLC",
-      "asn_prefix": "98.192.0.0/10",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "20.171.10.118",
-      "family": "v4",
-      "first_seen": "2026-12-05T18:00:00Z",
-      "last_seen": "2026-12-05T18:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.160.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "2a06:4880:0000:0000:0000:0000:0000:001d",
-      "family": "v6",
-      "first_seen": "2026-12-05T14:00:00Z",
-      "last_seen": "2026-12-05T14:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious inbound to PostgreSQL port 5432"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "20.118.224.98",
-      "family": "v4",
-      "first_seen": "2026-12-05T13:00:00Z",
-      "last_seen": "2026-12-05T13:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "20.84.153.123",
-      "family": "v4",
-      "first_seen": "2026-12-05T23:00:00Z",
-      "last_seen": "2026-12-05T23:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA SSH invalid banner"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ]
-    },
     {
       "ip": "175.169.202.55",
       "family": "v4",
@@ -2697,6 +2493,7 @@
         "crowdsec"
       ],
       "asn": "12876",
+      "asn_name": "AS12876 Scaleway SAS",
       "asn_prefix": "62.210.0.0/16",
       "payloads": [
         "GET /remote/login",
@@ -2883,6 +2680,7 @@
         "suricata"
       ],
       "asn": "8359",
+      "asn_name": "MTS MTS PJSC",
       "asn_prefix": "94.243.8.0/21",
       "payloads": [
         "POST /HNAP1/"
@@ -2926,6 +2724,259 @@
       "payloads": [
         "HEAD /phpinfo.php"
       ]
+    },
+    {
+      "ip": "3.150.112.16",
+      "family": "v4",
+      "first_seen": "2026-12-13T00:00:00Z",
+      "last_seen": "2026-12-13T00:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-sensitive-files",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "16509",
+      "asn_name": "AMAZON-02 - Amazon.com, Inc.",
+      "asn_prefix": "3.144.0.0/13",
+      "tags": [
+        "mwl:cloud=\"aws\""
+      ],
+      "payloads": [
+        "GET /administrator/.env",
+        "GET /phpinfo.php",
+        "GET /phpinfo",
+        "GET /info.php",
+        "GET /",
+        "GET /.git/config",
+        "GET /.env",
+        "GET /.env.local",
+        "GET /.env.production",
+        "GET /.env.staging",
+        "GET /.env.development",
+        "GET /.env.test",
+        "GET /.env.remote",
+        "GET /.env.bak",
+        "GET /.env.backup"
+      ]
+    },
+    {
+      "ip": "40.124.186.184",
+      "family": "v4",
+      "first_seen": "2026-12-12T19:00:00Z",
+      "last_seen": "2026-12-12T19:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.124.0.0/16",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "51.159.125.200",
+      "family": "v4",
+      "first_seen": "2026-12-12T17:00:00Z",
+      "last_seen": "2026-12-12T17:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "12876",
+      "asn_name": "AS12876 Scaleway SAS",
+      "asn_prefix": "51.158.0.0/15",
+      "payloads": [
+        "GET /admin/index.html",
+        "GET /+CSCOE+/logon.html",
+        "GET /remote/login",
+        "GET /",
+        "GET /login",
+        "GET /manage/account/login",
+        "GET /index.html",
+        "GET /cgi-bin/login.cgi",
+        "GET /login.htm",
+        "GET /login.html",
+        "GET /login.jsp",
+        "GET /doc/index.html"
+      ]
+    },
+    {
+      "ip": "40.80.204.77",
+      "family": "v4",
+      "first_seen": "2026-12-12T14:00:00Z",
+      "last_seen": "2026-12-12T14:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing",
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "crowdsec",
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.80.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /manager/html"
+      ]
+    },
+    {
+      "ip": "43.173.11.170",
+      "family": "v4",
+      "first_seen": "2026-12-12T14:00:00Z",
+      "last_seen": "2026-12-12T14:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-sensitive-files",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "132203",
+      "asn_name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
+      "asn_prefix": "43.173.0.0/19",
+      "payloads": [
+        "GET /phpinfo.php",
+        "GET /phpinfo",
+        "GET /admin/phpinfo.php",
+        "GET /info.php",
+        "GET /.git/config",
+        "GET /.env",
+        "GET /.env.local",
+        "GET /.env.production",
+        "GET /.env.staging",
+        "GET /.env.development",
+        "GET /.env.test",
+        "GET /.env.remote",
+        "GET /.env.bak",
+        "GET /.env.backup",
+        "GET /.env.save"
+      ]
+    },
+    {
+      "ip": "88.198.19.202",
+      "family": "v4",
+      "first_seen": "2026-12-12T13:00:00Z",
+      "last_seen": "2026-12-12T13:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "24940",
+      "asn_name": "HETZNER-AS Hetzner Online GmbH",
+      "asn_prefix": "88.198.0.0/16",
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "40.124.168.107",
+      "family": "v4",
+      "first_seen": "2026-12-12T17:00:00Z",
+      "last_seen": "2026-12-12T17:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.124.0.0/16",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "91.238.181.109",
+      "family": "v4",
+      "first_seen": "2026-12-12T16:00:00Z",
+      "last_seen": "2026-12-12T16:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN MS Terminal Server Traffic on Non-standard Port"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "49434",
+      "asn_name": "FBWNETWORKS FBW NETWORKS SAS",
+      "asn_prefix": "91.238.181.0/24",
+      "payloads": [
+        "\u0003/*\\xe0Cookie: mstshash=Administr"
+      ]
+    },
+    {
+      "ip": "202.47.48.254",
+      "family": "v4",
+      "first_seen": "2026-12-12T16:00:00Z",
+      "last_seen": "2026-12-12T16:00:00Z",
+      "scenarios": [
+        "suricata/ET WEB_SERVER WGET Command Specifying Output in HTTP Headers"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "9541",
+      "asn_name": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
+      "asn_prefix": "202.47.48.0/24",
+      "payloads": [
+        "POST /HNAP1/"
+      ]
+    },
+    {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:0009",
+      "family": "v6",
+      "first_seen": "2026-12-12T14:00:00Z",
+      "last_seen": "2026-12-12T14:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Suspicious inbound to Oracle SQL port 1521"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "159.89.142.28",
+      "family": "v4",
+      "first_seen": "2026-12-12T21:00:00Z",
+      "last_seen": "2026-12-12T21:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA TLS invalid SNI length"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "159.89.128.0/20"
     }
   ]
 }

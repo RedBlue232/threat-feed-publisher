@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:00:00Z",
+  "generated_at": "2026-12-13T01:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
@@ -8,117 +8,6 @@
     "v6": 10
   },
   "items": [
-    {
-      "ip": "64.227.17.51",
-      "family": "v4",
-      "first_seen": "2026-12-05T21:00:00Z",
-      "last_seen": "2026-12-05T21:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "64.227.16.0/20",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "98.238.133.207",
-      "family": "v4",
-      "first_seen": "2026-12-05T21:00:00Z",
-      "last_seen": "2026-12-05T21:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "7922",
-      "asn_name": "COMCAST-7922 - Comcast Cable Communications, LLC",
-      "asn_prefix": "98.192.0.0/10",
-      "payloads": [
-        "GET /identity"
-      ]
-    },
-    {
-      "ip": "20.171.10.118",
-      "family": "v4",
-      "first_seen": "2026-12-05T18:00:00Z",
-      "last_seen": "2026-12-05T18:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.160.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "2a06:4880:0000:0000:0000:0000:0000:001d",
-      "family": "v6",
-      "first_seen": "2026-12-05T14:00:00Z",
-      "last_seen": "2026-12-05T14:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious inbound to PostgreSQL port 5432"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "20.118.224.98",
-      "family": "v4",
-      "first_seen": "2026-12-05T13:00:00Z",
-      "last_seen": "2026-12-05T13:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "20.84.153.123",
-      "family": "v4",
-      "first_seen": "2026-12-05T23:00:00Z",
-      "last_seen": "2026-12-05T23:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA SSH invalid banner"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ]
-    },
     {
       "ip": "144.217.66.162",
       "family": "v4",
@@ -1719,6 +1608,7 @@
         "suricata"
       ],
       "asn": "8359",
+      "asn_name": "MTS MTS PJSC",
       "asn_prefix": "94.243.8.0/21",
       "payloads": [
         "POST /HNAP1/"
@@ -1762,6 +1652,116 @@
       "payloads": [
         "HEAD /phpinfo.php"
       ]
+    },
+    {
+      "ip": "40.80.204.77",
+      "family": "v4",
+      "first_seen": "2026-12-12T14:00:00Z",
+      "last_seen": "2026-12-12T14:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing",
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "crowdsec",
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.80.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /manager/html"
+      ]
+    },
+    {
+      "ip": "40.124.168.107",
+      "family": "v4",
+      "first_seen": "2026-12-12T17:00:00Z",
+      "last_seen": "2026-12-12T17:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.124.0.0/16",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "91.238.181.109",
+      "family": "v4",
+      "first_seen": "2026-12-12T16:00:00Z",
+      "last_seen": "2026-12-12T16:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN MS Terminal Server Traffic on Non-standard Port"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "49434",
+      "asn_name": "FBWNETWORKS FBW NETWORKS SAS",
+      "asn_prefix": "91.238.181.0/24",
+      "payloads": [
+        "\u0003/*\\xe0Cookie: mstshash=Administr"
+      ]
+    },
+    {
+      "ip": "202.47.48.254",
+      "family": "v4",
+      "first_seen": "2026-12-12T16:00:00Z",
+      "last_seen": "2026-12-12T16:00:00Z",
+      "scenarios": [
+        "suricata/ET WEB_SERVER WGET Command Specifying Output in HTTP Headers"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "9541",
+      "asn_name": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
+      "asn_prefix": "202.47.48.0/24",
+      "payloads": [
+        "POST /HNAP1/"
+      ]
+    },
+    {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:0009",
+      "family": "v6",
+      "first_seen": "2026-12-12T14:00:00Z",
+      "last_seen": "2026-12-12T14:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Suspicious inbound to Oracle SQL port 1521"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "159.89.142.28",
+      "family": "v4",
+      "first_seen": "2026-12-12T21:00:00Z",
+      "last_seen": "2026-12-12T21:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA TLS invalid SNI length"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "159.89.128.0/20"
     }
   ]
 }
