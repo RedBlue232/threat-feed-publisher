@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:00:00Z",
+  "generated_at": "2026-12-14T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
@@ -8,47 +8,6 @@
     "v6": 0
   },
   "items": [
-    {
-      "ip": "66.132.195.125",
-      "family": "v4",
-      "first_seen": "2026-12-07T05:00:00Z",
-      "last_seen": "2026-12-07T05:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.195.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "66.132.159.164",
-      "family": "v4",
-      "first_seen": "2026-12-07T04:00:00Z",
-      "last_seen": "2026-12-07T04:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.159.0/24",
-      "tags": [
-        "mwl:scanner=\"censys\""
-      ],
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
     {
       "ip": "167.94.146.49",
       "family": "v4",
@@ -1155,6 +1114,54 @@
       "asn_prefix": "54.36.0.0/16",
       "payloads": [
         "GET /"
+      ]
+    },
+    {
+      "ip": "77.91.71.34",
+      "family": "v4",
+      "first_seen": "2026-12-14T01:00:00Z",
+      "last_seen": "2026-12-14T12:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "211486",
+      "asn_name": "AAA-AS Alferov Aleksey Aleksandrovich",
+      "asn_prefix": "77.91.71.0/24",
+      "payloads": [
+        "GET /dana-na/auth/url_default/welcome.cgi",
+        "GET /remote/login",
+        "GET /global-protect/login.esp",
+        "GET /rdweb",
+        "GET /tmui/login.jsp"
+      ]
+    },
+    {
+      "ip": "201.79.104.161",
+      "family": "v4",
+      "first_seen": "2026-12-14T05:00:00Z",
+      "last_seen": "2026-12-14T05:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "201.79.96.0/20",
+      "payloads": [
+        "GET /pdf/pdf/pdf/cache.php",
+        "GET /storage/media/media/cache.php",
+        "GET /statistikk/statistikk/statistikk/cache.php",
+        "GET /data/downloads/downloads/downloads/downloads/downloads/downloads/downloads/cache.php",
+        "GET /blogs/media/media/cache.php",
+        "GET /cache/cache/cache.php",
+        "GET /images/images/cache.php",
+        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php"
       ]
     }
   ]

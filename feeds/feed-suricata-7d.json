@@ -1,80 +1,13 @@
 {
-  "generated_at": "2026-12-14T01:00:00Z",
+  "generated_at": "2026-12-14T13:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
-    "total": 100,
-    "v4": 89,
-    "v6": 11
+    "total": 102,
+    "v4": 92,
+    "v6": 10
   },
   "items": [
-    {
-      "ip": "2a06:4880:0000:0000:0000:0000:0000:0020",
-      "family": "v6",
-      "first_seen": "2026-12-07T04:00:00Z",
-      "last_seen": "2026-12-07T04:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious inbound to mySQL port 3306"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "35.210.198.246",
-      "family": "v4",
-      "first_seen": "2026-12-07T02:00:00Z",
-      "last_seen": "2026-12-07T02:00:00Z",
-      "scenarios": [
-        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 15"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "15169",
-      "asn_name": "GOOGLE - Google LLC",
-      "asn_prefix": "35.210.0.0/16",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ]
-    },
-    {
-      "ip": "64.227.41.39",
-      "family": "v4",
-      "first_seen": "2026-12-07T01:00:00Z",
-      "last_seen": "2026-12-07T01:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "64.227.32.0/20",
-      "payloads": [
-        "GET /aab8",
-        "GET /aaa9"
-      ]
-    },
-    {
-      "ip": "2a06:4880:0000:0000:0000:0000:0000:0007",
-      "family": "v6",
-      "first_seen": "2026-12-07T04:00:00Z",
-      "last_seen": "2026-12-07T04:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious inbound to MSSQL port 1433"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
     {
       "ip": "40.76.114.161",
       "family": "v4",
@@ -1845,6 +1778,114 @@
       "asn_prefix": "167.99.80.0/20",
       "payloads": [
         "GET /"
+      ]
+    },
+    {
+      "ip": "81.164.247.115",
+      "family": "v4",
+      "first_seen": "2026-12-14T11:00:00Z",
+      "last_seen": "2026-12-14T11:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "6848",
+      "asn_name": "TELENET-AS Telenet BV",
+      "asn_prefix": "81.164.0.0/15",
+      "payloads": [
+        "GET /identity"
+      ]
+    },
+    {
+      "ip": "35.210.104.233",
+      "family": "v4",
+      "first_seen": "2026-12-14T05:00:00Z",
+      "last_seen": "2026-12-14T05:00:00Z",
+      "scenarios": [
+        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 39"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "15169",
+      "asn_name": "GOOGLE - Google LLC",
+      "asn_prefix": "35.210.0.0/16",
+      "tags": [
+        "mwl:cloud=\"gcp\""
+      ]
+    },
+    {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:0002",
+      "family": "v6",
+      "first_seen": "2026-12-14T04:00:00Z",
+      "last_seen": "2026-12-14T04:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Suspicious inbound to mySQL port 3306"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "211298",
+      "asn_name": "DRIFTNET Driftnet Ltd",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    {
+      "ip": "35.206.176.1",
+      "family": "v4",
+      "first_seen": "2026-12-14T04:00:00Z",
+      "last_seen": "2026-12-14T04:00:00Z",
+      "scenarios": [
+        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 39"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "15169",
+      "asn_name": "GOOGLE - Google LLC",
+      "asn_prefix": "35.206.128.0/18",
+      "tags": [
+        "mwl:cloud=\"gcp\""
+      ]
+    },
+    {
+      "ip": "40.80.204.56",
+      "family": "v4",
+      "first_seen": "2026-12-14T02:00:00Z",
+      "last_seen": "2026-12-14T02:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.80.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "104.248.239.147",
+      "family": "v4",
+      "first_seen": "2026-12-14T12:00:00Z",
+      "last_seen": "2026-12-14T12:00:00Z",
+      "scenarios": [
+        "suricata/ET WEB_SERVER Possible SQL Injection SELECT CONCAT in HTTP Request Body"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "104.248.224.0/20",
+      "payloads": [
+        "POST /wp-json/batch/v1"
       ]
     }
   ]
