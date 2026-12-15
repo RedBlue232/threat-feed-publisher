@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:00:00Z",
+  "generated_at": "2026-12-15T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
@@ -8,85 +8,6 @@
     "v6": 0
   },
   "items": [
-    {
-      "ip": "64.225.23.101",
-      "family": "v4",
-      "first_seen": "2026-12-07T21:00:00Z",
-      "last_seen": "2026-12-08T04:00:00Z",
-      "scenarios": [
-        "crowdsec/http-cve-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "64.225.16.0/20",
-      "payloads": [
-        "POST /wp-json/batch/v1"
-      ]
-    },
-    {
-      "ip": "20.118.235.123",
-      "family": "v4",
-      "first_seen": "2026-12-08T09:00:00Z",
-      "last_seen": "2026-12-08T09:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /actuator/health"
-      ]
-    },
-    {
-      "ip": "167.172.181.218",
-      "family": "v4",
-      "first_seen": "2026-12-08T05:00:00Z",
-      "last_seen": "2026-12-08T05:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "167.172.176.0/20",
-      "payloads": [
-        "GET /solr/admin/info/system"
-      ]
-    },
-    {
-      "ip": "167.94.146.50",
-      "family": "v4",
-      "first_seen": "2026-12-08T02:00:00Z",
-      "last_seen": "2026-12-08T02:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398705",
-      "asn_name": "CENSYS-ARIN-02 - Censys, Inc.",
-      "asn_prefix": "167.94.146.0/24",
-      "tags": [
-        "mwl:scanner=\"censys\""
-      ],
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
     {
       "ip": "172.212.226.229",
       "family": "v4",
@@ -1073,6 +994,82 @@
       ],
       "payloads": [
         "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "66.132.172.212",
+      "family": "v4",
+      "first_seen": "2026-12-15T11:00:00Z",
+      "last_seen": "2026-12-15T11:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.172.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "167.172.126.237",
+      "family": "v4",
+      "first_seen": "2026-12-15T10:00:00Z",
+      "last_seen": "2026-12-15T10:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "167.172.112.0/20",
+      "payloads": [
+        "GET /sonicui/7/sslvpn-portal/"
+      ]
+    },
+    {
+      "ip": "20.118.211.122",
+      "family": "v4",
+      "first_seen": "2026-12-15T06:00:00Z",
+      "last_seen": "2026-12-15T06:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "46.151.178.14",
+      "family": "v4",
+      "first_seen": "2026-12-15T01:00:00Z",
+      "last_seen": "2026-12-15T01:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "211443",
+      "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
+      "asn_prefix": "46.151.178.0/24",
+      "payloads": [
+        "GET /ews/exchange.asmx"
       ]
     }
   ]
