@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T13:00:00Z",
+  "generated_at": "2026-12-17T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 45,
-    "v4": 45,
+    "total": 49,
+    "v4": 49,
     "v6": 0
   },
   "items": [
@@ -1126,6 +1126,85 @@
       "asn_prefix": "68.183.112.0/20",
       "payloads": [
         "GET /dana-na/nc/nc_gina_ver.txt"
+      ]
+    },
+    {
+      "ip": "135.233.115.176",
+      "family": "v4",
+      "first_seen": "2026-12-17T00:00:00Z",
+      "last_seen": "2026-12-17T00:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "135.232.0.0/14",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /actuator/health"
+      ]
+    },
+    {
+      "ip": "162.243.70.178",
+      "family": "v4",
+      "first_seen": "2026-12-16T20:00:00Z",
+      "last_seen": "2026-12-17T00:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "162.243.0.0/17",
+      "payloads": [
+        "POST /wp-json/batch/v1"
+      ]
+    },
+    {
+      "ip": "66.132.224.250",
+      "family": "v4",
+      "first_seen": "2026-12-16T20:00:00Z",
+      "last_seen": "2026-12-16T20:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.224.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "4.150.200.23",
+      "family": "v4",
+      "first_seen": "2026-12-16T13:00:00Z",
+      "last_seen": "2026-12-16T13:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "4.144.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /owa/auth/logon.aspx"
       ]
     }
   ]
