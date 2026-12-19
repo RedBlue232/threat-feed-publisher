@@ -1,35 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:00:00Z",
+  "generated_at": "2026-12-19T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 41,
-    "v4": 41,
+    "total": 42,
+    "v4": 42,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "66.132.159.79",
-      "family": "v4",
-      "first_seen": "2026-12-11T23:00:00Z",
-      "last_seen": "2026-12-11T23:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.159.0/24",
-      "tags": [
-        "mwl:scanner=\"censys\""
-      ],
-      "payloads": [
-        "GET /debug/pprof/",
-        "GET /metrics"
-      ]
-    },
     {
       "ip": "20.46.121.149",
       "family": "v4",
@@ -1002,6 +980,57 @@
       ],
       "payloads": [
         "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "167.99.64.114",
+      "family": "v4",
+      "first_seen": "2026-12-18T23:00:00Z",
+      "last_seen": "2026-12-18T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-wordpress-scan"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "167.99.64.0/20",
+      "payloads": [
+        "GET /moddofuns.php",
+        "GET /wp-content/filefuns.php",
+        "GET /wp-admin/filefuns.php",
+        "GET /wp-content/moddofuns.php",
+        "GET /wp-admin/moddofuns.php",
+        "GET /images/images/cache.php",
+        "GET /wp-admin/includes/includes/cache.php",
+        "GET /wp-admin/user/user/cache.php",
+        "GET /cleanup.php",
+        "GET /cache_flush.php",
+        "GET /healthcheck.php"
+      ]
+    },
+    {
+      "ip": "66.132.172.140",
+      "family": "v4",
+      "first_seen": "2026-12-18T13:00:00Z",
+      "last_seen": "2026-12-18T13:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.172.0/24",
+      "payloads": [
+        "GET /info.php",
+        "GET /",
+        "GET /debug/pprof/"
       ]
     }
   ]
