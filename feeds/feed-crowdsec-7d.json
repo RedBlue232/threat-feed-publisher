@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T13:00:00Z",
+  "generated_at": "2026-12-21T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 44,
-    "v4": 44,
+    "total": 50,
+    "v4": 50,
     "v6": 0
   },
   "items": [
@@ -955,6 +955,7 @@
         "crowdsec"
       ],
       "asn": "398705",
+      "asn_name": "CENSYS-ARIN-02 - Censys, Inc.",
       "asn_prefix": "167.94.146.0/24",
       "tags": [
         "mwl:scanner=\"censys\""
@@ -978,6 +979,7 @@
         "crowdsec"
       ],
       "asn": "45090",
+      "asn_name": "TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited",
       "asn_prefix": "43.138.64.0/18",
       "payloads": [
         "GET /index.php?s=/index/\\think\\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello",
@@ -1028,6 +1030,7 @@
         "crowdsec"
       ],
       "asn": "4837",
+      "asn_name": "CHINA169-Backbone - CHINA UNICOM China169 Backbone",
       "asn_prefix": "113.224.0.0/12",
       "payloads": [
         "GET /app/login",
@@ -1042,6 +1045,154 @@
         "GET /ocpp",
         "GET /ekp/login.jsp",
         "GET /yunsuo_session_verify/"
+      ]
+    },
+    {
+      "ip": "20.84.153.190",
+      "family": "v4",
+      "first_seen": "2026-12-20T23:00:00Z",
+      "last_seen": "2026-12-20T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "195.4.173.130",
+      "family": "v4",
+      "first_seen": "2026-12-20T23:00:00Z",
+      "last_seen": "2026-12-20T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "60175",
+      "asn_name": "WAG Wortmann AG",
+      "asn_prefix": "195.4.160.0/20",
+      "payloads": [
+        "GET /js/zimbraMail/share/model/ZmSettings.js"
+      ]
+    },
+    {
+      "ip": "160.119.66.202",
+      "family": "v4",
+      "first_seen": "2026-12-20T22:00:00Z",
+      "last_seen": "2026-12-20T22:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "49870",
+      "asn_name": "AS49870-BV Alsycon B.V.",
+      "asn_prefix": "160.119.64.0/22",
+      "payloads": [
+        "GET /logs/",
+        "GET /old/",
+        "GET /UltimateImagePrinting/",
+        "GET /polycom/",
+        "GET /aastra",
+        "GET /cgi-bin/",
+        "GET /html/",
+        "GET /ukrgo.com/",
+        "GET /ukrgo.com/public_html/",
+        "GET /shares/",
+        "GET /polycom/Config/"
+      ]
+    },
+    {
+      "ip": "172.214.47.32",
+      "family": "v4",
+      "first_seen": "2026-12-20T20:00:00Z",
+      "last_seen": "2026-12-20T20:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing",
+        "crowdsec/http-sensitive-files",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.208.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /info.php",
+        "GET /.git/config",
+        "GET /.env",
+        "GET /.env.local",
+        "GET /.env.backup",
+        "GET /.env.save",
+        "GET /.git/HEAD",
+        "GET /.git/logs/HEAD",
+        "GET /.git/refs/heads/master",
+        "GET /.git/refs/heads/main",
+        "GET /.git/index",
+        "GET /.env.production"
+      ]
+    },
+    {
+      "ip": "188.166.177.119",
+      "family": "v4",
+      "first_seen": "2026-12-20T17:00:00Z",
+      "last_seen": "2026-12-20T17:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "188.166.176.0/20",
+      "payloads": [
+        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php",
+        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php",
+        "GET /wp-admin/user/user/cache.php",
+        "GET /wp-admin/css/css/cache.php",
+        "GET /wp-content/plugins/plugins/cache.php",
+        "GET /assets/images/images/cache.php",
+        "GET /images/images/cache.php",
+        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php"
+      ]
+    },
+    {
+      "ip": "167.94.146.48",
+      "family": "v4",
+      "first_seen": "2026-12-20T16:00:00Z",
+      "last_seen": "2026-12-20T16:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398705",
+      "asn_name": "CENSYS-ARIN-02 - Censys, Inc.",
+      "asn_prefix": "167.94.146.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
       ]
     }
   ]

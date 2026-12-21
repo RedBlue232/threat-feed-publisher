@@ -1,196 +1,13 @@
 {
-  "generated_at": "2026-12-20T13:00:00Z",
+  "generated_at": "2026-12-21T01:00:00Z",
   "ttl_days": 7,
   "scope": "all",
   "counts": {
-    "total": 148,
-    "v4": 142,
-    "v6": 6
+    "total": 160,
+    "v4": 155,
+    "v6": 5
   },
   "items": [
-    {
-      "ip": "82.67.177.10",
-      "family": "v4",
-      "first_seen": "2026-12-13T19:00:00Z",
-      "last_seen": "2026-12-13T19:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP unable to match response to request"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "12322",
-      "asn_name": "PROXAD Free SAS",
-      "asn_prefix": "82.64.0.0/14"
-    },
-    {
-      "ip": "155.133.226.54",
-      "family": "v4",
-      "first_seen": "2026-12-13T16:00:00Z",
-      "last_seen": "2026-12-13T16:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING Single NULL Byte Port 443"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "32590",
-      "asn_name": "VALVE-CORPORATION - Valve Corporation",
-      "asn_prefix": "155.133.226.0/24"
-    },
-    {
-      "ip": "104.18.21.213",
-      "family": "v4",
-      "first_seen": "2026-12-13T16:00:00Z",
-      "last_seen": "2026-12-13T16:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA HTTP unable to match response to request"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "13335",
-      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
-      "asn_prefix": "104.18.16.0/20",
-      "tags": [
-        "mwl:cdn=\"cloudflare\""
-      ]
-    },
-    {
-      "ip": "2a06:4880:c000:0000:0000:0000:0000:00da",
-      "family": "v6",
-      "first_seen": "2026-12-13T15:00:00Z",
-      "last_seen": "2026-12-13T15:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA IKE invalid proposal"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "31.14.32.4",
-      "family": "v4",
-      "first_seen": "2026-12-13T15:00:00Z",
-      "last_seen": "2026-12-13T15:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious User-Agent Containing Web Scan/er Likely Web Scanner"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "201401",
-      "asn_name": "NewVM-AS NewVM B.V.",
-      "asn_prefix": "31.14.32.0/24",
-      "tags": [
-        "mwl:scanner=\"modat\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "2.59.183.76",
-      "family": "v4",
-      "first_seen": "2026-12-13T14:00:00Z",
-      "last_seen": "2026-12-13T14:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Hikvision IP Camera 5.4.0 Information Disclosure"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "199058",
-      "asn_name": "SERVAONE SERVA ONE LTD",
-      "asn_prefix": "2.59.183.0/24",
-      "payloads": [
-        "GET /ISAPI/System/configurationFile?auth=YWRtaW46MTEK"
-      ]
-    },
-    {
-      "ip": "104.23.227.41",
-      "family": "v4",
-      "first_seen": "2026-12-13T13:00:00Z",
-      "last_seen": "2026-12-13T13:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "13335",
-      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
-      "asn_prefix": "104.23.227.0/24",
-      "tags": [
-        "mwl:cdn=\"cloudflare\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "104.23.227.25",
-      "family": "v4",
-      "first_seen": "2026-12-13T13:00:00Z",
-      "last_seen": "2026-12-13T13:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "13335",
-      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
-      "asn_prefix": "104.23.227.0/24",
-      "tags": [
-        "mwl:cdn=\"cloudflare\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "141.101.97.72",
-      "family": "v4",
-      "first_seen": "2026-12-13T13:00:00Z",
-      "last_seen": "2026-12-13T13:00:00Z",
-      "scenarios": [
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "13335",
-      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
-      "asn_prefix": "141.101.97.0/24",
-      "tags": [
-        "mwl:cdn=\"cloudflare\""
-      ],
-      "payloads": [
-        "GET /robots.txt"
-      ]
-    },
-    {
-      "ip": "167.99.93.212",
-      "family": "v4",
-      "first_seen": "2026-12-13T22:00:00Z",
-      "last_seen": "2026-12-13T22:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "167.99.80.0/20",
-      "payloads": [
-        "GET /"
-      ]
-    },
     {
       "ip": "77.91.71.34",
       "family": "v4",
@@ -2432,6 +2249,7 @@
         "crowdsec"
       ],
       "asn": "398705",
+      "asn_name": "CENSYS-ARIN-02 - Censys, Inc.",
       "asn_prefix": "167.94.146.0/24",
       "tags": [
         "mwl:scanner=\"censys\""
@@ -2455,6 +2273,7 @@
         "crowdsec"
       ],
       "asn": "45090",
+      "asn_name": "TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited",
       "asn_prefix": "43.138.64.0/18",
       "payloads": [
         "GET /index.php?s=/index/\\think\\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello",
@@ -2505,6 +2324,7 @@
         "crowdsec"
       ],
       "asn": "4837",
+      "asn_name": "CHINA169-Backbone - CHINA UNICOM China169 Backbone",
       "asn_prefix": "113.224.0.0/12",
       "payloads": [
         "GET /app/login",
@@ -2915,6 +2735,450 @@
       "asn_prefix": "85.203.15.0/24",
       "payloads": [
         "GET /html/phpinfo.php"
+      ]
+    },
+    {
+      "ip": "20.84.153.190",
+      "family": "v4",
+      "first_seen": "2026-12-20T23:00:00Z",
+      "last_seen": "2026-12-20T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "195.4.173.130",
+      "family": "v4",
+      "first_seen": "2026-12-20T23:00:00Z",
+      "last_seen": "2026-12-20T23:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "60175",
+      "asn_name": "WAG Wortmann AG",
+      "asn_prefix": "195.4.160.0/20",
+      "payloads": [
+        "GET /js/zimbraMail/share/model/ZmSettings.js"
+      ]
+    },
+    {
+      "ip": "160.119.66.202",
+      "family": "v4",
+      "first_seen": "2026-12-20T22:00:00Z",
+      "last_seen": "2026-12-20T22:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "49870",
+      "asn_name": "AS49870-BV Alsycon B.V.",
+      "asn_prefix": "160.119.64.0/22",
+      "payloads": [
+        "GET /logs/",
+        "GET /old/",
+        "GET /UltimateImagePrinting/",
+        "GET /polycom/",
+        "GET /aastra",
+        "GET /cgi-bin/",
+        "GET /html/",
+        "GET /ukrgo.com/",
+        "GET /ukrgo.com/public_html/",
+        "GET /shares/",
+        "GET /polycom/Config/"
+      ]
+    },
+    {
+      "ip": "172.214.47.32",
+      "family": "v4",
+      "first_seen": "2026-12-20T20:00:00Z",
+      "last_seen": "2026-12-20T20:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing",
+        "crowdsec/http-sensitive-files",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.208.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /info.php",
+        "GET /.git/config",
+        "GET /.env",
+        "GET /.env.local",
+        "GET /.env.backup",
+        "GET /.env.save",
+        "GET /.git/HEAD",
+        "GET /.git/logs/HEAD",
+        "GET /.git/refs/heads/master",
+        "GET /.git/refs/heads/main",
+        "GET /.git/index",
+        "GET /.env.production"
+      ]
+    },
+    {
+      "ip": "188.166.177.119",
+      "family": "v4",
+      "first_seen": "2026-12-20T17:00:00Z",
+      "last_seen": "2026-12-20T17:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "188.166.176.0/20",
+      "payloads": [
+        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php",
+        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php",
+        "GET /wp-admin/user/user/cache.php",
+        "GET /wp-admin/css/css/cache.php",
+        "GET /wp-content/plugins/plugins/cache.php",
+        "GET /assets/images/images/cache.php",
+        "GET /images/images/cache.php",
+        "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php"
+      ]
+    },
+    {
+      "ip": "167.94.146.48",
+      "family": "v4",
+      "first_seen": "2026-12-20T16:00:00Z",
+      "last_seen": "2026-12-20T16:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398705",
+      "asn_name": "CENSYS-ARIN-02 - Censys, Inc.",
+      "asn_prefix": "167.94.146.0/24",
+      "tags": [
+        "mwl:scanner=\"censys\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "20.46.228.207",
+      "family": "v4",
+      "first_seen": "2026-12-20T23:00:00Z",
+      "last_seen": "2026-12-20T23:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.40.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /actuator/health"
+      ]
+    },
+    {
+      "ip": "172.70.246.253",
+      "family": "v4",
+      "first_seen": "2026-12-20T20:00:00Z",
+      "last_seen": "2026-12-20T20:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "172.70.246.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /.git/config",
+        "GET /.git/HEAD"
+      ]
+    },
+    {
+      "ip": "213.112.84.211",
+      "family": "v4",
+      "first_seen": "2026-12-20T20:00:00Z",
+      "last_seen": "2026-12-20T20:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8434",
+      "asn_name": "TELENOR-SE Telenor Sverige AB",
+      "asn_prefix": "213.112.0.0/14",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "172.70.246.12",
+      "family": "v4",
+      "first_seen": "2026-12-20T20:00:00Z",
+      "last_seen": "2026-12-20T20:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "172.70.246.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /.git/HEAD",
+        "GET /.git/config"
+      ]
+    },
+    {
+      "ip": "92.249.101.34",
+      "family": "v4",
+      "first_seen": "2026-12-20T20:00:00Z",
+      "last_seen": "2026-12-20T20:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "29107",
+      "asn_name": "SYNAPSE-AS Synapse Network LTD",
+      "asn_prefix": "92.249.64.0/18",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "172.71.232.43",
+      "family": "v4",
+      "first_seen": "2026-12-20T19:00:00Z",
+      "last_seen": "2026-12-20T19:00:00Z",
+      "scenarios": [
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "13335",
+      "asn_name": "CLOUDFLARENET - Cloudflare, Inc.",
+      "asn_prefix": "172.71.232.0/24",
+      "tags": [
+        "mwl:cdn=\"cloudflare\""
+      ],
+      "payloads": [
+        "GET /"
+      ]
+    },
+    {
+      "ip": "212.70.135.34",
+      "family": "v4",
+      "first_seen": "2026-12-20T18:00:00Z",
+      "last_seen": "2026-12-20T18:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "47849",
+      "asn_name": "NETCOMLAN-AS Global Communication Net Plc",
+      "asn_prefix": "212.70.134.0/23",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "134.199.225.119",
+      "family": "v4",
+      "first_seen": "2026-12-20T16:00:00Z",
+      "last_seen": "2026-12-20T16:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA TLS invalid SNI length"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "134.199.224.0/20"
+    },
+    {
+      "ip": "171.25.193.79",
+      "family": "v4",
+      "first_seen": "2026-12-20T16:00:00Z",
+      "last_seen": "2026-12-20T16:00:00Z",
+      "scenarios": [
+        "suricata/ET TOR Known Tor Exit Node Traffic group 26"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "198093",
+      "asn_name": "DFRI-AS Foreningen for digitala fri- och rattigheter",
+      "asn_prefix": "171.25.193.0/24",
+      "tags": [
+        "tor:exit-node"
+      ]
+    },
+    {
+      "ip": "45.66.35.28",
+      "family": "v4",
+      "first_seen": "2026-12-20T16:00:00Z",
+      "last_seen": "2026-12-20T16:00:00Z",
+      "scenarios": [
+        "suricata/ET TOR Known Tor Exit Node Traffic group 115"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "61125",
+      "asn_name": "SABOTAGE SABOTAGE LLC",
+      "asn_prefix": "45.66.35.0/24",
+      "tags": [
+        "tor:exit-node"
+      ]
+    },
+    {
+      "ip": "185.129.61.10",
+      "family": "v4",
+      "first_seen": "2026-12-20T16:00:00Z",
+      "last_seen": "2026-12-20T16:00:00Z",
+      "scenarios": [
+        "suricata/ET TOR Known Tor Exit Node Traffic group 32"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "210731",
+      "asn_name": "DOTSRC Forening for DotSrc",
+      "asn_prefix": "185.129.61.0/24",
+      "tags": [
+        "tor:exit-node"
+      ]
+    },
+    {
+      "ip": "212.5.34.31",
+      "family": "v4",
+      "first_seen": "2026-12-20T16:00:00Z",
+      "last_seen": "2026-12-20T16:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "47849",
+      "asn_name": "NETCOMLAN-AS Global Communication Net Plc",
+      "asn_prefix": "212.5.32.0/21",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "184.54.72.180",
+      "family": "v4",
+      "first_seen": "2026-12-20T15:00:00Z",
+      "last_seen": "2026-12-20T15:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "10796",
+      "asn_name": "TWC-10796-MIDWEST - Charter Communications LLC",
+      "asn_prefix": "184.54.0.0/15",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "90.229.204.124",
+      "family": "v4",
+      "first_seen": "2026-12-20T15:00:00Z",
+      "last_seen": "2026-12-20T15:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "3301",
+      "asn_name": "TELIANET-SWEDEN Telia Company AB",
+      "asn_prefix": "90.224.0.0/12",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "157.230.218.109",
+      "family": "v4",
+      "first_seen": "2026-12-20T14:00:00Z",
+      "last_seen": "2026-12-20T14:00:00Z",
+      "scenarios": [
+        "suricata/SURICATA HTTP unable to match response to request"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "14061",
+      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
+      "asn_prefix": "157.230.208.0/20"
+    },
+    {
+      "ip": "213.65.192.193",
+      "family": "v4",
+      "first_seen": "2026-12-21T00:00:00Z",
+      "last_seen": "2026-12-21T00:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "3301",
+      "asn_name": "TELIANET-SWEDEN Telia Company AB",
+      "asn_prefix": "213.64.0.0/14",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
       ]
     }
   ]
