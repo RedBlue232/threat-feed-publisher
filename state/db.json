@@ -1,230 +1,8 @@
 {
   "schema_version": "2",
   "ttl_days": 7,
-  "updated_at": "2026-12-21T01:00:09.479517Z",
+  "updated_at": "2026-12-21T13:00:08.797805Z",
   "items": {
-    "77.91.71.34": {
-      "ip": "77.91.71.34",
-      "family": "v4",
-      "first_seen": "2026-12-14T01:12:12Z",
-      "last_seen": "2026-12-14T12:50:38Z",
-      "scenarios": {
-        "crowdsec/http-technology-probing": {
-          "count": 6,
-          "last_seen": "2026-12-14T12:50:38Z"
-        },
-        "crowdsec/http-cve-probing": {
-          "count": 1,
-          "last_seen": "2026-12-14T01:57:27Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 7,
-          "first_seen": "2026-12-14T01:12:12Z",
-          "last_seen": "2026-12-14T12:50:38Z",
-          "payloads": [
-            "GET /dana-na/auth/url_default/welcome.cgi",
-            "GET /remote/login",
-            "GET /global-protect/login.esp",
-            "GET /rdweb",
-            "GET /tmui/login.jsp"
-          ]
-        }
-      },
-      "asn": "211486",
-      "asn_prefix": "77.91.71.0/24"
-    },
-    "201.79.104.161": {
-      "ip": "201.79.104.161",
-      "family": "v4",
-      "first_seen": "2026-12-14T05:14:58Z",
-      "last_seen": "2026-12-14T05:21:43Z",
-      "scenarios": {
-        "crowdsec/http-bad-user-agent": {
-          "count": 4,
-          "last_seen": "2026-12-14T05:21:43Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 4,
-          "first_seen": "2026-12-14T05:14:58Z",
-          "last_seen": "2026-12-14T05:21:43Z",
-          "payloads": [
-            "GET /pdf/pdf/pdf/cache.php",
-            "GET /storage/media/media/cache.php",
-            "GET /statistikk/statistikk/statistikk/cache.php",
-            "GET /data/downloads/downloads/downloads/downloads/downloads/downloads/downloads/cache.php",
-            "GET /blogs/media/media/cache.php",
-            "GET /cache/cache/cache.php",
-            "GET /images/images/cache.php",
-            "GET /cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php"
-          ]
-        }
-      },
-      "asn": "14061",
-      "asn_prefix": "201.79.96.0/20"
-    },
-    "81.164.247.115": {
-      "ip": "81.164.247.115",
-      "family": "v4",
-      "first_seen": "2026-12-14T11:01:40Z",
-      "last_seen": "2026-12-14T11:01:40Z",
-      "scenarios": {
-        "suricata/ET HUNTING X-Forward-For Header Set to localhost": {
-          "count": 1,
-          "last_seen": "2026-12-14T11:01:40Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-14T11:01:40Z",
-          "last_seen": "2026-12-14T11:01:40Z",
-          "sids": [
-            2072593
-          ],
-          "max_priority": 3,
-          "payloads": [
-            "GET /identity"
-          ]
-        }
-      },
-      "asn": "6848",
-      "asn_prefix": "81.164.0.0/15"
-    },
-    "35.210.104.233": {
-      "ip": "35.210.104.233",
-      "family": "v4",
-      "first_seen": "2026-12-14T05:51:28Z",
-      "last_seen": "2026-12-14T05:51:28Z",
-      "scenarios": {
-        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 39": {
-          "count": 1,
-          "last_seen": "2026-12-14T05:51:28Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-14T05:51:28Z",
-          "last_seen": "2026-12-14T05:51:28Z",
-          "sids": [
-            2500076
-          ],
-          "max_priority": 2
-        }
-      },
-      "asn": "15169",
-      "asn_prefix": "35.210.0.0/16"
-    },
-    "2a06:4880:0000:0000:0000:0000:0000:0002": {
-      "ip": "2a06:4880:0000:0000:0000:0000:0000:0002",
-      "family": "v6",
-      "first_seen": "2026-12-14T04:56:07Z",
-      "last_seen": "2026-12-14T04:56:07Z",
-      "scenarios": {
-        "suricata/ET SCAN Suspicious inbound to mySQL port 3306": {
-          "count": 1,
-          "last_seen": "2026-12-14T04:56:07Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-14T04:56:07Z",
-          "last_seen": "2026-12-14T04:56:07Z",
-          "sids": [
-            2010937
-          ],
-          "max_priority": 2
-        }
-      },
-      "asn": "211298",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    "35.206.176.1": {
-      "ip": "35.206.176.1",
-      "family": "v4",
-      "first_seen": "2026-12-14T04:30:07Z",
-      "last_seen": "2026-12-14T04:30:07Z",
-      "scenarios": {
-        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 39": {
-          "count": 1,
-          "last_seen": "2026-12-14T04:30:07Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-14T04:30:07Z",
-          "last_seen": "2026-12-14T04:30:07Z",
-          "sids": [
-            2500076
-          ],
-          "max_priority": 2
-        }
-      },
-      "asn": "15169",
-      "asn_prefix": "35.206.128.0/18"
-    },
-    "40.80.204.56": {
-      "ip": "40.80.204.56",
-      "family": "v4",
-      "first_seen": "2026-12-14T02:19:37Z",
-      "last_seen": "2026-12-14T02:19:37Z",
-      "scenarios": {
-        "suricata/ET SCAN Zmap User-Agent (Inbound)": {
-          "count": 1,
-          "last_seen": "2026-12-14T02:19:37Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-14T02:19:37Z",
-          "last_seen": "2026-12-14T02:19:37Z",
-          "sids": [
-            2029054
-          ],
-          "max_priority": 3,
-          "payloads": [
-            "GET /"
-          ]
-        }
-      },
-      "asn": "8075",
-      "asn_prefix": "40.80.0.0/12"
-    },
-    "104.248.239.147": {
-      "ip": "104.248.239.147",
-      "family": "v4",
-      "first_seen": "2026-12-14T12:47:15Z",
-      "last_seen": "2026-12-14T12:47:15Z",
-      "scenarios": {
-        "suricata/ET WEB_SERVER Possible SQL Injection SELECT CONCAT in HTTP Request Body": {
-          "count": 2,
-          "last_seen": "2026-12-14T12:47:15Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 2,
-          "first_seen": "2026-12-14T12:47:15Z",
-          "last_seen": "2026-12-14T12:47:15Z",
-          "sids": [
-            2053465
-          ],
-          "max_priority": 1,
-          "payloads": [
-            "POST /wp-json/batch/v1"
-          ]
-        }
-      },
-      "asn": "14061",
-      "asn_prefix": "104.248.224.0/20"
-    },
     "20.55.38.37": {
       "ip": "20.55.38.37",
       "family": "v4",
@@ -4511,13 +4289,13 @@
       "last_seen": "2026-12-21T00:39:00Z",
       "scenarios": {
         "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)": {
-          "count": 1,
+          "count": 2,
           "last_seen": "2026-12-21T00:39:00Z"
         }
       },
       "sources": {
         "suricata": {
-          "count": 1,
+          "count": 2,
           "first_seen": "2026-12-21T00:39:00Z",
           "last_seen": "2026-12-21T00:39:00Z",
           "sids": [
@@ -4531,6 +4309,402 @@
       },
       "asn": "3301",
       "asn_prefix": "213.64.0.0/14"
+    },
+    "115.187.37.166": {
+      "ip": "115.187.37.166",
+      "family": "v4",
+      "first_seen": "2026-12-21T12:50:42Z",
+      "last_seen": "2026-12-21T12:52:47Z",
+      "scenarios": {
+        "crowdsec/http-path-traversal-probing": {
+          "count": 2,
+          "last_seen": "2026-12-21T12:52:47Z"
+        },
+        "crowdsec/http-probing": {
+          "count": 1,
+          "last_seen": "2026-12-21T12:51:24Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 3,
+          "first_seen": "2026-12-21T12:50:42Z",
+          "last_seen": "2026-12-21T12:52:47Z",
+          "payloads": [
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'2920737e/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15552.17062_none_145a37d52c8d6c\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'd57016f8/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15744.161_none_9c8db9a4a9f36602\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'af977454/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912.0_none_a9a412720117039d/d\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'ced82b09/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_9e7d724a3f25ca75\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'c9bc4370/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_e62aa92153a1f37b/d\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'cfcd30ec/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9680.16462_none_2197a952a8096c9d/\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'2791dfe8/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_d12d0a73a17fad6\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'384d1737/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_18da414ab5fbd672/\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'd47a218a/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_d589038f9a88fb4\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'29fa54cf/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f/\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'c9f82a77/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_daf8cb919299ee7\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'83f476b0/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780/\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'ab9e616e/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9600.16384_none_1265bfaabed56d74/\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'2f583757/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx-aspnet_webadmin_b03f5f7f11d50a3a_10.0.19041.1_none_59161a44c108e994/d\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'cbf12e7c/.../.../.../.../.../.../.../.../Windows/WinSxS/amd64_netfx-aspnet_webadmin_b03f5f7f11d50a3a_10.0.22621.1_none_3421041af08c64f0/d\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'b3b8d8f0/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14928.17072_none_54c0ce049c17eb90\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'f4970343/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15552.17062_none_5c076eac410995cb\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'c2faf5fb/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15744.161_none_e43af07bbe6f8f08/d\u2026",
+            "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-RCE:%E2%80%9D%26%E2%80%9C88f19c8d%E2%80%9D%26%E2%80%9C:%E2%80%9D%26System.Environment.MachineName)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'2d05de28/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_ef68d661186ea5c4/def\u2026"
+          ]
+        }
+      },
+      "asn": "23860",
+      "asn_prefix": "115.187.37.0/24"
+    },
+    "199.165.159.9": {
+      "ip": "199.165.159.9",
+      "family": "v4",
+      "first_seen": "2026-12-21T08:24:18Z",
+      "last_seen": "2026-12-21T08:24:18Z",
+      "scenarios": {
+        "crowdsec/http-technology-probing": {
+          "count": 1,
+          "last_seen": "2026-12-21T08:24:18Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-12-21T08:24:18Z",
+          "last_seen": "2026-12-21T08:24:18Z",
+          "payloads": [
+            "GET /remote/logincheck"
+          ]
+        }
+      },
+      "asn": "22168",
+      "asn_prefix": "199.165.159.0/24"
+    },
+    "66.132.224.235": {
+      "ip": "66.132.224.235",
+      "family": "v4",
+      "first_seen": "2026-12-21T07:15:29Z",
+      "last_seen": "2026-12-21T07:15:41Z",
+      "scenarios": {
+        "crowdsec/http-technology-probing": {
+          "count": 1,
+          "last_seen": "2026-12-21T07:15:41Z"
+        },
+        "crowdsec/http-bad-user-agent": {
+          "count": 1,
+          "last_seen": "2026-12-21T07:15:29Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 2,
+          "first_seen": "2026-12-21T07:15:29Z",
+          "last_seen": "2026-12-21T07:15:41Z",
+          "payloads": [
+            "GET /info.php",
+            "GET /",
+            "GET /metrics"
+          ]
+        }
+      },
+      "asn": "398324",
+      "asn_prefix": "66.132.224.0/24"
+    },
+    "167.94.146.54": {
+      "ip": "167.94.146.54",
+      "family": "v4",
+      "first_seen": "2026-12-21T07:05:18Z",
+      "last_seen": "2026-12-21T07:05:18Z",
+      "scenarios": {
+        "crowdsec/http-bad-user-agent": {
+          "count": 1,
+          "last_seen": "2026-12-21T07:05:18Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-12-21T07:05:18Z",
+          "last_seen": "2026-12-21T07:05:18Z",
+          "payloads": [
+            "GET /",
+            "GET /debug/pprof/"
+          ]
+        }
+      },
+      "asn": "398705",
+      "asn_prefix": "167.94.146.0/24"
+    },
+    "216.218.206.66": {
+      "ip": "216.218.206.66",
+      "family": "v4",
+      "first_seen": "2026-12-21T03:58:52Z",
+      "last_seen": "2026-12-21T03:58:52Z",
+      "scenarios": {
+        "crowdsec/http-technology-probing": {
+          "count": 1,
+          "last_seen": "2026-12-21T03:58:52Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-12-21T03:58:52Z",
+          "last_seen": "2026-12-21T03:58:52Z",
+          "payloads": [
+            "GET /remote/logincheck"
+          ]
+        }
+      },
+      "asn": "6939",
+      "asn_prefix": "216.218.128.0/17"
+    },
+    "143.244.172.195": {
+      "ip": "143.244.172.195",
+      "family": "v4",
+      "first_seen": "2026-12-21T08:35:39Z",
+      "last_seen": "2026-12-21T08:35:39Z",
+      "scenarios": {
+        "suricata/ET SCAN Zmap User-Agent (Inbound)": {
+          "count": 1,
+          "last_seen": "2026-12-21T08:35:39Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T08:35:39Z",
+          "last_seen": "2026-12-21T08:35:39Z",
+          "sids": [
+            2029054
+          ],
+          "max_priority": 3,
+          "payloads": [
+            "GET /"
+          ]
+        }
+      },
+      "asn": "14061",
+      "asn_prefix": "143.244.160.0/20"
+    },
+    "76.114.43.20": {
+      "ip": "76.114.43.20",
+      "family": "v4",
+      "first_seen": "2026-12-21T08:03:48Z",
+      "last_seen": "2026-12-21T08:03:48Z",
+      "scenarios": {
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost": {
+          "count": 1,
+          "last_seen": "2026-12-21T08:03:48Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T08:03:48Z",
+          "last_seen": "2026-12-21T08:03:48Z",
+          "sids": [
+            2072593
+          ],
+          "max_priority": 3,
+          "payloads": [
+            "GET /identity"
+          ]
+        }
+      },
+      "asn": "7922",
+      "asn_prefix": "76.96.0.0/11"
+    },
+    "170.64.166.144": {
+      "ip": "170.64.166.144",
+      "family": "v4",
+      "first_seen": "2026-12-21T07:29:11Z",
+      "last_seen": "2026-12-21T07:29:11Z",
+      "scenarios": {
+        "suricata/ET SCAN Zmap User-Agent (Inbound)": {
+          "count": 1,
+          "last_seen": "2026-12-21T07:29:11Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T07:29:11Z",
+          "last_seen": "2026-12-21T07:29:11Z",
+          "sids": [
+            2029054
+          ],
+          "max_priority": 3,
+          "payloads": [
+            "GET /aab8",
+            "GET /aaa9"
+          ]
+        }
+      },
+      "asn": "14061",
+      "asn_prefix": "170.64.128.0/18"
+    },
+    "35.206.147.122": {
+      "ip": "35.206.147.122",
+      "family": "v4",
+      "first_seen": "2026-12-21T06:13:30Z",
+      "last_seen": "2026-12-21T06:13:30Z",
+      "scenarios": {
+        "suricata/ET COMPROMISED Known Compromised or Hostile Host Traffic group 39": {
+          "count": 1,
+          "last_seen": "2026-12-21T06:13:30Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T06:13:30Z",
+          "last_seen": "2026-12-21T06:13:30Z",
+          "sids": [
+            2500076
+          ],
+          "max_priority": 2
+        }
+      },
+      "asn": "15169",
+      "asn_prefix": "35.206.128.0/18"
+    },
+    "223.123.47.72": {
+      "ip": "223.123.47.72",
+      "family": "v4",
+      "first_seen": "2026-12-21T06:08:49Z",
+      "last_seen": "2026-12-21T06:08:49Z",
+      "scenarios": {
+        "suricata/ET EXPLOIT HackingTrio UA (Hello, World)": {
+          "count": 1,
+          "last_seen": "2026-12-21T06:08:49Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T06:08:49Z",
+          "last_seen": "2026-12-21T06:08:49Z",
+          "sids": [
+            2025576
+          ],
+          "max_priority": 1,
+          "payloads": [
+            "POST /GponForm/diag_Form?images/"
+          ]
+        }
+      },
+      "asn": "138423",
+      "asn_prefix": "223.123.47.0/24"
+    },
+    "2a06:4880:0000:0000:0000:0000:0000:0003": {
+      "ip": "2a06:4880:0000:0000:0000:0000:0000:0003",
+      "family": "v6",
+      "first_seen": "2026-12-21T05:39:32Z",
+      "last_seen": "2026-12-21T05:39:32Z",
+      "scenarios": {
+        "suricata/ET SCAN Suspicious inbound to mySQL port 3306": {
+          "count": 1,
+          "last_seen": "2026-12-21T05:39:32Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T05:39:32Z",
+          "last_seen": "2026-12-21T05:39:32Z",
+          "sids": [
+            2010937
+          ],
+          "max_priority": 2
+        }
+      },
+      "asn": "211298",
+      "asn_prefix": "2a06:4880::/32"
+    },
+    "92.116.49.103": {
+      "ip": "92.116.49.103",
+      "family": "v4",
+      "first_seen": "2026-12-21T02:23:25Z",
+      "last_seen": "2026-12-21T02:23:25Z",
+      "scenarios": {
+        "suricata/ET HUNTING X-Forward-For Header Set to localhost": {
+          "count": 1,
+          "last_seen": "2026-12-21T02:23:25Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T02:23:25Z",
+          "last_seen": "2026-12-21T02:23:25Z",
+          "sids": [
+            2072593
+          ],
+          "max_priority": 3,
+          "payloads": [
+            "GET /identity"
+          ]
+        }
+      },
+      "asn": "8881",
+      "asn_prefix": "92.116.32.0/19"
+    },
+    "59.10.165.130": {
+      "ip": "59.10.165.130",
+      "family": "v4",
+      "first_seen": "2026-12-21T01:39:09Z",
+      "last_seen": "2026-12-21T01:39:09Z",
+      "scenarios": {
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)": {
+          "count": 1,
+          "last_seen": "2026-12-21T01:39:09Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T01:39:09Z",
+          "last_seen": "2026-12-21T01:39:09Z",
+          "sids": [
+            2027092
+          ],
+          "max_priority": 1,
+          "payloads": [
+            "POST /cgi-bin/ViewLog.asp"
+          ]
+        }
+      },
+      "asn": "4766",
+      "asn_prefix": "59.8.0.0/13"
+    },
+    "138.197.24.249": {
+      "ip": "138.197.24.249",
+      "family": "v4",
+      "first_seen": "2026-12-21T12:28:32Z",
+      "last_seen": "2026-12-21T12:28:32Z",
+      "scenarios": {
+        "suricata/ET SCAN Zmap User-Agent (Inbound)": {
+          "count": 1,
+          "last_seen": "2026-12-21T12:28:32Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-21T12:28:32Z",
+          "last_seen": "2026-12-21T12:28:32Z",
+          "sids": [
+            2029054
+          ],
+          "max_priority": 3,
+          "payloads": [
+            "GET /"
+          ]
+        }
+      },
+      "asn": "14061",
+      "asn_prefix": "138.197.16.0/20"
     }
   },
   "asn_names": {
@@ -4545,8 +4719,6 @@
     "51852": "PLI-AS Private Layer INC",
     "12876": "AS12876 Scaleway SAS",
     "9541": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
-    "211486": "AAA-AS Alferov Aleksey Aleksandrovich",
-    "6848": "TELENET-AS Telenet BV",
     "152048": "IDNIC-RIDHONET-AS-ID - PT Reueus Sumber Data",
     "211443": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
     "43515": "YOUTUBE Google Ireland Limited",
@@ -4592,6 +4764,9 @@
     "49870": "AS49870-BV Alsycon B.V.",
     "60175": "WAG Wortmann AG",
     "61125": "SABOTAGE SABOTAGE LLC",
-    "8434": "TELENOR-SE Telenor Sverige AB"
+    "8434": "TELENOR-SE Telenor Sverige AB",
+    "138423": "CMPAKLIMITED-AS-ENTCORP - CMPak Limited",
+    "23860": "ALLIANCE-GATEWAY-AS-AP - Alliance Broadband Services Pvt. Ltd.",
+    "6939": "HURRICANE - Hurricane Electric LLC"
   }
 }
