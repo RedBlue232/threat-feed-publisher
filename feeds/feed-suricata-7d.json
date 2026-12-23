@@ -1,67 +1,13 @@
 {
-  "generated_at": "2026-12-23T01:00:00Z",
+  "generated_at": "2026-12-23T13:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
-    "total": 138,
-    "v4": 131,
-    "v6": 7
+    "total": 139,
+    "v4": 133,
+    "v6": 6
   },
   "items": [
-    {
-      "ip": "2a06:4880:0000:0000:0000:0000:0000:0006",
-      "family": "v6",
-      "first_seen": "2026-12-16T05:00:00Z",
-      "last_seen": "2026-12-16T05:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Suspicious inbound to MSSQL port 1433"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "20.98.163.96",
-      "family": "v4",
-      "first_seen": "2026-12-16T01:00:00Z",
-      "last_seen": "2026-12-16T01:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.64.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "107.174.63.120",
-      "family": "v4",
-      "first_seen": "2026-12-16T11:00:00Z",
-      "last_seen": "2026-12-16T11:00:00Z",
-      "scenarios": [
-        "suricata/ET TOR Known Tor Exit Node Traffic group 10"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "36352",
-      "asn_name": "AS-COLOCROSSING - HostPapa",
-      "asn_prefix": "107.174.63.0/24",
-      "tags": [
-        "tor:exit-node"
-      ]
-    },
     {
       "ip": "146.190.148.94",
       "family": "v4",
@@ -2536,6 +2482,78 @@
       ],
       "payloads": [
         "GET /"
+      ]
+    },
+    {
+      "ip": "9.234.11.110",
+      "family": "v4",
+      "first_seen": "2026-12-23T06:00:00Z",
+      "last_seen": "2026-12-23T06:00:00Z",
+      "scenarios": [
+        "suricata/ET SCAN Zmap User-Agent (Inbound)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "9.234.0.0/15",
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "203.188.224.210",
+      "family": "v4",
+      "first_seen": "2026-12-23T01:00:00Z",
+      "last_seen": "2026-12-23T01:00:00Z",
+      "scenarios": [
+        "suricata/SERVER-WEBAPP Microsoft IIS ASP.NET cookieless URL rewrite attempt"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "38794",
+      "asn_name": "UIH-BBB-AS-AP - UIH",
+      "asn_prefix": "203.188.224.0/21",
+      "payloads": [
+        "GET /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9Cc948e2ef1a3b2ef8%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'/.../.../.../.../.../.../.../.../Windo\u2026"
+      ]
+    },
+    {
+      "ip": "100.1.41.54",
+      "family": "v4",
+      "first_seen": "2026-12-23T01:00:00Z",
+      "last_seen": "2026-12-23T01:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "701",
+      "asn_name": "UUNET - Verizon Business",
+      "asn_prefix": "100.1.0.0/16",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "188.148.136.28",
+      "family": "v4",
+      "first_seen": "2026-12-23T10:00:00Z",
+      "last_seen": "2026-12-23T10:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "1257",
+      "asn_name": "SWIPNET - Tele2 Sverige AB",
+      "asn_prefix": "188.148.0.0/14",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
       ]
     }
   ]
