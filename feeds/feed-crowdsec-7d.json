@@ -1,102 +1,13 @@
 {
-  "generated_at": "2026-12-22T13:00:00Z",
+  "generated_at": "2026-12-23T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 54,
-    "v4": 54,
+    "total": 52,
+    "v4": 52,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "89.150.45.39",
-      "family": "v4",
-      "first_seen": "2026-12-15T21:00:00Z",
-      "last_seen": "2026-12-15T21:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "59711",
-      "asn_name": "HZ-EU-AS HZ Hosting Ltd",
-      "asn_prefix": "89.150.45.0/24",
-      "payloads": [
-        "GET /owa/auth/logon.aspx?replaceCurrent=1&url=https://[REDACTED_IP]:443/ecp"
-      ]
-    },
-    {
-      "ip": "40.124.116.90",
-      "family": "v4",
-      "first_seen": "2026-12-15T20:00:00Z",
-      "last_seen": "2026-12-15T20:00:00Z",
-      "scenarios": [
-        "crowdsec/CVE-2022-41082"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "40.124.0.0/16",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /autodiscover/autodiscover.json?@zdi/Powershell"
-      ]
-    },
-    {
-      "ip": "66.132.172.186",
-      "family": "v4",
-      "first_seen": "2026-12-15T20:00:00Z",
-      "last_seen": "2026-12-15T20:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.172.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "62.210.142.173",
-      "family": "v4",
-      "first_seen": "2026-12-15T14:00:00Z",
-      "last_seen": "2026-12-15T14:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "12876",
-      "asn_name": "AS12876 Scaleway SAS",
-      "asn_prefix": "62.210.0.0/16",
-      "payloads": [
-        "GET /remote/login",
-        "GET /admin/index.html",
-        "GET /+CSCOE+/logon.html",
-        "GET /",
-        "GET /login",
-        "GET /manage/account/login",
-        "GET /index.html",
-        "GET /cgi-bin/login.cgi",
-        "GET /login.htm",
-        "GET /login.html",
-        "GET /login.jsp",
-        "GET /doc/index.html"
-      ]
-    },
     {
       "ip": "62.210.142.174",
       "family": "v4",
@@ -1330,6 +1241,58 @@
       ],
       "payloads": [
         "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "20.46.254.81",
+      "family": "v4",
+      "first_seen": "2026-12-22T21:00:00Z",
+      "last_seen": "2026-12-22T21:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.40.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "172.204.18.99",
+      "family": "v4",
+      "first_seen": "2026-12-22T17:00:00Z",
+      "last_seen": "2026-12-22T17:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.200.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+        "GET /this_is_a_new_hello_world.php",
+        "GET /aaa.php?p=",
+        "GET /403.php",
+        "GET /classwithtostring.php",
+        "GET /mac.php",
+        "GET /new.php",
+        "GET /bdroot.php",
+        "GET /ccc.php?p=",
+        "GET /lan.php",
+        "GET /Mr_V12.php?p="
       ]
     }
   ]
