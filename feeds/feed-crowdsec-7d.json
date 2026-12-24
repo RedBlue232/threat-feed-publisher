@@ -1,34 +1,13 @@
 {
-  "generated_at": "2026-12-23T13:00:00Z",
+  "generated_at": "2026-12-24T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 51,
-    "v4": 51,
+    "total": 52,
+    "v4": 52,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "135.233.115.176",
-      "family": "v4",
-      "first_seen": "2026-12-17T00:00:00Z",
-      "last_seen": "2026-12-17T00:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "135.232.0.0/14",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /actuator/health"
-      ]
-    },
     {
       "ip": "162.243.70.178",
       "family": "v4",
@@ -45,46 +24,6 @@
       "asn_prefix": "162.243.0.0/17",
       "payloads": [
         "POST /wp-json/batch/v1"
-      ]
-    },
-    {
-      "ip": "66.132.224.250",
-      "family": "v4",
-      "first_seen": "2026-12-16T20:00:00Z",
-      "last_seen": "2026-12-16T20:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.224.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "4.150.200.23",
-      "family": "v4",
-      "first_seen": "2026-12-16T13:00:00Z",
-      "last_seen": "2026-12-16T13:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "4.144.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /owa/auth/logon.aspx"
       ]
     },
     {
@@ -1158,7 +1097,7 @@
       "ip": "20.226.33.237",
       "family": "v4",
       "first_seen": "2026-12-23T09:00:00Z",
-      "last_seen": "2026-12-23T09:00:00Z",
+      "last_seen": "2026-12-23T19:00:00Z",
       "scenarios": [
         "crowdsec/http-probing"
       ],
@@ -1182,7 +1121,11 @@
         "GET /2P.update.php",
         "GET /admin.php/donate.php",
         "GET /chosen.php",
-        "GET /dev.php"
+        "GET /dev.php",
+        "GET /tempe.php",
+        "GET /pri.php",
+        "GET /czq.php",
+        "GET /pxx.php"
       ]
     },
     {
@@ -1263,6 +1206,103 @@
       "asn_prefix": "184.104.0.0/15",
       "payloads": [
         "GET /remote/logincheck"
+      ]
+    },
+    {
+      "ip": "171.244.25.37",
+      "family": "v4",
+      "first_seen": "2026-12-23T19:00:00Z",
+      "last_seen": "2026-12-23T19:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "7552",
+      "asn_prefix": "171.244.0.0/16",
+      "payloads": [
+        "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "40.80.204.123",
+      "family": "v4",
+      "first_seen": "2026-12-23T18:00:00Z",
+      "last_seen": "2026-12-23T18:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.80.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "34.44.9.11",
+      "family": "v4",
+      "first_seen": "2026-12-23T18:00:00Z",
+      "last_seen": "2026-12-23T18:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-sensitive-files",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "396982",
+      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "asn_prefix": "34.44.0.0/16",
+      "tags": [
+        "mwl:cloud=\"gcp\""
+      ],
+      "payloads": [
+        "GET /administrator/.env",
+        "GET /phpinfo.php",
+        "GET /phpinfo",
+        "GET /info.php",
+        "GET /",
+        "GET /.git/config",
+        "GET /.env",
+        "GET /.env.local",
+        "GET /.env.production",
+        "GET /.env.staging",
+        "GET /.env.development",
+        "GET /.env.test",
+        "GET /.env.remote",
+        "GET /.env.bak",
+        "GET /.env.backup"
+      ]
+    },
+    {
+      "ip": "172.180.64.72",
+      "family": "v4",
+      "first_seen": "2026-12-23T17:00:00Z",
+      "last_seen": "2026-12-23T17:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.160.0.0/11",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /owa/auth/x.js"
       ]
     }
   ]
