@@ -1,136 +1,13 @@
 {
-  "generated_at": "2026-12-26T01:00:00Z",
+  "generated_at": "2026-12-26T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 58,
-    "v4": 58,
+    "total": 60,
+    "v4": 60,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "146.190.27.213",
-      "family": "v4",
-      "first_seen": "2026-12-19T09:00:00Z",
-      "last_seen": "2026-12-19T09:00:00Z",
-      "scenarios": [
-        "crowdsec/http-sensitive-files"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "146.190.16.0/20",
-      "payloads": [
-        "GET /app/.git/config",
-        "GET /.git/config",
-        "GET /backend/.git/config",
-        "GET /api/.git/config",
-        "GET /dev/.git/config"
-      ]
-    },
-    {
-      "ip": "35.229.75.254",
-      "family": "v4",
-      "first_seen": "2026-12-19T06:00:00Z",
-      "last_seen": "2026-12-19T06:00:00Z",
-      "scenarios": [
-        "crowdsec/http-path-traversal-probing",
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "35.229.64.0/20",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C9df8%E2%80%9D%26%E2%80%9Cc40eca2c2c51%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9Cecd6%E2%80%9D%26%E2%80%9Ca051e690a4f6%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C98e3%E2%80%9D%26%E2%80%9C4d1b7119a94b%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C6afc%E2%80%9D%26%E2%80%9Cee3a7b1f5d19%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C53f9%E2%80%9D%26%E2%80%9Cd95b8c8da89e%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C0e96%E2%80%9D%26%E2%80%9C84b4e30ff06b%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C99c7%E2%80%9D%26%E2%80%9Ce449dfa1bb76%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C7f5d%E2%80%9D%26%E2%80%9C7edce50c9511%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C9d50%E2%80%9D%26%E2%80%9Cd5a42863ba83%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9C0871%E2%80%9D%26%E2%80%9Cd2d45c3770c4%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026",
-        "GET /(X(A))/a:%E2%80%9D,1)%E2%80%A8%23If%20N=0%E2%80%A8%23Const%20N=1%E2%80%A8End%20Sub%E2%80%A8Dim%20z=G%E2%80%A8Function%20G%E2%80%A8Dim%20c=HttpContext.Current%E2%80%A8Dim%20s=%E2%80%9Ce3e7%E2%80%9D%26%E2%80%9Cd7791fbad7e7%E2%80%9D%26%E2%80%9C-%E2%80%9D%26(43-1):c.Response.AppendHeader(%E2%80%9CX-NP%E2%80%9D,s):c.Response.Write(s):c.Response.Flush%E2%80%A8c.Response.End%E2%80%A8End%20Function%E2%80%A8Sub%20F(__ctrl%20As%20Page)%E2%80%A8%23End%20If%E2%80%A8%27/.../.../.../.../.../.../.../.../.../.../.../\u2026"
-      ]
-    },
-    {
-      "ip": "51.159.125.199",
-      "family": "v4",
-      "first_seen": "2026-12-19T05:00:00Z",
-      "last_seen": "2026-12-19T05:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "12876",
-      "asn_name": "AS12876 Scaleway SAS",
-      "asn_prefix": "51.158.0.0/15",
-      "payloads": [
-        "GET /admin/index.html",
-        "GET /+CSCOE+/logon.html",
-        "GET /remote/login",
-        "GET /",
-        "GET /login",
-        "GET /manage/account/login",
-        "GET /index.html",
-        "GET /cgi-bin/login.cgi",
-        "GET /login.htm",
-        "GET /login.html",
-        "GET /login.jsp",
-        "GET /doc/index.html"
-      ]
-    },
-    {
-      "ip": "34.165.131.154",
-      "family": "v4",
-      "first_seen": "2026-12-19T01:00:00Z",
-      "last_seen": "2026-12-19T01:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "34.165.128.0/17",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /info.php",
-        "GET /admin/.env",
-        "GET /admin-panel/.env",
-        "GET /administrator/.env",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
     {
       "ip": "40.124.80.46",
       "family": "v4",
@@ -1451,6 +1328,137 @@
         "GET /global-protect/login.esp",
         "GET /php/ztp_gate.php/.js.map",
         "GET /global-protect/login.esp?user=j%22&-alert(1)-%22x"
+      ]
+    },
+    {
+      "ip": "216.218.206.69",
+      "family": "v4",
+      "first_seen": "2026-12-26T11:00:00Z",
+      "last_seen": "2026-12-26T11:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "6939",
+      "asn_name": "HURRICANE - Hurricane Electric LLC",
+      "asn_prefix": "216.218.128.0/17",
+      "payloads": [
+        "GET /remote/logincheck"
+      ]
+    },
+    {
+      "ip": "66.132.195.54",
+      "family": "v4",
+      "first_seen": "2026-12-26T09:00:00Z",
+      "last_seen": "2026-12-26T09:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "66.132.172.213",
+      "family": "v4",
+      "first_seen": "2026-12-26T08:00:00Z",
+      "last_seen": "2026-12-26T08:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.172.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "66.132.195.202",
+      "family": "v4",
+      "first_seen": "2026-12-26T07:00:00Z",
+      "last_seen": "2026-12-26T07:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "66.132.195.101",
+      "family": "v4",
+      "first_seen": "2026-12-26T07:00:00Z",
+      "last_seen": "2026-12-26T07:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "172.204.17.224",
+      "family": "v4",
+      "first_seen": "2026-12-26T01:00:00Z",
+      "last_seen": "2026-12-26T01:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-wordpress-scan"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.200.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /__nodejs_public/admin.php",
+        "GET /adminfuns.php",
+        "GET /wp-admin/css/colors/midnight/media-new",
+        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+        "GET /wp-yich.php",
+        "GET /wp-content/admin.php",
+        "GET /wp-content/13.php",
+        "GET /this_is_a_new_hello_world.php",
+        "GET /get.php",
+        "GET /hbypass.php",
+        "GET /ebkid.php",
+        "GET /black.php",
+        "GET /pudym.php",
+        "GET /nrgsyax7.php",
+        "GET /002.php"
       ]
     }
   ]
