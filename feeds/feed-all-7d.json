@@ -1,232 +1,13 @@
 {
-  "generated_at": "2026-12-26T13:00:00Z",
+  "generated_at": "2026-12-27T01:00:00Z",
   "ttl_days": 7,
   "scope": "all",
   "counts": {
-    "total": 199,
-    "v4": 193,
-    "v6": 6
+    "total": 194,
+    "v4": 189,
+    "v6": 5
   },
   "items": [
-    {
-      "ip": "40.124.80.46",
-      "family": "v4",
-      "first_seen": "2026-12-19T22:00:00Z",
-      "last_seen": "2026-12-19T22:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "40.124.0.0/16",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /owa/auth/logon.aspx"
-      ]
-    },
-    {
-      "ip": "161.35.207.200",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:00:00Z",
-      "last_seen": "2026-12-19T17:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "161.35.192.0/20",
-      "payloads": [
-        "GET /solr/admin/info/system"
-      ]
-    },
-    {
-      "ip": "130.131.232.106",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:00:00Z",
-      "last_seen": "2026-12-19T17:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-technology-probing",
-        "crowdsec/http-wordpress-scan"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "130.131.0.0/16",
-      "payloads": [
-        "GET /info.php",
-        "GET /wp-content/admin.php",
-        "GET /wp-admin/images/admin.php",
-        "GET /wp-admin/css/colors/index.php",
-        "GET /wp-content.php.php",
-        "GET /public/css.php",
-        "GET /classwithtostring.php",
-        "GET /wp-includes/block-supports/",
-        "GET /joomla-templates.php",
-        "GET /gelay.php",
-        "GET /adminfuns.php",
-        "GET /wp-admin/css/",
-        "GET /ok.php",
-        "GET /admin/controller/extension/extension/ultra.php"
-      ]
-    },
-    {
-      "ip": "64.226.82.112",
-      "family": "v4",
-      "first_seen": "2026-12-19T16:00:00Z",
-      "last_seen": "2026-12-19T16:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "14061",
-      "asn_name": "DIGITALOCEAN-ASN - DigitalOcean",
-      "asn_prefix": "64.226.80.0/20",
-      "payloads": [
-        "GET /solr/admin/info/system"
-      ]
-    },
-    {
-      "ip": "40.119.27.181",
-      "family": "v4",
-      "first_seen": "2026-12-19T16:00:00Z",
-      "last_seen": "2026-12-19T16:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing",
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "crowdsec",
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "40.112.0.0/13",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /manager/html"
-      ]
-    },
-    {
-      "ip": "103.203.56.3",
-      "family": "v4",
-      "first_seen": "2026-12-19T22:00:00Z",
-      "last_seen": "2026-12-19T22:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "136180",
-      "asn_name": "IPIP-CN - Beijing Tiantexin Tech. Co., Ltd.",
-      "asn_prefix": "103.203.56.0/24",
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "187.121.173.205",
-      "family": "v4",
-      "first_seen": "2026-12-19T18:00:00Z",
-      "last_seen": "2026-12-19T18:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "270814",
-      "asn_name": "AS270814 - ZAAZ PROVEDOR DE INTERNET E TELECOMUNICACOES LTDA",
-      "asn_prefix": "187.121.172.0/22",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
-    {
-      "ip": "217.215.34.202",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:00:00Z",
-      "last_seen": "2026-12-19T17:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "3301",
-      "asn_name": "TELIANET-SWEDEN Telia Company AB",
-      "asn_prefix": "217.208.0.0/13",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
-    {
-      "ip": "177.106.136.49",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:00:00Z",
-      "last_seen": "2026-12-19T17:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "53006",
-      "asn_name": "AS53006 - ALGAR TELECOM S/A",
-      "asn_prefix": "177.106.0.0/16",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
-    {
-      "ip": "2a06:4880:c000:0000:0000:0000:0000:00e6",
-      "family": "v6",
-      "first_seen": "2026-12-19T16:00:00Z",
-      "last_seen": "2026-12-19T16:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA IKE invalid proposal"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "212.5.34.168",
-      "family": "v4",
-      "first_seen": "2026-12-19T22:00:00Z",
-      "last_seen": "2026-12-19T22:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "47849",
-      "asn_name": "NETCOMLAN-AS Global Communication Net Plc",
-      "asn_prefix": "212.5.32.0/21",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
     {
       "ip": "199.165.159.25",
       "family": "v4",
@@ -1136,10 +917,7 @@
       ],
       "asn": "198093",
       "asn_name": "DFRI-AS Foreningen for digitala fri- och rattigheter",
-      "asn_prefix": "171.25.193.0/24",
-      "tags": [
-        "tor:exit-node"
-      ]
+      "asn_prefix": "171.25.193.0/24"
     },
     {
       "ip": "45.66.35.28",
@@ -1154,10 +932,7 @@
       ],
       "asn": "61125",
       "asn_name": "SABOTAGE SABOTAGE LLC",
-      "asn_prefix": "45.66.35.0/24",
-      "tags": [
-        "tor:exit-node"
-      ]
+      "asn_prefix": "45.66.35.0/24"
     },
     {
       "ip": "185.129.61.10",
@@ -1172,10 +947,7 @@
       ],
       "asn": "210731",
       "asn_name": "DOTSRC Forening for DotSrc",
-      "asn_prefix": "185.129.61.0/24",
-      "tags": [
-        "tor:exit-node"
-      ]
+      "asn_prefix": "185.129.61.0/24"
     },
     {
       "ip": "212.5.34.31",
@@ -3884,6 +3656,7 @@
         "suricata"
       ],
       "asn": "46690",
+      "asn_name": "SNET-FCC - Verizon Business",
       "asn_prefix": "32.208.0.0/12",
       "payloads": [
         "GET /identity"
@@ -3994,9 +3767,157 @@
         "suricata"
       ],
       "asn": "27364",
+      "asn_name": "ACS-INTERNET - Armstrong",
       "asn_prefix": "24.112.160.0/19",
       "payloads": [
         "GET /identity"
+      ]
+    },
+    {
+      "ip": "20.124.128.125",
+      "family": "v4",
+      "first_seen": "2026-12-26T20:00:00Z",
+      "last_seen": "2026-12-26T20:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-crawl-non_statics",
+        "crowdsec/http-probing",
+        "crowdsec/http-wordpress-scan"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /wp-admin/network/xmrlpc.php?p=",
+        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+        "GET /wp-content/plugins/about.php",
+        "GET /wp-content/themes/wp-pridmag/init.php",
+        "GET /wp-trackback.php",
+        "GET /this_is_a_new_hello_world.php",
+        "GET /.well-known/index.php",
+        "GET /autoload_classmap.php",
+        "GET /cong.php",
+        "GET /simple.php",
+        "GET /function.php",
+        "GET /cgi-bin/file.php",
+        "GET /plugins.php",
+        "GET /x.php",
+        "GET /inputs.php",
+        "GET /11.php?p=",
+        "GET /123.php",
+        "GET /0x.php",
+        "GET /wp-admin/js/fi.php",
+        "GET /wp-includes/SimplePie/wp-login.php"
+      ]
+    },
+    {
+      "ip": "47.99.72.72",
+      "family": "v4",
+      "first_seen": "2026-12-26T17:00:00Z",
+      "last_seen": "2026-12-26T17:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "37963",
+      "asn_name": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
+      "asn_prefix": "47.98.0.0/15",
+      "payloads": [
+        "GET /app/login",
+        "GET /",
+        "GET /System/Ping",
+        "GET /v1",
+        "GET /api/health",
+        "GET /v1/models",
+        "GET /redfish/v1/",
+        "GET /redfish/v1",
+        "GET /ocpp/",
+        "GET /ocpp",
+        "GET /ekp/login.jsp",
+        "GET /tplus/"
+      ]
+    },
+    {
+      "ip": "134.33.66.210",
+      "family": "v4",
+      "first_seen": "2026-12-26T15:00:00Z",
+      "last_seen": "2026-12-26T15:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "134.33.0.0/16",
+      "payloads": [
+        "GET /owa/auth/x.js"
+      ]
+    },
+    {
+      "ip": "176.84.118.202",
+      "family": "v4",
+      "first_seen": "2026-12-26T13:00:00Z",
+      "last_seen": "2026-12-26T13:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "3352",
+      "asn_name": "Telefonica_de_EspaNa TELEFONICA DE ESPANA S.A.U.",
+      "asn_prefix": "176.84.0.0/16",
+      "payloads": [
+        "GET /admin-api/_profiler/latest",
+        "GET /admin-api/_profiler/phpinfo",
+        "GET /admin-api/_profiler/open?file=app%2Fconfig%2Fparameters.php"
+      ]
+    },
+    {
+      "ip": "200.46.104.179",
+      "family": "v4",
+      "first_seen": "2026-12-26T17:00:00Z",
+      "last_seen": "2026-12-26T17:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "18809",
+      "asn_name": "AS18809 - Cable Onda",
+      "asn_prefix": "200.46.104.0/24",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "122.99.54.19",
+      "family": "v4",
+      "first_seen": "2026-12-26T17:00:00Z",
+      "last_seen": "2026-12-26T17:00:00Z",
+      "scenarios": [
+        "suricata/ET WEB_SERVER WGET Command Specifying Output in HTTP Headers"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "9416",
+      "asn_name": "MULTIMEDIA-AS-AP - Hoshin Multimedia Center Inc.",
+      "asn_prefix": "122.99.0.0/18",
+      "payloads": [
+        "POST /HNAP1/"
       ]
     }
   ]

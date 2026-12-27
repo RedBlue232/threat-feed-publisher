@@ -1,334 +1,8 @@
 {
   "schema_version": "2",
   "ttl_days": 7,
-  "updated_at": "2026-12-26T13:00:09.061992Z",
+  "updated_at": "2026-12-27T01:00:06.312489Z",
   "items": {
-    "40.124.80.46": {
-      "ip": "40.124.80.46",
-      "family": "v4",
-      "first_seen": "2026-12-19T22:18:09Z",
-      "last_seen": "2026-12-19T22:18:09Z",
-      "scenarios": {
-        "crowdsec/http-technology-probing": {
-          "count": 1,
-          "last_seen": "2026-12-19T22:18:09Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 1,
-          "first_seen": "2026-12-19T22:18:09Z",
-          "last_seen": "2026-12-19T22:18:09Z",
-          "payloads": [
-            "GET /owa/auth/logon.aspx"
-          ]
-        }
-      },
-      "asn": "8075",
-      "asn_prefix": "40.124.0.0/16"
-    },
-    "161.35.207.200": {
-      "ip": "161.35.207.200",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:40:44Z",
-      "last_seen": "2026-12-19T17:40:44Z",
-      "scenarios": {
-        "crowdsec/http-technology-probing": {
-          "count": 1,
-          "last_seen": "2026-12-19T17:40:44Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 1,
-          "first_seen": "2026-12-19T17:40:44Z",
-          "last_seen": "2026-12-19T17:40:44Z",
-          "payloads": [
-            "GET /solr/admin/info/system"
-          ]
-        }
-      },
-      "asn": "14061",
-      "asn_prefix": "161.35.192.0/20"
-    },
-    "130.131.232.106": {
-      "ip": "130.131.232.106",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:12:31Z",
-      "last_seen": "2026-12-19T17:12:34Z",
-      "scenarios": {
-        "crowdsec/http-technology-probing": {
-          "count": 1,
-          "last_seen": "2026-12-19T17:12:34Z"
-        },
-        "crowdsec/http-wordpress-scan": {
-          "count": 1,
-          "last_seen": "2026-12-19T17:12:33Z"
-        },
-        "crowdsec/http-probing": {
-          "count": 1,
-          "last_seen": "2026-12-19T17:12:31Z"
-        },
-        "crowdsec/http-admin-interface-probing": {
-          "count": 1,
-          "last_seen": "2026-12-19T17:12:31Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 4,
-          "first_seen": "2026-12-19T17:12:31Z",
-          "last_seen": "2026-12-19T17:12:34Z",
-          "payloads": [
-            "GET /info.php",
-            "GET /wp-content/admin.php",
-            "GET /wp-admin/images/admin.php",
-            "GET /wp-admin/css/colors/index.php",
-            "GET /wp-content.php.php",
-            "GET /public/css.php",
-            "GET /classwithtostring.php",
-            "GET /wp-includes/block-supports/",
-            "GET /joomla-templates.php",
-            "GET /gelay.php",
-            "GET /adminfuns.php",
-            "GET /wp-admin/css/",
-            "GET /ok.php",
-            "GET /admin/controller/extension/extension/ultra.php"
-          ]
-        }
-      },
-      "asn": "8075",
-      "asn_prefix": "130.131.0.0/16"
-    },
-    "64.226.82.112": {
-      "ip": "64.226.82.112",
-      "family": "v4",
-      "first_seen": "2026-12-19T16:41:28Z",
-      "last_seen": "2026-12-19T16:41:28Z",
-      "scenarios": {
-        "crowdsec/http-technology-probing": {
-          "count": 1,
-          "last_seen": "2026-12-19T16:41:28Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 1,
-          "first_seen": "2026-12-19T16:41:28Z",
-          "last_seen": "2026-12-19T16:41:28Z",
-          "payloads": [
-            "GET /solr/admin/info/system"
-          ]
-        }
-      },
-      "asn": "14061",
-      "asn_prefix": "64.226.80.0/20"
-    },
-    "40.119.27.181": {
-      "ip": "40.119.27.181",
-      "family": "v4",
-      "first_seen": "2026-12-19T16:05:01Z",
-      "last_seen": "2026-12-19T16:05:01Z",
-      "scenarios": {
-        "crowdsec/http-technology-probing": {
-          "count": 1,
-          "last_seen": "2026-12-19T16:05:01Z"
-        },
-        "suricata/ET SCAN Zmap User-Agent (Inbound)": {
-          "count": 1,
-          "last_seen": "2026-12-19T16:05:01Z"
-        }
-      },
-      "sources": {
-        "crowdsec": {
-          "count": 1,
-          "first_seen": "2026-12-19T16:05:01Z",
-          "last_seen": "2026-12-19T16:05:01Z",
-          "payloads": [
-            "GET /manager/html"
-          ]
-        },
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-19T16:05:01Z",
-          "last_seen": "2026-12-19T16:05:01Z",
-          "sids": [
-            2029054
-          ],
-          "max_priority": 3,
-          "payloads": [
-            "GET /manager/html"
-          ]
-        }
-      },
-      "asn": "8075",
-      "asn_prefix": "40.112.0.0/13"
-    },
-    "103.203.56.3": {
-      "ip": "103.203.56.3",
-      "family": "v4",
-      "first_seen": "2026-12-19T22:24:02Z",
-      "last_seen": "2026-12-19T22:24:02Z",
-      "scenarios": {
-        "suricata/ET SCAN Zmap User-Agent (Inbound)": {
-          "count": 1,
-          "last_seen": "2026-12-19T22:24:02Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-19T22:24:02Z",
-          "last_seen": "2026-12-19T22:24:02Z",
-          "sids": [
-            2029054
-          ],
-          "max_priority": 3,
-          "payloads": [
-            "GET /"
-          ]
-        }
-      },
-      "asn": "136180",
-      "asn_prefix": "103.203.56.0/24"
-    },
-    "187.121.173.205": {
-      "ip": "187.121.173.205",
-      "family": "v4",
-      "first_seen": "2026-12-19T18:32:57Z",
-      "last_seen": "2026-12-19T18:32:57Z",
-      "scenarios": {
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)": {
-          "count": 1,
-          "last_seen": "2026-12-19T18:32:57Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-19T18:32:57Z",
-          "last_seen": "2026-12-19T18:32:57Z",
-          "sids": [
-            2027092
-          ],
-          "max_priority": 1,
-          "payloads": [
-            "POST /cgi-bin/ViewLog.asp"
-          ]
-        }
-      },
-      "asn": "270814",
-      "asn_prefix": "187.121.172.0/22"
-    },
-    "217.215.34.202": {
-      "ip": "217.215.34.202",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:54:58Z",
-      "last_seen": "2026-12-19T17:54:58Z",
-      "scenarios": {
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)": {
-          "count": 1,
-          "last_seen": "2026-12-19T17:54:58Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-19T17:54:58Z",
-          "last_seen": "2026-12-19T17:54:58Z",
-          "sids": [
-            2027092
-          ],
-          "max_priority": 1,
-          "payloads": [
-            "POST /cgi-bin/ViewLog.asp"
-          ]
-        }
-      },
-      "asn": "3301",
-      "asn_prefix": "217.208.0.0/13"
-    },
-    "177.106.136.49": {
-      "ip": "177.106.136.49",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:45:17Z",
-      "last_seen": "2026-12-19T17:45:17Z",
-      "scenarios": {
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)": {
-          "count": 1,
-          "last_seen": "2026-12-19T17:45:17Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-19T17:45:17Z",
-          "last_seen": "2026-12-19T17:45:17Z",
-          "sids": [
-            2027092
-          ],
-          "max_priority": 1,
-          "payloads": [
-            "POST /cgi-bin/ViewLog.asp"
-          ]
-        }
-      },
-      "asn": "53006",
-      "asn_prefix": "177.106.0.0/16"
-    },
-    "2a06:4880:c000:0000:0000:0000:0000:00e6": {
-      "ip": "2a06:4880:c000:0000:0000:0000:0000:00e6",
-      "family": "v6",
-      "first_seen": "2026-12-19T16:14:29Z",
-      "last_seen": "2026-12-19T16:14:29Z",
-      "scenarios": {
-        "suricata/SURICATA IKE invalid proposal": {
-          "count": 1,
-          "last_seen": "2026-12-19T16:14:29Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-19T16:14:29Z",
-          "last_seen": "2026-12-19T16:14:29Z",
-          "sids": [
-            2224009
-          ],
-          "max_priority": 3
-        }
-      },
-      "asn": "211298",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    "212.5.34.168": {
-      "ip": "212.5.34.168",
-      "family": "v4",
-      "first_seen": "2026-12-19T22:55:04Z",
-      "last_seen": "2026-12-19T22:55:04Z",
-      "scenarios": {
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)": {
-          "count": 1,
-          "last_seen": "2026-12-19T22:55:04Z"
-        }
-      },
-      "sources": {
-        "suricata": {
-          "count": 1,
-          "first_seen": "2026-12-19T22:55:04Z",
-          "last_seen": "2026-12-19T22:55:04Z",
-          "sids": [
-            2027092
-          ],
-          "max_priority": 1,
-          "payloads": [
-            "POST /cgi-bin/ViewLog.asp"
-          ]
-        }
-      },
-      "asn": "47849",
-      "asn_prefix": "212.5.32.0/21"
-    },
     "199.165.159.25": {
       "ip": "199.165.159.25",
       "family": "v4",
@@ -5652,13 +5326,13 @@
       "last_seen": "2026-12-26T12:23:21Z",
       "scenarios": {
         "suricata/ET HUNTING X-Forward-For Header Set to localhost": {
-          "count": 1,
+          "count": 2,
           "last_seen": "2026-12-26T12:23:21Z"
         }
       },
       "sources": {
         "suricata": {
-          "count": 1,
+          "count": 2,
           "first_seen": "2026-12-26T12:23:21Z",
           "last_seen": "2026-12-26T12:23:21Z",
           "sids": [
@@ -5672,6 +5346,206 @@
       },
       "asn": "27364",
       "asn_prefix": "24.112.160.0/19"
+    },
+    "20.124.128.125": {
+      "ip": "20.124.128.125",
+      "family": "v4",
+      "first_seen": "2026-12-26T20:07:14Z",
+      "last_seen": "2026-12-26T20:17:45Z",
+      "scenarios": {
+        "crowdsec/http-crawl-non_statics": {
+          "count": 2,
+          "last_seen": "2026-12-26T20:17:45Z"
+        },
+        "crowdsec/http-admin-interface-probing": {
+          "count": 2,
+          "last_seen": "2026-12-26T20:17:14Z"
+        },
+        "crowdsec/http-wordpress-scan": {
+          "count": 2,
+          "last_seen": "2026-12-26T20:17:12Z"
+        },
+        "crowdsec/http-probing": {
+          "count": 2,
+          "last_seen": "2026-12-26T20:17:11Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 8,
+          "first_seen": "2026-12-26T20:07:14Z",
+          "last_seen": "2026-12-26T20:17:45Z",
+          "payloads": [
+            "GET /wp-admin/network/xmrlpc.php?p=",
+            "GET /wp-content/plugins/hellopress/wp_filemanager.php",
+            "GET /wp-content/plugins/about.php",
+            "GET /wp-content/themes/wp-pridmag/init.php",
+            "GET /wp-trackback.php",
+            "GET /this_is_a_new_hello_world.php",
+            "GET /.well-known/index.php",
+            "GET /autoload_classmap.php",
+            "GET /cong.php",
+            "GET /simple.php",
+            "GET /function.php",
+            "GET /cgi-bin/file.php",
+            "GET /plugins.php",
+            "GET /x.php",
+            "GET /inputs.php",
+            "GET /11.php?p=",
+            "GET /123.php",
+            "GET /0x.php",
+            "GET /wp-admin/js/fi.php",
+            "GET /wp-includes/SimplePie/wp-login.php"
+          ]
+        }
+      },
+      "asn": "8075",
+      "asn_prefix": "20.64.0.0/10"
+    },
+    "47.99.72.72": {
+      "ip": "47.99.72.72",
+      "family": "v4",
+      "first_seen": "2026-12-26T17:32:46Z",
+      "last_seen": "2026-12-26T17:32:46Z",
+      "scenarios": {
+        "crowdsec/http-technology-probing": {
+          "count": 1,
+          "last_seen": "2026-12-26T17:32:46Z"
+        },
+        "crowdsec/http-probing": {
+          "count": 1,
+          "last_seen": "2026-12-26T17:32:46Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 2,
+          "first_seen": "2026-12-26T17:32:46Z",
+          "last_seen": "2026-12-26T17:32:46Z",
+          "payloads": [
+            "GET /app/login",
+            "GET /",
+            "GET /System/Ping",
+            "GET /v1",
+            "GET /api/health",
+            "GET /v1/models",
+            "GET /redfish/v1/",
+            "GET /redfish/v1",
+            "GET /ocpp/",
+            "GET /ocpp",
+            "GET /ekp/login.jsp",
+            "GET /tplus/"
+          ]
+        }
+      },
+      "asn": "37963",
+      "asn_prefix": "47.98.0.0/15"
+    },
+    "134.33.66.210": {
+      "ip": "134.33.66.210",
+      "family": "v4",
+      "first_seen": "2026-12-26T15:17:29Z",
+      "last_seen": "2026-12-26T15:17:29Z",
+      "scenarios": {
+        "crowdsec/http-technology-probing": {
+          "count": 1,
+          "last_seen": "2026-12-26T15:17:29Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-12-26T15:17:29Z",
+          "last_seen": "2026-12-26T15:17:29Z",
+          "payloads": [
+            "GET /owa/auth/x.js"
+          ]
+        }
+      },
+      "asn": "8075",
+      "asn_prefix": "134.33.0.0/16"
+    },
+    "176.84.118.202": {
+      "ip": "176.84.118.202",
+      "family": "v4",
+      "first_seen": "2026-12-26T13:13:13Z",
+      "last_seen": "2026-12-26T13:13:13Z",
+      "scenarios": {
+        "crowdsec/http-admin-interface-probing": {
+          "count": 1,
+          "last_seen": "2026-12-26T13:13:13Z"
+        }
+      },
+      "sources": {
+        "crowdsec": {
+          "count": 1,
+          "first_seen": "2026-12-26T13:13:13Z",
+          "last_seen": "2026-12-26T13:13:13Z",
+          "payloads": [
+            "GET /admin-api/_profiler/latest",
+            "GET /admin-api/_profiler/phpinfo",
+            "GET /admin-api/_profiler/open?file=app%2Fconfig%2Fparameters.php"
+          ]
+        }
+      },
+      "asn": "3352",
+      "asn_prefix": "176.84.0.0/16"
+    },
+    "200.46.104.179": {
+      "ip": "200.46.104.179",
+      "family": "v4",
+      "first_seen": "2026-12-26T17:06:34Z",
+      "last_seen": "2026-12-26T17:06:34Z",
+      "scenarios": {
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)": {
+          "count": 1,
+          "last_seen": "2026-12-26T17:06:34Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-26T17:06:34Z",
+          "last_seen": "2026-12-26T17:06:34Z",
+          "sids": [
+            2027092
+          ],
+          "max_priority": 1,
+          "payloads": [
+            "POST /cgi-bin/ViewLog.asp"
+          ]
+        }
+      },
+      "asn": "18809",
+      "asn_prefix": "200.46.104.0/24"
+    },
+    "122.99.54.19": {
+      "ip": "122.99.54.19",
+      "family": "v4",
+      "first_seen": "2026-12-26T17:16:14Z",
+      "last_seen": "2026-12-26T17:16:14Z",
+      "scenarios": {
+        "suricata/ET WEB_SERVER WGET Command Specifying Output in HTTP Headers": {
+          "count": 1,
+          "last_seen": "2026-12-26T17:16:14Z"
+        }
+      },
+      "sources": {
+        "suricata": {
+          "count": 1,
+          "first_seen": "2026-12-26T17:16:14Z",
+          "last_seen": "2026-12-26T17:16:14Z",
+          "sids": [
+            2019309
+          ],
+          "max_priority": 1,
+          "payloads": [
+            "POST /HNAP1/"
+          ]
+        }
+      },
+      "asn": "9416",
+      "asn_prefix": "122.99.0.0/18"
     }
   },
   "asn_names": {
@@ -5690,7 +5564,6 @@
     "1257": "SWIPNET - Tele2 Sverige AB",
     "18822": "AS18822 - Manquehuenet",
     "136180": "IPIP-CN - Beijing Tiantexin Tech. Co., Ltd.",
-    "270814": "AS270814 - ZAAZ PROVEDOR DE INTERNET E TELECOMUNICACOES LTDA",
     "16735": "AS16735 - ALGAR TELECOM S/A",
     "197304": "DilisGrup Dilis Grup EOOD",
     "218105": "EXPRESS Express Technologies Ltd",
@@ -5700,7 +5573,6 @@
     "395237": "CENTRIC-IS - CIS",
     "4766": "KIXS-AS-KR-KR - Korea Telecom",
     "47849": "NETCOMLAN-AS Global Communication Net Plc",
-    "53006": "AS53006 - ALGAR TELECOM S/A",
     "58289": "KazNetCom Kazakhstan Network Communication LLP",
     "8708": "DIGI-RO DIGI ROMANIA S.A.",
     "10796": "TWC-10796-MIDWEST - Charter Communications LLC",
@@ -5744,6 +5616,12 @@
     "20473": "AS-VULTR - The Constant Company, LLC",
     "4764": "WIDEBAND-AS-AP - Aussie Broadband",
     "14618": "AMAZON-AES - Amazon.com, Inc.",
-    "5650": "FRONTIER-FRTR - Verizon Business"
+    "5650": "FRONTIER-FRTR - Verizon Business",
+    "18809": "AS18809 - Cable Onda",
+    "27364": "ACS-INTERNET - Armstrong",
+    "3352": "Telefonica_de_EspaNa TELEFONICA DE ESPANA S.A.U.",
+    "37963": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
+    "46690": "SNET-FCC - Verizon Business",
+    "9416": "MULTIMEDIA-AS-AP - Hoshin Multimedia Center Inc."
   }
 }

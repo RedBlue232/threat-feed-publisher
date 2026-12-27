@@ -1,141 +1,13 @@
 {
-  "generated_at": "2026-12-26T13:00:00Z",
+  "generated_at": "2026-12-27T01:00:00Z",
   "ttl_days": 7,
   "scope": "suricata",
   "counts": {
-    "total": 143,
-    "v4": 137,
-    "v6": 6
+    "total": 138,
+    "v4": 133,
+    "v6": 5
   },
   "items": [
-    {
-      "ip": "40.119.27.181",
-      "family": "v4",
-      "first_seen": "2026-12-19T16:00:00Z",
-      "last_seen": "2026-12-19T16:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing",
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "crowdsec",
-        "suricata"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "40.112.0.0/13",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /manager/html"
-      ]
-    },
-    {
-      "ip": "103.203.56.3",
-      "family": "v4",
-      "first_seen": "2026-12-19T22:00:00Z",
-      "last_seen": "2026-12-19T22:00:00Z",
-      "scenarios": [
-        "suricata/ET SCAN Zmap User-Agent (Inbound)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "136180",
-      "asn_name": "IPIP-CN - Beijing Tiantexin Tech. Co., Ltd.",
-      "asn_prefix": "103.203.56.0/24",
-      "payloads": [
-        "GET /"
-      ]
-    },
-    {
-      "ip": "187.121.173.205",
-      "family": "v4",
-      "first_seen": "2026-12-19T18:00:00Z",
-      "last_seen": "2026-12-19T18:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "270814",
-      "asn_name": "AS270814 - ZAAZ PROVEDOR DE INTERNET E TELECOMUNICACOES LTDA",
-      "asn_prefix": "187.121.172.0/22",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
-    {
-      "ip": "217.215.34.202",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:00:00Z",
-      "last_seen": "2026-12-19T17:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "3301",
-      "asn_name": "TELIANET-SWEDEN Telia Company AB",
-      "asn_prefix": "217.208.0.0/13",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
-    {
-      "ip": "177.106.136.49",
-      "family": "v4",
-      "first_seen": "2026-12-19T17:00:00Z",
-      "last_seen": "2026-12-19T17:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "53006",
-      "asn_name": "AS53006 - ALGAR TELECOM S/A",
-      "asn_prefix": "177.106.0.0/16",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
-    {
-      "ip": "2a06:4880:c000:0000:0000:0000:0000:00e6",
-      "family": "v6",
-      "first_seen": "2026-12-19T16:00:00Z",
-      "last_seen": "2026-12-19T16:00:00Z",
-      "scenarios": [
-        "suricata/SURICATA IKE invalid proposal"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "211298",
-      "asn_name": "DRIFTNET Driftnet Ltd",
-      "asn_prefix": "2a06:4880::/32"
-    },
-    {
-      "ip": "212.5.34.168",
-      "family": "v4",
-      "first_seen": "2026-12-19T22:00:00Z",
-      "last_seen": "2026-12-19T22:00:00Z",
-      "scenarios": [
-        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
-      ],
-      "sources": [
-        "suricata"
-      ],
-      "asn": "47849",
-      "asn_name": "NETCOMLAN-AS Global Communication Net Plc",
-      "asn_prefix": "212.5.32.0/21",
-      "payloads": [
-        "POST /cgi-bin/ViewLog.asp"
-      ]
-    },
     {
       "ip": "85.203.15.206",
       "family": "v4",
@@ -721,10 +593,7 @@
       ],
       "asn": "198093",
       "asn_name": "DFRI-AS Foreningen for digitala fri- och rattigheter",
-      "asn_prefix": "171.25.193.0/24",
-      "tags": [
-        "tor:exit-node"
-      ]
+      "asn_prefix": "171.25.193.0/24"
     },
     {
       "ip": "45.66.35.28",
@@ -739,10 +608,7 @@
       ],
       "asn": "61125",
       "asn_name": "SABOTAGE SABOTAGE LLC",
-      "asn_prefix": "45.66.35.0/24",
-      "tags": [
-        "tor:exit-node"
-      ]
+      "asn_prefix": "45.66.35.0/24"
     },
     {
       "ip": "185.129.61.10",
@@ -757,10 +623,7 @@
       ],
       "asn": "210731",
       "asn_name": "DOTSRC Forening for DotSrc",
-      "asn_prefix": "185.129.61.0/24",
-      "tags": [
-        "tor:exit-node"
-      ]
+      "asn_prefix": "185.129.61.0/24"
     },
     {
       "ip": "212.5.34.31",
@@ -2519,6 +2382,7 @@
         "suricata"
       ],
       "asn": "46690",
+      "asn_name": "SNET-FCC - Verizon Business",
       "asn_prefix": "32.208.0.0/12",
       "payloads": [
         "GET /identity"
@@ -2629,9 +2493,46 @@
         "suricata"
       ],
       "asn": "27364",
+      "asn_name": "ACS-INTERNET - Armstrong",
       "asn_prefix": "24.112.160.0/19",
       "payloads": [
         "GET /identity"
+      ]
+    },
+    {
+      "ip": "200.46.104.179",
+      "family": "v4",
+      "first_seen": "2026-12-26T17:00:00Z",
+      "last_seen": "2026-12-26T17:00:00Z",
+      "scenarios": [
+        "suricata/ET EXPLOIT Possible ZyXEL P660HN-T v1 RCE (CVE-2017-18368)"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "18809",
+      "asn_name": "AS18809 - Cable Onda",
+      "asn_prefix": "200.46.104.0/24",
+      "payloads": [
+        "POST /cgi-bin/ViewLog.asp"
+      ]
+    },
+    {
+      "ip": "122.99.54.19",
+      "family": "v4",
+      "first_seen": "2026-12-26T17:00:00Z",
+      "last_seen": "2026-12-26T17:00:00Z",
+      "scenarios": [
+        "suricata/ET WEB_SERVER WGET Command Specifying Output in HTTP Headers"
+      ],
+      "sources": [
+        "suricata"
+      ],
+      "asn": "9416",
+      "asn_name": "MULTIMEDIA-AS-AP - Hoshin Multimedia Center Inc.",
+      "asn_prefix": "122.99.0.0/18",
+      "payloads": [
+        "POST /HNAP1/"
       ]
     }
   ]
