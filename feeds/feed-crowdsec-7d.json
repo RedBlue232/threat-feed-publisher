@@ -1,75 +1,13 @@
 {
-  "generated_at": "2026-12-29T01:00:00Z",
+  "generated_at": "2026-12-29T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 53,
-    "v4": 53,
+    "total": 55,
+    "v4": 55,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "66.132.224.231",
-      "family": "v4",
-      "first_seen": "2026-12-22T07:00:00Z",
-      "last_seen": "2026-12-22T07:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.224.0/24",
-      "payloads": [
-        "GET /debug/pprof/",
-        "GET /wiki"
-      ]
-    },
-    {
-      "ip": "66.132.224.236",
-      "family": "v4",
-      "first_seen": "2026-12-22T07:00:00Z",
-      "last_seen": "2026-12-22T07:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent",
-        "suricata/ET WEB_SERVER WEB-PHP phpinfo access"
-      ],
-      "sources": [
-        "crowdsec",
-        "suricata"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.224.0/24",
-      "payloads": [
-        "GET /debug/pprof/",
-        "GET /metrics",
-        "GET /phpinfo.php"
-      ]
-    },
-    {
-      "ip": "172.206.227.239",
-      "family": "v4",
-      "first_seen": "2026-12-22T05:00:00Z",
-      "last_seen": "2026-12-22T05:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "172.200.0.0/13",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /owa/auth/logon.aspx"
-      ]
-    },
     {
       "ip": "20.46.254.81",
       "family": "v4",
@@ -1282,6 +1220,110 @@
       ],
       "payloads": [
         "GET /developmentserver/metadatauploader"
+      ]
+    },
+    {
+      "ip": "172.172.162.167",
+      "family": "v4",
+      "first_seen": "2026-12-29T11:00:00Z",
+      "last_seen": "2026-12-29T11:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.160.0.0/11",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "34.90.255.164",
+      "family": "v4",
+      "first_seen": "2026-12-29T10:00:00Z",
+      "last_seen": "2026-12-29T10:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "396982",
+      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "asn_prefix": "34.90.240.0/20",
+      "tags": [
+        "mwl:cloud=\"gcp\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /robots.txt",
+        "GET /config.json",
+        "GET /openapi.json",
+        "GET /api/config",
+        "GET /sitemap.xml",
+        "GET /api/v1/config",
+        "GET /.env",
+        "GET /graphql",
+        "GET /.vite/manifest.json",
+        "GET /dashboard"
+      ]
+    },
+    {
+      "ip": "37.187.132.82",
+      "family": "v4",
+      "first_seen": "2026-12-29T08:00:00Z",
+      "last_seen": "2026-12-29T08:00:00Z",
+      "scenarios": [
+        "crowdsec/anomaly score out-of-band: anomaly: 5, ",
+        "crowdsec/anomaly score out-of-band: sql_injection: 20, anomaly: 20, "
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "16276",
+      "asn_name": "OVH OVH SAS",
+      "asn_prefix": "37.187.0.0/16"
+    },
+    {
+      "ip": "45.147.208.29",
+      "family": "v4",
+      "first_seen": "2026-12-29T08:00:00Z",
+      "last_seen": "2026-12-29T08:00:00Z",
+      "scenarios": [
+        "crowdsec/anomaly score out-of-band: anomaly: 5, "
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "47160",
+      "asn_name": "MOJI MOJI SAS",
+      "asn_prefix": "45.147.208.0/22"
+    },
+    {
+      "ip": "74.82.47.5",
+      "family": "v4",
+      "first_seen": "2026-12-29T01:00:00Z",
+      "last_seen": "2026-12-29T01:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "6939",
+      "asn_name": "HURRICANE - Hurricane Electric LLC",
+      "asn_prefix": "74.82.0.0/18",
+      "tags": [
+        "mwl:scanner=\"shadowserver\""
+      ],
+      "payloads": [
+        "GET /remote/logincheck"
       ]
     }
   ]
