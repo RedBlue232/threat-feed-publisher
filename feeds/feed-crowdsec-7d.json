@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T01:00:00Z",
+  "generated_at": "2026-12-30T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 56,
-    "v4": 56,
+    "total": 57,
+    "v4": 57,
     "v6": 0
   },
   "items": [
@@ -41,86 +41,6 @@
         "GET /pri.php",
         "GET /czq.php",
         "GET /pxx.php"
-      ]
-    },
-    {
-      "ip": "34.124.251.241",
-      "family": "v4",
-      "first_seen": "2026-12-23T06:00:00Z",
-      "last_seen": "2026-12-23T06:00:00Z",
-      "scenarios": [
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "34.124.240.0/20",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /",
-        "GET /openapi.json",
-        "GET /sitemap.xml",
-        "GET /robots.txt",
-        "GET /config.json",
-        "GET /.env",
-        "GET /runtime-config.json",
-        "GET /env.json",
-        "GET /.vite/manifest.json",
-        "GET /firebase-config.json",
-        "GET /.well-known/openid-configuration"
-      ]
-    },
-    {
-      "ip": "34.154.1.16",
-      "family": "v4",
-      "first_seen": "2026-12-23T06:00:00Z",
-      "last_seen": "2026-12-23T06:00:00Z",
-      "scenarios": [
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "34.154.0.0/17",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /",
-        "GET /openapi.json",
-        "GET /config.json",
-        "GET /robots.txt",
-        "GET /sitemap.xml",
-        "GET /.env",
-        "GET /runtime-config.json",
-        "GET /firebase-config.json",
-        "GET /env.json",
-        "GET /.vite/manifest.json",
-        "GET /.well-known/openid-configuration"
-      ]
-    },
-    {
-      "ip": "184.105.247.254",
-      "family": "v4",
-      "first_seen": "2026-12-23T03:00:00Z",
-      "last_seen": "2026-12-23T03:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "6939",
-      "asn_name": "HURRICANE - Hurricane Electric LLC",
-      "asn_prefix": "184.104.0.0/15",
-      "payloads": [
-        "GET /remote/logincheck"
       ]
     },
     {
@@ -1359,6 +1279,107 @@
         "GET /wsad-fg.php",
         "GET /XrxotHso.php",
         "GET /ms-edit.php"
+      ]
+    },
+    {
+      "ip": "34.118.52.10",
+      "family": "v4",
+      "first_seen": "2026-12-30T11:00:00Z",
+      "last_seen": "2026-12-30T11:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "396982",
+      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "asn_prefix": "34.118.48.0/20",
+      "tags": [
+        "mwl:cloud=\"gcp\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /firebase-config.json",
+        "GET /.env",
+        "GET /.vite/manifest.json",
+        "GET /openapi.json",
+        "GET /sitemap.xml",
+        "GET /config.json",
+        "GET /robots.txt",
+        "GET /api/v1/config",
+        "GET /api/config",
+        "GET /asset-manifest.json"
+      ]
+    },
+    {
+      "ip": "35.197.238.67",
+      "family": "v4",
+      "first_seen": "2026-12-30T11:00:00Z",
+      "last_seen": "2026-12-30T11:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "396982",
+      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "asn_prefix": "35.197.224.0/20",
+      "tags": [
+        "mwl:cloud=\"gcp\""
+      ],
+      "payloads": [
+        "GET /",
+        "GET /.env",
+        "GET /robots.txt",
+        "GET /config.json",
+        "GET /sitemap.xml",
+        "GET /.vite/manifest.json",
+        "GET /openapi.json",
+        "GET /firebase-config.json",
+        "GET /graphql",
+        "GET /api/config",
+        "GET /api/v1/config"
+      ]
+    },
+    {
+      "ip": "184.105.139.67",
+      "family": "v4",
+      "first_seen": "2026-12-30T08:00:00Z",
+      "last_seen": "2026-12-30T08:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "6939",
+      "asn_name": "HURRICANE - Hurricane Electric LLC",
+      "asn_prefix": "184.104.0.0/15",
+      "payloads": [
+        "GET /remote/logincheck"
+      ]
+    },
+    {
+      "ip": "40.124.186.184",
+      "family": "v4",
+      "first_seen": "2026-12-30T01:00:00Z",
+      "last_seen": "2026-12-30T01:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "40.124.0.0/16",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /owa/auth/x.js"
       ]
     }
   ]
