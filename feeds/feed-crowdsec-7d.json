@@ -1,146 +1,13 @@
 {
-  "generated_at": "2026-12-30T13:00:00Z",
+  "generated_at": "2026-12-31T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 57,
-    "v4": 57,
+    "total": 54,
+    "v4": 54,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "20.226.33.237",
-      "family": "v4",
-      "first_seen": "2026-12-23T09:00:00Z",
-      "last_seen": "2026-12-23T19:00:00Z",
-      "scenarios": [
-        "crowdsec/http-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "20.192.0.0/10",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
-        "GET /this_is_a_new_hello_world.php",
-        "GET /frr.php",
-        "GET /s.php",
-        "GET /m9.php",
-        "GET /x33.php",
-        "GET /setup-config.php",
-        "GET /2P.update.php",
-        "GET /admin.php/donate.php",
-        "GET /chosen.php",
-        "GET /dev.php",
-        "GET /tempe.php",
-        "GET /pri.php",
-        "GET /czq.php",
-        "GET /pxx.php"
-      ]
-    },
-    {
-      "ip": "171.244.25.37",
-      "family": "v4",
-      "first_seen": "2026-12-23T19:00:00Z",
-      "last_seen": "2026-12-23T19:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "7552",
-      "asn_name": "VIETEL-AS-AP - Viettel Group",
-      "asn_prefix": "171.244.0.0/16",
-      "payloads": [
-        "GET /owa/auth/logon.aspx"
-      ]
-    },
-    {
-      "ip": "40.80.204.123",
-      "family": "v4",
-      "first_seen": "2026-12-23T18:00:00Z",
-      "last_seen": "2026-12-23T18:00:00Z",
-      "scenarios": [
-        "crowdsec/http-cve-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "40.80.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /developmentserver/metadatauploader"
-      ]
-    },
-    {
-      "ip": "34.44.9.11",
-      "family": "v4",
-      "first_seen": "2026-12-23T18:00:00Z",
-      "last_seen": "2026-12-23T18:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-sensitive-files",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "396982",
-      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "asn_prefix": "34.44.0.0/16",
-      "tags": [
-        "mwl:cloud=\"gcp\""
-      ],
-      "payloads": [
-        "GET /administrator/.env",
-        "GET /phpinfo.php",
-        "GET /phpinfo",
-        "GET /info.php",
-        "GET /",
-        "GET /.git/config",
-        "GET /.env",
-        "GET /.env.local",
-        "GET /.env.production",
-        "GET /.env.staging",
-        "GET /.env.development",
-        "GET /.env.test",
-        "GET /.env.remote",
-        "GET /.env.bak",
-        "GET /.env.backup"
-      ]
-    },
-    {
-      "ip": "172.180.64.72",
-      "family": "v4",
-      "first_seen": "2026-12-23T17:00:00Z",
-      "last_seen": "2026-12-23T17:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "172.160.0.0/11",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /owa/auth/x.js"
-      ]
-    },
     {
       "ip": "216.180.246.73",
       "family": "v4",
@@ -1381,6 +1248,44 @@
       "payloads": [
         "GET /owa/auth/x.js"
       ]
+    },
+    {
+      "ip": "172.212.226.229",
+      "family": "v4",
+      "first_seen": "2026-12-31T00:00:00Z",
+      "last_seen": "2026-12-31T00:00:00Z",
+      "scenarios": [
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "172.208.0.0/13",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /owa/auth/logon.aspx"
+      ]
+    },
+    {
+      "ip": "146.70.226.232",
+      "family": "v4",
+      "first_seen": "2026-12-30T17:00:00Z",
+      "last_seen": "2026-12-30T17:00:00Z",
+      "scenarios": [
+        "crowdsec/anomaly score out-of-band: anomaly: 5, ",
+        "crowdsec/anomaly score out-of-band: sql_injection: 330, xss: 40, rce: 80, php_injection: 30, http_violation: 2460, anomaly: 10212, ",
+        "crowdsec/anomaly score out-of-band: sql_injection: 330, xss: 40, rce: 80, php_injection: 30, http_violation: 2460, anomaly: 10223, "
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "9009",
+      "asn_name": "M247 M247 Europe SRL",
+      "asn_prefix": "146.70.226.0/24"
     }
   ]
 }
