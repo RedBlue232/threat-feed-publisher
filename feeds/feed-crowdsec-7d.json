@@ -1,65 +1,13 @@
 {
-  "generated_at": "2026-12-31T13:00:00Z",
+  "generated_at": "2027-01-01T01:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 53,
-    "v4": 53,
+    "total": 55,
+    "v4": 55,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "62.210.142.62",
-      "family": "v4",
-      "first_seen": "2026-12-24T20:00:00Z",
-      "last_seen": "2026-12-24T20:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "12876",
-      "asn_name": "AS12876 Scaleway SAS",
-      "asn_prefix": "62.210.0.0/16",
-      "payloads": [
-        "GET /admin/index.html",
-        "GET /+CSCOE+/logon.html",
-        "GET /remote/login",
-        "GET /",
-        "GET /login",
-        "GET /manage/account/login",
-        "GET /index.html",
-        "GET /cgi-bin/login.cgi",
-        "GET /login.htm",
-        "GET /login.html",
-        "GET /login.jsp",
-        "GET /doc/index.html"
-      ]
-    },
-    {
-      "ip": "40.80.204.65",
-      "family": "v4",
-      "first_seen": "2026-12-24T18:00:00Z",
-      "last_seen": "2026-12-24T18:00:00Z",
-      "scenarios": [
-        "crowdsec/http-cve-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "40.80.0.0/12",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /developmentserver/metadatauploader"
-      ]
-    },
     {
       "ip": "172.212.177.52",
       "family": "v4",
@@ -1257,6 +1205,104 @@
       ],
       "payloads": [
         "GET /autodiscover/autodiscover.json?@zdi/Powershell"
+      ]
+    },
+    {
+      "ip": "66.132.195.251",
+      "family": "v4",
+      "first_seen": "2026-12-31T20:00:00Z",
+      "last_seen": "2026-12-31T20:00:00Z",
+      "scenarios": [
+        "crowdsec/http-bad-user-agent"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "398324",
+      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
+      "asn_prefix": "66.132.195.0/24",
+      "payloads": [
+        "GET /",
+        "GET /debug/pprof/"
+      ]
+    },
+    {
+      "ip": "216.180.246.34",
+      "family": "v4",
+      "first_seen": "2026-12-31T18:00:00Z",
+      "last_seen": "2026-12-31T18:00:00Z",
+      "scenarios": [
+        "crowdsec/http-admin-interface-probing",
+        "crowdsec/http-probing",
+        "crowdsec/http-technology-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "396982",
+      "asn_name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "asn_prefix": "216.180.246.0/24",
+      "payloads": [
+        "GET /admin/index.html",
+        "GET /+CSCOE+/logon.html",
+        "GET /remote/login",
+        "GET /",
+        "GET /login",
+        "GET /manage/account/login",
+        "GET /index.html",
+        "GET /cgi-bin/login.cgi",
+        "GET /login.htm",
+        "GET /login.html",
+        "GET /login.jsp",
+        "GET /doc/index.html"
+      ]
+    },
+    {
+      "ip": "172.111.39.67",
+      "family": "v4",
+      "first_seen": "2026-12-31T16:00:00Z",
+      "last_seen": "2026-12-31T16:00:00Z",
+      "scenarios": [
+        "crowdsec/http-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "63023",
+      "asn_prefix": "172.111.39.0/24",
+      "payloads": [
+        "GET /",
+        "GET /dashboard",
+        "GET /admin",
+        "GET /users",
+        "GET /tickets",
+        "GET /orders",
+        "GET /products",
+        "GET /news",
+        "GET /blog",
+        "GET /events",
+        "GET /posts"
+      ]
+    },
+    {
+      "ip": "20.169.91.38",
+      "family": "v4",
+      "first_seen": "2026-12-31T13:00:00Z",
+      "last_seen": "2026-12-31T13:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.160.0.0/12",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
       ]
     }
   ]
