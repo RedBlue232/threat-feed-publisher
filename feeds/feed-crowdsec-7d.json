@@ -1,144 +1,13 @@
 {
-  "generated_at": "2027-01-02T01:00:00Z",
+  "generated_at": "2027-01-02T13:00:00Z",
   "ttl_days": 7,
   "scope": "crowdsec",
   "counts": {
-    "total": 57,
-    "v4": 57,
+    "total": 52,
+    "v4": 52,
     "v6": 0
   },
   "items": [
-    {
-      "ip": "216.218.206.69",
-      "family": "v4",
-      "first_seen": "2026-12-26T11:00:00Z",
-      "last_seen": "2026-12-26T11:00:00Z",
-      "scenarios": [
-        "crowdsec/http-technology-probing"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "6939",
-      "asn_name": "HURRICANE - Hurricane Electric LLC",
-      "asn_prefix": "216.218.128.0/17",
-      "payloads": [
-        "GET /remote/logincheck"
-      ]
-    },
-    {
-      "ip": "66.132.195.54",
-      "family": "v4",
-      "first_seen": "2026-12-26T09:00:00Z",
-      "last_seen": "2026-12-26T09:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.195.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "66.132.172.213",
-      "family": "v4",
-      "first_seen": "2026-12-26T08:00:00Z",
-      "last_seen": "2026-12-26T08:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.172.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "66.132.195.202",
-      "family": "v4",
-      "first_seen": "2026-12-26T07:00:00Z",
-      "last_seen": "2026-12-26T07:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.195.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "66.132.195.101",
-      "family": "v4",
-      "first_seen": "2026-12-26T07:00:00Z",
-      "last_seen": "2026-12-26T07:00:00Z",
-      "scenarios": [
-        "crowdsec/http-bad-user-agent"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "398324",
-      "asn_name": "CENSYS-ARIN-01 - Censys, Inc.",
-      "asn_prefix": "66.132.195.0/24",
-      "payloads": [
-        "GET /",
-        "GET /debug/pprof/"
-      ]
-    },
-    {
-      "ip": "172.204.17.224",
-      "family": "v4",
-      "first_seen": "2026-12-26T01:00:00Z",
-      "last_seen": "2026-12-26T01:00:00Z",
-      "scenarios": [
-        "crowdsec/http-admin-interface-probing",
-        "crowdsec/http-probing",
-        "crowdsec/http-wordpress-scan"
-      ],
-      "sources": [
-        "crowdsec"
-      ],
-      "asn": "8075",
-      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
-      "asn_prefix": "172.200.0.0/13",
-      "tags": [
-        "mwl:cloud=\"azure\""
-      ],
-      "payloads": [
-        "GET /__nodejs_public/admin.php",
-        "GET /adminfuns.php",
-        "GET /wp-admin/css/colors/midnight/media-new",
-        "GET /wp-content/plugins/hellopress/wp_filemanager.php",
-        "GET /wp-yich.php",
-        "GET /wp-content/admin.php",
-        "GET /wp-content/13.php",
-        "GET /this_is_a_new_hello_world.php",
-        "GET /get.php",
-        "GET /hbypass.php",
-        "GET /ebkid.php",
-        "GET /black.php",
-        "GET /pudym.php",
-        "GET /nrgsyax7.php",
-        "GET /002.php"
-      ]
-    },
     {
       "ip": "20.124.128.125",
       "family": "v4",
@@ -1275,6 +1144,7 @@
         "suricata"
       ],
       "asn": "12876",
+      "asn_name": "AS12876 Scaleway SAS",
       "asn_prefix": "163.172.0.0/16",
       "payloads": [
         "GET /info.php",
@@ -1412,6 +1282,27 @@
         "GET /blog",
         "GET /events",
         "GET /posts"
+      ]
+    },
+    {
+      "ip": "20.118.219.154",
+      "family": "v4",
+      "first_seen": "2027-01-02T07:00:00Z",
+      "last_seen": "2027-01-02T07:00:00Z",
+      "scenarios": [
+        "crowdsec/http-cve-probing"
+      ],
+      "sources": [
+        "crowdsec"
+      ],
+      "asn": "8075",
+      "asn_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "asn_prefix": "20.64.0.0/10",
+      "tags": [
+        "mwl:cloud=\"azure\""
+      ],
+      "payloads": [
+        "GET /developmentserver/metadatauploader"
       ]
     }
   ]
